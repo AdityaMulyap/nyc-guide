@@ -192,7 +192,7 @@ G.sections.forEach((s, si) => {
   const sec = $('section', { id: s.id }, $('h2', {}, dot(), s.title), s.intro && $('p', { className: 'muted', textContent: s.intro }),
     s.notes?.length && $('ul', {}, ...s.notes.map(n => $('li', { textContent: n }))), grid);
   s.items.forEach((it, i) => {
-    const id = `${s.id}-${i}`, el = card(it, id);
+    const id = s.id + '-' + it.name.toLowerCase().replace(/[^a-z0-9]+/g, '-'), el = card(it, id);   // from the name: stays put when entries are added or removed
     let marker = null;
     if (lmap && it.lat && it.lng) {
       marker = L.circleMarker([it.lat, it.lng], { radius: 7, color, fillOpacity: .7 })

@@ -16,7 +16,7 @@ window.GUIDE = {
  "updated": "11 Dec 2026",
  "flags": [
   "Bus: due at Port Authority about 1:50 PM Saturday (delayed), leaves Port Authority 3:10 PM Tuesday.",
-  "John Oliver is off air until February 2027 and Jimmy Kimmel tapes in Los Angeles. In New York this week: Today plaza (free, no ticket), Fallon standby cards from 8 AM, Hoda & Jenna special Monday 11:30 AM.",
+  "TV tapings you can still get into this week: Today plaza (free, no ticket), Fallon standby cards from 8 AM, Hoda & Jenna special Monday 11:30 AM.",
   "Monday: Lectures on Tap 6:30 to 8:30 PM in Tribeca (booked, 21+, bring ID). The Village Vanguard 10 PM set fits after it.",
   "Free inside the trip: Whitney all day Sunday; Jewish Museum and Museum of the City of New York night on Saturday; Studio Museum Sunday; 9/11 Museum Monday 5:30 to 7 PM. Guggenheim is pay-what-you-wish Sunday and Tuesday 4 to 5:30 PM.",
   "Broadway: only 7 shows play Monday and there are no Tuesday matinees. SantaCon fills Midtown and East Village bars on Saturday, 9 AM to 9 PM."
@@ -47,50 +47,6 @@ window.GUIDE = {
    "title": "My shortlist",
    "intro": "The five things on your own list, checked against 12-15 Dec 2026.",
    "items": [
-    {
-     "name": "Last Week Tonight with John Oliver",
-     "kind": "TV taping",
-     "status": "Not possible on these dates",
-     "venue": "HBO studio, Hell's Kitchen",
-     "address": "West 57th St (exact studio address not confirmed)",
-     "area": "Hell's Kitchen",
-     "hours": {
-      "sat": "No taping",
-      "sun": "No taping",
-      "mon": "No taping",
-      "tue": "No taping"
-     },
-     "price": "Free (when taping)",
-     "deal": "none",
-     "when": "Season 13 finale aired 15 Nov 2026. Returns February 2027.",
-     "review": "Fans say the taping is tightly run and very funny in person.",
-     "note": "Off air for the season. Free tickets are a lottery on the show's site, but current release rules could not be confirmed.",
-     "url": "https://www.hbo.com/last-week-tonight-with-john-oliver",
-     "maps_query": "",
-     "verified": true
-    },
-    {
-     "name": "Jimmy Kimmel Live!",
-     "kind": "TV taping",
-     "status": "Not possible on these dates",
-     "venue": "El Capitan Entertainment Centre",
-     "address": "6840 Hollywood Blvd, Los Angeles, CA",
-     "area": "Hollywood, Los Angeles",
-     "hours": {
-      "sat": "No taping",
-      "sun": "No taping",
-      "mon": "Taping in LA, 3:45 PM PT",
-      "tue": "Taping in LA"
-     },
-     "price": "Free",
-     "deal": "none",
-     "when": "Tapes in Los Angeles 14-17 Dec 2026. No NYC shows.",
-     "review": "LA audiences say the show moves fast and Jimmy talks to the crowd.",
-     "note": "Tapes in Los Angeles, not NYC. Its 2026 Brooklyn week was 28 Sep-2 Oct at BAM. Try Fallon or Seth Meyers instead.",
-     "url": "https://1iota.com/show/1/jimmy-kimmel-live",
-     "maps_query": "",
-     "verified": true
-    },
     {
      "name": "Lectures on Tap",
      "kind": "Talk",
@@ -167,8 +123,6 @@ window.GUIDE = {
     }
    ],
    "notes": [
-    "Last Week Tonight ended its season on 15 Nov 2026. No tapings until February 2027.",
-    "Jimmy Kimmel Live tapes in Los Angeles on 14-17 Dec, not NYC. Its 2026 Brooklyn week was in the fall.",
     "Lectures on Tap has two talks on Mon 14 Dec (Tribeca and Williamsburg). The bar address is in your ticket email.",
     "Most NYC tapings on 14-15 Dec are sold out. Open now: Hoda & Jenna's Toast to 2026 (Mon 11:30 AM, 21+) and the free Today plaza.",
     "SNL standby for 12 Dec needed an online request on Thursday and check-in on Friday evening, so it is out of reach."
