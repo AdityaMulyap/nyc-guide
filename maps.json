@@ -1,0 +1,2787 @@
+{
+ "Al Hirschfeld Theatre New York": {
+  "name": "Al Hirschfeld Theatre",
+  "stars": "4.7",
+  "reviews": "5,466",
+  "addr": "\n302 W 45th St, New York, NY 10036",
+  "lat": "40.759261",
+  "lng": "-73.989201",
+  "hours": {}
+ },
+ "Ambassador Theatre New York": {
+  "name": "Ambassador Theatre",
+  "stars": "4.5",
+  "reviews": "4,836",
+  "addr": "\n219 W 49th St, New York, NY 10019",
+  "lat": "40.7612917",
+  "lng": "-73.9850833",
+  "hours": {}
+ },
+ "August Wilson Theatre New York": {
+  "name": "August Wilson Theatre",
+  "stars": "4.6",
+  "reviews": "2,818",
+  "addr": "\n245 W 52nd St, New York, NY 10019",
+  "lat": "40.7633333",
+  "lng": "-73.9842362",
+  "hours": {}
+ },
+ "Belasco Theatre New York": {
+  "name": "Belasco Theatre",
+  "stars": "4.7",
+  "reviews": "1,896",
+  "addr": "\n111 W 44th St, New York, NY 10036",
+  "lat": "40.7566389",
+  "lng": "-73.9838861",
+  "hours": {}
+ },
+ "Bernard B. Jacobs Theatre New York": {
+  "name": "Bernard B. Jacobs Theatre",
+  "stars": "4.6",
+  "reviews": "1,851",
+  "addr": "\n242 W 45th St, New York, NY 10036",
+  "lat": "40.7587685",
+  "lng": "-73.9877057",
+  "hours": {}
+ },
+ "Booth Theatre New York": {
+  "name": "Booth Theatre",
+  "stars": "4.6",
+  "reviews": "1,237",
+  "addr": "\n222 W 45th St, New York, NY 10036",
+  "lat": "40.7583924",
+  "lng": "-73.9870106",
+  "hours": {}
+ },
+ "Broadhurst Theatre New York": {
+  "name": "Broadhurst Theatre",
+  "stars": "4.6",
+  "reviews": "2,871",
+  "addr": "\n235 W 44th St, New York, NY 10036",
+  "lat": "40.7581621",
+  "lng": "-73.987565",
+  "hours": {}
+ },
+ "Broadway Theatre New York": {
+  "name": "Broadway Theatre",
+  "stars": "4.7",
+  "reviews": "5,739",
+  "addr": "\n1681 Broadway, New York, NY 10019",
+  "lat": "40.7632517",
+  "lng": "-73.9830544",
+  "hours": {}
+ },
+ "Circle in the Square Theatre New York": {
+  "name": "Circle in the Square Theatre & School",
+  "stars": "4.7",
+  "reviews": "1,426",
+  "addr": "\n235 W 50th St, New York, NY 10019",
+  "lat": "40.7620209",
+  "lng": "-73.9850715",
+  "hours": {}
+ },
+ "Ethel Barrymore Theatre New York": {
+  "name": "Barrymore Theatre",
+  "stars": "4.6",
+  "reviews": "2,183",
+  "addr": "\n243 W 47th St, New York, NY 10036",
+  "lat": "40.7601399",
+  "lng": "-73.9861712",
+  "hours": {}
+ },
+ "Eugene O'Neill Theatre New York": {
+  "name": "Eugene O’Neill Theatre",
+  "stars": "4.6",
+  "reviews": "5,576",
+  "addr": "\n230 W 49th St, New York, NY 10019",
+  "lat": "40.761133",
+  "lng": "-73.9856589",
+  "hours": {}
+ },
+ "Gerald Schoenfeld Theatre New York": {
+  "name": "Gerald Schoenfeld Theatre",
+  "stars": "4.7",
+  "reviews": "2,229",
+  "addr": "\n236 W 45th St, New York, NY 10036",
+  "lat": "40.7586139",
+  "lng": "-73.9873111",
+  "hours": {}
+ },
+ "Gershwin Theatre New York": {
+  "name": "Gershwin Theatre",
+  "stars": "4.8",
+  "reviews": "12,525",
+  "addr": "\n222 W 51st St, New York, NY 10019",
+  "lat": "40.7625204",
+  "lng": "-73.9850842",
+  "hours": {}
+ },
+ "Hayes Theater New York": {
+  "name": "The Hayes Theater",
+  "stars": "4.5",
+  "reviews": "1,010",
+  "addr": "\n240 W 44th St, New York, NY 10036",
+  "lat": "40.7579127",
+  "lng": "-73.9877214",
+  "hours": {}
+ },
+ "Hudson Theatre New York": {
+  "name": "Hudson Theatre",
+  "stars": "4.6",
+  "reviews": "1,043",
+  "addr": "\n141 W 44th St, New York, NY 10036",
+  "lat": "40.7569746",
+  "lng": "-73.9845576",
+  "hours": {}
+ },
+ "Imperial Theatre New York": {
+  "name": "Imperial Theatre",
+  "stars": "4.5",
+  "reviews": "2,613",
+  "addr": "\n249 W 45th St, New York, NY 10036",
+  "lat": "40.7589905",
+  "lng": "-73.9873771",
+  "hours": {}
+ },
+ "James Earl Jones Theatre New York": {
+  "name": "James Earl Jones Theatre",
+  "stars": "4.6",
+  "reviews": "1,249",
+  "addr": "\n138 W 48th St, New York, NY 10036",
+  "lat": "40.759197",
+  "lng": "-73.983008",
+  "hours": {}
+ },
+ "John Golden Theatre New York": {
+  "name": "Golden Theatre",
+  "stars": "4.5",
+  "reviews": "1,265",
+  "addr": "\n252 W 45th St, New York, NY 10036",
+  "lat": "40.7588279",
+  "lng": "-73.9878992",
+  "hours": {}
+ },
+ "Lena Horne Theatre New York": {
+  "name": "Lena Horne Theatre",
+  "stars": "4.7",
+  "reviews": "3,186",
+  "addr": "\n256 W 47th St, New York, NY 10036",
+  "lat": "40.7599367",
+  "lng": "-73.9869",
+  "hours": {}
+ },
+ "Lunt-Fontanne Theatre New York": {
+  "name": "Lunt-Fontanne Theatre",
+  "stars": "4.7",
+  "reviews": "4,114",
+  "addr": "\n205 W 46th St, New York, NY 10036",
+  "lat": "40.7592212",
+  "lng": "-73.9860367",
+  "hours": {}
+ },
+ "Lyceum Theatre New York": {
+  "name": "Lyceum Theatre",
+  "stars": "4.6",
+  "reviews": "2,356",
+  "addr": "\n149 W 45th St, New York, NY 10036",
+  "lat": "40.7577485",
+  "lng": "-73.9846178",
+  "hours": {}
+ },
+ "Lyric Theatre New York": {
+  "name": "Lyric Theatre",
+  "stars": "4.7",
+  "reviews": "3,407",
+  "addr": "\n214 W 43rd St, New York, NY 10036",
+  "lat": "40.7570092",
+  "lng": "-73.9875356",
+  "hours": {}
+ },
+ "Marquis Theatre New York": {
+  "name": "Marquis Theatre",
+  "stars": "4.7",
+  "reviews": "3,408",
+  "addr": "\n210 W 46th St, New York, NY 10036",
+  "lat": "40.7588889",
+  "lng": "-73.9863889",
+  "hours": {}
+ },
+ "Minskoff Theatre New York": {
+  "name": "Minskoff Theatre",
+  "stars": "4.8",
+  "reviews": "7,593",
+  "addr": "\n200 W 45th St, New York, NY 10036",
+  "lat": "40.7579076",
+  "lng": "-73.9860774",
+  "hours": {}
+ },
+ "Music Box Theatre New York": {
+  "name": "Music Box Theatre",
+  "stars": "4.7",
+  "reviews": "1,911",
+  "addr": "\n239 W 45th St, New York, NY 10036",
+  "lat": "40.7588595",
+  "lng": "-73.9869641",
+  "hours": {}
+ },
+ "Nederlander Theatre New York": {
+  "name": "Nederlander Theatre",
+  "stars": "4.5",
+  "reviews": "2,347",
+  "addr": "\n208 W 41st St, New York, NY 10036",
+  "lat": "40.7554996",
+  "lng": "-73.9882829",
+  "hours": {}
+ },
+ "Neil Simon Theatre New York": {
+  "name": "Neil Simon Theatre",
+  "stars": "4.7",
+  "reviews": "7,172",
+  "addr": "\n250 W 52nd St, New York, NY 10019",
+  "lat": "40.7631784",
+  "lng": "-73.9845388",
+  "hours": {}
+ },
+ "New Amsterdam Theatre New York": {
+  "name": "New Amsterdam Theatre",
+  "stars": "4.7",
+  "reviews": "11,665",
+  "addr": "\n214 W 42nd St, New York, NY 10036",
+  "lat": "40.7560914",
+  "lng": "-73.987788",
+  "hours": {}
+ },
+ "Palace Theatre New York": {
+  "name": "Palace Theatre",
+  "stars": "4.6",
+  "reviews": "1,557",
+  "addr": "\n160 W 47th St, New York, NY 10036",
+  "lat": "40.7588363",
+  "lng": "-73.9840424",
+  "hours": {}
+ },
+ "Richard Rodgers Theatre New York": {
+  "name": "Richard Rodgers Theatre",
+  "stars": "4.6",
+  "reviews": "3,409",
+  "addr": "\n226 W 46th St, New York, NY 10036",
+  "lat": "40.7590916",
+  "lng": "-73.9865404",
+  "hours": {}
+ },
+ "Samuel J. Friedman Theatre New York": {
+  "name": "Samuel J Friedman Theatre",
+  "stars": "4.7",
+  "reviews": "813",
+  "addr": "\n261 W 47th St, New York, NY 10036",
+  "lat": "40.7602556",
+  "lng": "-73.9868281",
+  "hours": {}
+ },
+ "Shubert Theatre New York": {
+  "name": "Shubert Theatre",
+  "stars": "4.6",
+  "reviews": "4,524",
+  "addr": "\n225 W 44th St, New York, NY 10036",
+  "lat": "40.7579551",
+  "lng": "-73.9871945",
+  "hours": {}
+ },
+ "St. James Theatre New York": {
+  "name": "St. James Theatre",
+  "stars": "4.6",
+  "reviews": "4,451",
+  "addr": "\n246 W 44th St, New York, NY 10036",
+  "lat": "40.7580309",
+  "lng": "-73.9882697",
+  "hours": {}
+ },
+ "Stephen Sondheim Theatre New York": {
+  "name": "Stephen Sondheim Theatre",
+  "stars": "4.7",
+  "reviews": "2,977",
+  "addr": "\n124 W 43rd St, New York, NY 10036",
+  "lat": "40.7558676",
+  "lng": "-73.9849002",
+  "hours": {}
+ },
+ "Studio 54 New York": {
+  "name": "Studio 54",
+  "stars": "4.6",
+  "reviews": "1,983",
+  "addr": "\n254 W 54th St, New York, NY 10019",
+  "lat": "40.7644056",
+  "lng": "-73.9837194",
+  "hours": {}
+ },
+ "TKTS Lincoln Center New York": {
+  "name": "TKTS Lincoln Center",
+  "stars": "4.6",
+  "reviews": "525",
+  "addr": "\n61 W 62nd St, New York, NY 10023",
+  "lat": "40.771079",
+  "lng": "-73.9827734",
+  "hours": {
+   "Friday": "11 AM–6 PM",
+   "Saturday": "11 AM–6 PM",
+   "Sunday": "Closed",
+   "Monday": "Closed",
+   "Tuesday": "11 AM–6 PM",
+   "Wednesday": "11 AM–6 PM",
+   "Thursday": "11 AM–6 PM"
+  }
+ },
+ "TKTS Times Square New York": {
+  "name": "TKTS Times Square",
+  "stars": "4.5",
+  "reviews": "3,655",
+  "addr": "\nBroadway at, W 47th St, New York, NY 10036",
+  "lat": "40.7591682",
+  "lng": "-73.984939",
+  "hours": {
+   "Friday": "3–8 PM",
+   "Saturday": "11 AM–8 PM",
+   "Sunday": "11 AM–7 PM",
+   "Monday": "3–8 PM",
+   "Tuesday": "3–8 PM",
+   "Wednesday": "11 AM–8 PM",
+   "Thursday": "11 AM–8 PM"
+  }
+ },
+ "Vivian Beaumont Theater (Lincoln Center) New York": {
+  "name": "Vivian Beaumont Theater",
+  "stars": "4.7",
+  "reviews": "1,014",
+  "addr": "\n150 W 65th St, New York, NY 10023",
+  "lat": "40.7736657",
+  "lng": "-73.9841433",
+  "hours": {}
+ },
+ "Walter Kerr Theatre New York": {
+  "name": "Walter Kerr Theatre",
+  "stars": "4.7",
+  "reviews": "2,924",
+  "addr": "\n219 W 48th St, New York, NY 10036",
+  "lat": "40.760724",
+  "lng": "-73.985667",
+  "hours": {}
+ },
+ "Winter Garden Theatre New York": {
+  "name": "Winter Garden Theatre",
+  "stars": "4.8",
+  "reviews": "5,902",
+  "addr": "\n1634 Broadway, New York, NY 10019",
+  "lat": "40.7617111",
+  "lng": "-73.983725",
+  "hours": {}
+ },
+ "2 Bros Pizza St Marks Place New York": {
+  "name": "2 Bros Pizza",
+  "stars": "4.4",
+  "reviews": "1,347",
+  "addr": "\n32 St Marks Pl, New York, NY 10003",
+  "lat": "40.728717",
+  "lng": "-73.988457",
+  "hours": {}
+ },
+ "9/11 Memorial & Museum New York": {
+  "name": "9/11 Memorial & Museum",
+  "stars": "4.8",
+  "reviews": "96,484",
+  "addr": "\n180 Greenwich St, New York, NY 10007",
+  "lat": "40.7115776",
+  "lng": "-74.0133362",
+  "hours": {}
+ },
+ "9/11 Memorial plaza New York": {
+  "name": "9/11 Memorial & Museum",
+  "stars": "4.8",
+  "reviews": "96,484",
+  "addr": "\n180 Greenwich St, New York, NY 10007",
+  "lat": "40.7115776",
+  "lng": "-74.0133362",
+  "hours": {}
+ },
+ "American Folk Art Museum New York": {
+  "name": "American Folk Art Museum",
+  "stars": "4.4",
+  "reviews": "841",
+  "addr": "\n2 Lincoln Square, New York, NY 10023",
+  "lat": "40.7732389",
+  "lng": "-73.9814889",
+  "hours": {
+   "Friday": "11:30 AM–6 PM",
+   "Saturday": "11:30 AM–6 PM",
+   "Sunday": "11:30 AM–6 PM",
+   "Monday": "Closed",
+   "Tuesday": "11:30 AM–5 PM",
+   "Wednesday": "11:30 AM–6 PM",
+   "Thursday": "11:30 AM–6 PM"
+  }
+ },
+ "American Museum of Natural History New York": {
+  "name": "American Museum of Natural History",
+  "stars": "4.6",
+  "reviews": "27,534",
+  "addr": "\n200 Central Prk W, New York, NY 10024",
+  "lat": "40.7813241",
+  "lng": "-73.9739882",
+  "hours": {
+   "Friday": "10 AM–5:30 PM",
+   "Saturday": "10 AM–5:30 PM",
+   "Sunday": "10 AM–5:30 PM",
+   "Monday": "10 AM–5:30 PM",
+   "Tuesday": "10 AM–5:30 PM",
+   "Wednesday": "10 AM–5:30 PM",
+   "Thursday": "10 AM–5:30 PM"
+  }
+ },
+ "Arthur's Tavern New York": {
+  "name": "Arthur's Tavern",
+  "stars": "4.3",
+  "reviews": "1,131",
+  "addr": "\n57 Grove St, New York, NY 10014",
+  "lat": "40.7332013",
+  "lng": "-74.0034518",
+  "hours": {
+   "Friday": "5 PM–4 AM",
+   "Saturday": "5 PM–4 AM",
+   "Sunday": "2 PM–2 AM",
+   "Monday": "5 PM–2 AM",
+   "Tuesday": "5 PM–2 AM",
+   "Wednesday": "5 PM–2 AM",
+   "Thursday": "5 PM–2 AM"
+  }
+ },
+ "Asia Society Museum New York": {
+  "name": "Asia Society and Museum",
+  "stars": "4.5",
+  "reviews": "621",
+  "addr": "\n725 Park Ave, New York, NY 10021",
+  "lat": "40.7699738",
+  "lng": "-73.964402",
+  "hours": {
+   "Friday": "11 AM–5 PM",
+   "Saturday": "11 AM–5 PM",
+   "Sunday": "11 AM–5 PM",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "11 AM–5 PM",
+   "Thursday": "11 AM–5 PM"
+  }
+ },
+ "Balthazar New York": {
+  "name": "Balthazar",
+  "stars": "4.4",
+  "reviews": "8,133",
+  "addr": "\n80 Spring St, New York, NY 10012",
+  "lat": "40.722668",
+  "lng": "-73.9982298",
+  "hours": {
+   "Friday": "8 AM–12 AM",
+   "Saturday": "8:30 AM–12 AM",
+   "Sunday": "8:30 AM–12 AM",
+   "Monday": "8 AM–12 AM",
+   "Tuesday": "8 AM–12 AM",
+   "Wednesday": "8 AM–12 AM",
+   "Thursday": "8 AM–12 AM"
+  }
+ },
+ "Bank of America Winter Village at Bryant Park New York": {
+  "name": "Bank of America Winter Village at Bryant Park",
+  "stars": "4.6",
+  "reviews": "1,661",
+  "addr": "\n41st Street and, 6th Ave, New York, NY 10018",
+  "lat": "40.7537764",
+  "lng": "-73.9835764",
+  "hours": {
+   "Friday": "8 AM–10 PM",
+   "Saturday": "8 AM–10 PM",
+   "Sunday": "8 AM–10 PM",
+   "Monday": "8 AM–10 PM",
+   "Tuesday": "8 AM–10 PM",
+   "Wednesday": "8 AM–10 PM",
+   "Thursday": "8 AM–10 PM"
+  }
+ },
+ "Bill's Place Harlem New York": {
+  "name": "Bill's Place",
+  "stars": "4.8",
+  "reviews": "422",
+  "addr": "\n148 W 133rd St, New York, NY 10030",
+  "lat": "40.8133745",
+  "lng": "-73.9436433",
+  "hours": {
+   "Friday": "6:30–11 PM",
+   "Saturday": "6:30–11 PM",
+   "Sunday": "Closed",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "Closed",
+   "Thursday": "Closed"
+  }
+ },
+ "Birdland Jazz Club New York": {
+  "name": "Birdland Jazz Club",
+  "stars": "4.7",
+  "reviews": "5,228",
+  "addr": "\n315 W 44th St, New York, NY 10036",
+  "lat": "40.7590889",
+  "lng": "-73.9897175",
+  "hours": {
+   "Friday": "4:30 PM–12 AM",
+   "Saturday": "4:30 PM–12 AM",
+   "Sunday": "4:30 PM–12 AM",
+   "Monday": "4:30 PM–12 AM",
+   "Tuesday": "4:30–11:30 PM",
+   "Wednesday": "4:30–11:30 PM",
+   "Thursday": "4:30–11:30 PM"
+  }
+ },
+ "Blue Note Jazz Club New York": {
+  "name": "Blue Note",
+  "stars": "4.2",
+  "reviews": "5,818",
+  "addr": "\n131 W 3rd St, New York, NY 10012",
+  "lat": "40.7309083",
+  "lng": "-74.0006557",
+  "hours": {
+   "Friday": "6 PM–12 AM",
+   "Saturday": "6 PM–12 AM",
+   "Sunday": "11 AM–12 AM",
+   "Monday": "6 PM–12 AM",
+   "Tuesday": "6 PM–12 AM",
+   "Wednesday": "6 PM–12 AM",
+   "Thursday": "6 PM–12 AM"
+  }
+ },
+ "Brooklyn Botanic Garden New York": {
+  "name": "Brooklyn Botanic Garden",
+  "stars": "4.7",
+  "reviews": "15,612",
+  "addr": "\nBrooklyn, NY 11238",
+  "lat": "40.6685798",
+  "lng": "-73.9644696",
+  "hours": {
+   "Friday": "10 AM–3:30 PM",
+   "Saturday": "10 AM–3:30 PM",
+   "Sunday": "10 AM–3:30 PM",
+   "Monday": "Closed",
+   "Tuesday": "10 AM–3:30 PM",
+   "Wednesday": "10 AM–3:30 PM",
+   "Thursday": "10 AM–3:30 PM"
+  }
+ },
+ "Brooklyn Bridge walk New York": {
+  "name": "Brooklyn Bridge",
+  "stars": "4.8",
+  "reviews": "95,314",
+  "addr": "\nNew York, NY 10038",
+  "lat": "40.7060855",
+  "lng": "-73.9968643",
+  "hours": {}
+ },
+ "Brooklyn Museum New York": {
+  "name": "Brooklyn Museum",
+  "stars": "4.7",
+  "reviews": "10,587",
+  "addr": "\n200 Eastern Pkwy, Brooklyn, NY 11238",
+  "lat": "40.6712062",
+  "lng": "-73.9636306",
+  "hours": {}
+ },
+ "Bryant Park Winter Village New York": {
+  "name": "Bryant Park Winter Village",
+  "stars": "4.6",
+  "reviews": "2,421",
+  "addr": "\n42nd Street and, 6th Ave, New York, NY 10018",
+  "lat": "40.7535021",
+  "lng": "-73.983585",
+  "hours": {
+   "Friday": "7 AM–12 AM",
+   "Saturday": "7 AM–12 AM",
+   "Sunday": "7 AM–12 AM",
+   "Monday": "7 AM–12 AM",
+   "Tuesday": "7 AM–12 AM",
+   "Wednesday": "7 AM–12 AM",
+   "Thursday": "7 AM–12 AM"
+  }
+ },
+ "Carnegie Hall New York": {
+  "name": "Carnegie Hall",
+  "stars": "4.7",
+  "reviews": "10,221",
+  "addr": "\n57th Street and, 7th Ave, New York, NY 10019",
+  "lat": "40.7651258",
+  "lng": "-73.9799236",
+  "hours": {}
+ },
+ "Castle Clinton New York": {
+  "name": "Castle Clinton National Monument",
+  "stars": "4.4",
+  "reviews": "21,715",
+  "addr": "\nNew York, NY 10004",
+  "lat": "40.7034401",
+  "lng": "-74.0168023",
+  "hours": {
+   "Friday": "8 AM–5 PM",
+   "Saturday": "8 AM–5 PM",
+   "Sunday": "8 AM–5 PM",
+   "Monday": "8 AM–5 PM",
+   "Tuesday": "8 AM–5 PM",
+   "Wednesday": "8 AM–5 PM",
+   "Thursday": "8 AM–5 PM"
+  }
+ },
+ "Central Park New York": {
+  "name": "Central Park",
+  "stars": "4.8",
+  "reviews": "304,484",
+  "addr": "\nNew York, NY",
+  "lat": "40.7825547",
+  "lng": "-73.9655834",
+  "hours": {
+   "Friday": "6 AM–1 AM",
+   "Saturday": "6 AM–1 AM",
+   "Sunday": "6 AM–1 AM",
+   "Monday": "6 AM–1 AM",
+   "Tuesday": "6 AM–1 AM",
+   "Wednesday": "6 AM–1 AM",
+   "Thursday": "6 AM–1 AM"
+  }
+ },
+ "Century 21 Cortlandt Street New York": {
+  "name": "Century 21 NYC",
+  "stars": "4.0",
+  "reviews": "2,318",
+  "addr": "\n22 Cortlandt St, New York, NY 10007",
+  "lat": "40.7104595",
+  "lng": "-74.0103894",
+  "hours": {
+   "Friday": "9 AM–9 PM",
+   "Saturday": "9 AM–9 PM",
+   "Sunday": "11 AM–9 PM",
+   "Monday": "9 AM–9 PM",
+   "Tuesday": "9 AM–9 PM",
+   "Wednesday": "9 AM–9 PM",
+   "Thursday": "9 AM–9 PM"
+  }
+ },
+ "Columbus Circle Holiday Market New York": {
+  "name": "Columbus Circle Holiday Market by Urbanspace",
+  "stars": "4.4",
+  "reviews": "486",
+  "addr": "\nColumbus Cir &, Central Park S, New York, NY 10019",
+  "lat": "40.7680532",
+  "lng": "-73.9813359",
+  "hours": {}
+ },
+ "Comedy Cellar New York": {
+  "name": "Comedy Cellar",
+  "stars": "4.8",
+  "reviews": "8,554",
+  "addr": "\n117 MacDougal St, New York, NY 10012",
+  "lat": "40.7302002",
+  "lng": "-74.0005639",
+  "hours": {
+   "Friday": "11 AM–3 AM",
+   "Saturday": "11 AM–3 AM",
+   "Sunday": "11 AM–3 AM",
+   "Monday": "11 AM–3 AM",
+   "Tuesday": "11 AM–3 AM",
+   "Wednesday": "11 AM–3 AM",
+   "Thursday": "11 AM–3 AM"
+  }
+ },
+ "Cooper Hewitt, Smithsonian Design Museum New York": {
+  "name": "Cooper Hewitt, Smithsonian Design Museum",
+  "stars": "4.4",
+  "reviews": "3,193",
+  "addr": "\n2 E 91st St, New York, NY 10128",
+  "lat": "40.7843958",
+  "lng": "-73.9578732",
+  "hours": {
+   "Friday": "10 AM–6 PM",
+   "Saturday": "10 AM–6 PM",
+   "Sunday": "10 AM–6 PM",
+   "Monday": "10 AM–6 PM",
+   "Tuesday": "10 AM–6 PM",
+   "Wednesday": "10 AM–6 PM",
+   "Thursday": "10 AM–6 PM"
+  }
+ },
+ "Cull & Pistol New York": {
+  "name": "Cull & Pistol",
+  "stars": "4.6",
+  "reviews": "1,266",
+  "addr": "\n75 9th Ave, New York, NY 10011",
+  "lat": "40.742553",
+  "lng": "-74.006052",
+  "hours": {}
+ },
+ "David Geffen Hall New York": {
+  "name": "David Geffen Hall",
+  "stars": "4.7",
+  "reviews": "1,721",
+  "addr": "\n10 Lincoln Center Plaza, New York, NY 10023",
+  "lat": "40.7728691",
+  "lng": "-73.9831009",
+  "hours": {}
+ },
+ "David H. Koch Theater New York": {
+  "name": "David H. Koch Theater",
+  "stars": "4.8",
+  "reviews": "2,212",
+  "addr": "\n20 Lincoln Center Plaza, New York, NY 10023",
+  "lat": "40.7718737",
+  "lng": "-73.9836184",
+  "hours": {}
+ },
+ "Dia Chelsea New York": {
+  "name": "Dia Chelsea",
+  "stars": "4.7",
+  "reviews": "117",
+  "addr": "\n537 W 22nd St, New York, NY 10011",
+  "lat": "40.747818",
+  "lng": "-74.006299",
+  "hours": {
+   "Friday": "12–6 PM",
+   "Saturday": "12–6 PM",
+   "Sunday": "Closed",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "12–6 PM",
+   "Thursday": "12–6 PM"
+  }
+ },
+ "Dizzy's Club New York": {
+  "name": "Dizzy's Club",
+  "stars": "4.6",
+  "reviews": "1,359",
+  "addr": "\n10 Columbus Cir, New York, NY 10019",
+  "lat": "40.7685594",
+  "lng": "-73.9830762",
+  "hours": {
+   "Friday": "6–11 PM",
+   "Saturday": "6–11 PM",
+   "Sunday": "6–11 PM",
+   "Monday": "6–11 PM",
+   "Tuesday": "6–11 PM",
+   "Wednesday": "6–11 PM",
+   "Thursday": "6–11 PM"
+  }
+ },
+ "Dyker Heights Christmas Lights New York": {
+  "name": "Dyker Heights Christmas Lights",
+  "stars": "4.7",
+  "reviews": "3,281",
+  "addr": "\n1072 80th St 1st. Floor, Brooklyn, NY 11228",
+  "lat": "40.6201334",
+  "lng": "-74.015346",
+  "hours": {
+   "Friday": "Open 24 hours",
+   "Saturday": "Open 24 hours",
+   "Sunday": "Open 24 hours",
+   "Monday": "Open 24 hours",
+   "Tuesday": "Open 24 hours",
+   "Wednesday": "Open 24 hours",
+   "Thursday": "Open 24 hours"
+  }
+ },
+ "Edge Hudson Yards New York": {
+  "name": "Edge NYC",
+  "stars": "4.6",
+  "reviews": "34,697",
+  "addr": "\n30 Hudson Yards, New York, NY 10001",
+  "lat": "40.7540672",
+  "lng": "-74.0012776",
+  "hours": {
+   "Friday": "9 AM–10 PM",
+   "Saturday": "9 AM–10 PM",
+   "Sunday": "9 AM–10 PM",
+   "Monday": "9 AM–10 PM",
+   "Tuesday": "9 AM–10 PM",
+   "Wednesday": "9 AM–10 PM",
+   "Thursday": "9 AM–10 PM"
+  }
+ },
+ "El Museo del Barrio New York": {
+  "name": "El Museo del Barrio",
+  "stars": "4.4",
+  "reviews": "975",
+  "addr": "\n1230 5th Ave, New York, NY 10029",
+  "lat": "40.7931183",
+  "lng": "-73.9514063",
+  "hours": {
+   "Friday": "11 AM–5 PM",
+   "Saturday": "11 AM–5 PM",
+   "Sunday": "11 AM–5 PM",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "Closed",
+   "Thursday": "11 AM–5 PM"
+  }
+ },
+ "Empire State Building New York": {
+  "name": "Empire State Building",
+  "stars": "4.7",
+  "reviews": "132,136",
+  "addr": "\n20 W 34th St., New York, NY 10001",
+  "lat": "40.7484405",
+  "lng": "-73.9856644",
+  "hours": {
+   "Friday": "10 AM–10 PM",
+   "Saturday": "9 AM–10 PM",
+   "Sunday": "9 AM–10 PM",
+   "Monday": "9 AM–10 PM",
+   "Tuesday": "10 AM–10 PM",
+   "Wednesday": "10 AM–10 PM",
+   "Thursday": "10 AM–10 PM"
+  }
+ },
+ "Film Forum New York": {
+  "name": "Film Forum",
+  "stars": "4.7",
+  "reviews": "1,282",
+  "addr": "\n209 W Houston St, New York, NY 10014",
+  "lat": "40.7284097",
+  "lng": "-74.00433",
+  "hours": {}
+ },
+ "Fraunces Tavern Museum New York": {
+  "name": "Fraunces Tavern Museum",
+  "stars": "4.8",
+  "reviews": "158",
+  "addr": "\n54 Pearl St 2nd floor, New York, NY 10004",
+  "lat": "40.703404",
+  "lng": "-74.011297",
+  "hours": {
+   "Friday": "12–5 PM",
+   "Saturday": "12–5 PM",
+   "Sunday": "12–5 PM",
+   "Monday": "12–5 PM",
+   "Tuesday": "12–5 PM",
+   "Wednesday": "12–5 PM",
+   "Thursday": "12–5 PM"
+  }
+ },
+ "Governors Island New York": {
+  "name": "Governors Island",
+  "stars": "4.7",
+  "reviews": "1,472",
+  "addr": "\nNew York, NY 11231",
+  "lat": "40.6894501",
+  "lng": "-74.016792",
+  "hours": {}
+ },
+ "Grand Bazaar NYC 100 W 77th St": {
+  "name": "Grand Bazaar NYC",
+  "stars": "4.2",
+  "reviews": "2,351",
+  "addr": "\n100 W 77th St, New York, NY 10024",
+  "lat": "40.7803915",
+  "lng": "-73.9770625",
+  "hours": {
+   "Friday": "Closed",
+   "Saturday": "10 AM–5 PM",
+   "Sunday": "10 AM–5 PM",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "Closed",
+   "Thursday": "Closed"
+  }
+ },
+ "Grand Central Holiday Fair New York": {
+  "name": "Grand Central Market",
+  "stars": "4.4",
+  "reviews": "1,601",
+  "addr": "\n89 E 42nd St, New York, NY 10017",
+  "lat": "40.7525596",
+  "lng": "-73.9768066",
+  "hours": {
+   "Friday": "7 AM–8 PM",
+   "Saturday": "10 AM–7 PM",
+   "Sunday": "11 AM–6 PM",
+   "Monday": "7 AM–8 PM",
+   "Tuesday": "7 AM–8 PM",
+   "Wednesday": "7 AM–8 PM",
+   "Thursday": "7 AM–8 PM"
+  }
+ },
+ "Grand Central Terminal New York": {
+  "name": "Grand Central",
+  "stars": "4.7",
+  "reviews": "8,362",
+  "addr": "\n89 E 42nd St, New York, NY 10017",
+  "lat": "40.7533582",
+  "lng": "-73.9768041",
+  "hours": {}
+ },
+ "Hispanic Society Museum & Library New York": {
+  "name": "Hispanic Society Museum & Library",
+  "stars": "4.5",
+  "reviews": "244",
+  "addr": "\n3741 Broadway, New York, NY 10032",
+  "lat": "40.833183",
+  "lng": "-73.946091",
+  "hours": {
+   "Friday": "12–5 PM",
+   "Saturday": "12–5 PM",
+   "Sunday": "12–5 PM",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "Closed",
+   "Thursday": "12–5 PM"
+  }
+ },
+ "IFC Center New York": {
+  "name": "IFC Center",
+  "stars": "4.5",
+  "reviews": "1,791",
+  "addr": "\n323 6th Ave, New York, NY 10014",
+  "lat": "40.7312056",
+  "lng": "-74.0016722",
+  "hours": {}
+ },
+ "Intrepid Museum New York": {
+  "name": "Intrepid Museum",
+  "stars": "4.7",
+  "reviews": "47,966",
+  "addr": "\nPier 86, W 46th St, New York, NY 10036",
+  "lat": "40.7648801",
+  "lng": "-74.0008306",
+  "hours": {}
+ },
+ "Japan Society Gallery New York": {
+  "name": "Japan Society",
+  "stars": "4.6",
+  "reviews": "761",
+  "addr": "\n333 E 47th St, New York, NY 10017",
+  "lat": "40.75251",
+  "lng": "-73.968287",
+  "hours": {
+   "Friday": "11 AM–5 PM",
+   "Saturday": "12–6 PM",
+   "Sunday": "12–6 PM",
+   "Monday": "Closed",
+   "Tuesday": "11 AM–5 PM",
+   "Wednesday": "11 AM–5 PM",
+   "Thursday": "11 AM–5 PM"
+  }
+ },
+ "Jazz at Lincoln Center New York": {
+  "name": "Jazz At Lincoln Center",
+  "stars": "4.8",
+  "reviews": "1,338",
+  "addr": "\n10 Columbus Cir, New York, NY 10023",
+  "lat": "40.7686693",
+  "lng": "-73.9828166",
+  "hours": {}
+ },
+ "Katz's Delicatessen New York": {
+  "name": "Katz's Delicatessen",
+  "stars": "4.5",
+  "reviews": "57,143",
+  "addr": "\n205 E Houston St, New York, NY 10002",
+  "lat": "40.722233",
+  "lng": "-73.987429",
+  "hours": {
+   "Friday": "8 AM–11:30 PM",
+   "Saturday": "Open 24 hours",
+   "Sunday": "12 AM–11 PM",
+   "Monday": "8 AM–11 PM",
+   "Tuesday": "8 AM–11 PM",
+   "Wednesday": "8 AM–11 PM",
+   "Thursday": "8 AM–11 PM"
+  }
+ },
+ "La Pecora Bianca Theatre District New York": {
+  "name": "La Pecora Bianca Theater District",
+  "stars": "4.7",
+  "reviews": "647",
+  "addr": "\n1633 Broadway, New York, NY 10019",
+  "lat": "40.7616094",
+  "lng": "-73.9837251",
+  "hours": {
+   "Friday": "11:30 AM–12 AM",
+   "Saturday": "10 AM–12 AM",
+   "Sunday": "10 AM–10 PM",
+   "Monday": "11:30 AM–10 PM",
+   "Tuesday": "11:30 AM–11:30 PM",
+   "Wednesday": "11 AM–11:30 PM",
+   "Thursday": "11:30 AM–12 AM"
+  }
+ },
+ "Leslie-Lohman Museum of Art New York": {
+  "name": "Leslie-Lohman Museum of Art",
+  "stars": "4.5",
+  "reviews": "268",
+  "addr": "\n26 Wooster St, New York, NY 10013",
+  "lat": "40.721669",
+  "lng": "-74.00309",
+  "hours": {
+   "Friday": "12–6 PM",
+   "Saturday": "12–6 PM",
+   "Sunday": "12–6 PM",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "12–6 PM",
+   "Thursday": "12–6 PM"
+  }
+ },
+ "Lincoln Center New York": {
+  "name": "Lincoln Center for the Performing Arts",
+  "stars": "4.8",
+  "reviews": "22,478",
+  "addr": "\nLincoln Center Plaza, New York, NY 10023",
+  "lat": "40.7724641",
+  "lng": "-73.9834889",
+  "hours": {}
+ },
+ "Little Island New York": {
+  "name": "Little Island",
+  "stars": "4.7",
+  "reviews": "18,246",
+  "addr": "\nLittle Island, Pier 55 at Hudson River Park, Hudson River Greenway, New York, NY 10014",
+  "lat": "40.7420024",
+  "lng": "-74.010299",
+  "hours": {
+   "Friday": "6 AM–9 PM",
+   "Saturday": "6 AM–9 PM",
+   "Sunday": "6 AM–9 PM",
+   "Monday": "6 AM–9 PM",
+   "Tuesday": "6 AM–9 PM",
+   "Wednesday": "6 AM–9 PM",
+   "Thursday": "6 AM–9 PM"
+  }
+ },
+ "Louis Armstrong House Museum New York": {
+  "name": "Louis Armstrong House Museum",
+  "stars": "4.7",
+  "reviews": "742",
+  "addr": "\n34-56 107th St, Corona, NY 11368",
+  "lat": "40.7545794",
+  "lng": "-73.861519",
+  "hours": {
+   "Friday": "11 AM–4 PM",
+   "Saturday": "11 AM–4 PM",
+   "Sunday": "Closed",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "Closed",
+   "Thursday": "11 AM–4 PM"
+  }
+ },
+ "Luminaries at Brookfield Place New York": {
+  "name": "Brookfield Place",
+  "stars": "4.6",
+  "reviews": "22,650",
+  "addr": "\n230 Vesey St, New York, NY 10281",
+  "lat": "40.7127825",
+  "lng": "-74.0152565",
+  "hours": {
+   "Friday": "10 AM–8 PM",
+   "Saturday": "10 AM–8 PM",
+   "Sunday": "11 AM–6 PM",
+   "Monday": "10 AM–8 PM",
+   "Tuesday": "10 AM–8 PM",
+   "Wednesday": "10 AM–8 PM",
+   "Thursday": "10 AM–8 PM"
+  }
+ },
+ "Macy's Herald Square New York": {
+  "name": "Macy's",
+  "stars": "4.4",
+  "reviews": "82,499",
+  "addr": "\n151 W 34th St., New York, NY 10001",
+  "lat": "40.7504817",
+  "lng": "-73.9882938",
+  "hours": {}
+ },
+ "Merchant's House Museum New York": {
+  "name": "Merchant's House Museum",
+  "stars": "4.7",
+  "reviews": "571",
+  "addr": "\n29 E 4th St, New York, NY 10003",
+  "lat": "40.727665",
+  "lng": "-73.99234",
+  "hours": {
+   "Friday": "12–5 PM",
+   "Saturday": "12–5 PM",
+   "Sunday": "12–5 PM",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "12–5 PM",
+   "Thursday": "12–5 PM"
+  }
+ },
+ "Metropolitan Opera House New York": {
+  "name": "Metropolitan Opera House",
+  "stars": "4.8",
+  "reviews": "7,405",
+  "addr": "\n30 Lincoln Center Plaza, New York, NY 10023",
+  "lat": "40.7727076",
+  "lng": "-73.9839082",
+  "hours": {}
+ },
+ "Mezzrow jazz New York": {
+  "name": "Mezzrow",
+  "stars": "4.6",
+  "reviews": "1,420",
+  "addr": "\n163 W 10th St, New York, NY 10014",
+  "lat": "40.7346",
+  "lng": "-74.001924",
+  "hours": {
+   "Friday": "5:30 PM–1 AM",
+   "Saturday": "5:30 PM–1 AM",
+   "Sunday": "5:30 PM–1 AM",
+   "Monday": "5:30 PM–1 AM",
+   "Tuesday": "5:30 PM–1 AM",
+   "Wednesday": "5:30 PM–1 AM",
+   "Thursday": "5:30 PM–1 AM"
+  }
+ },
+ "MoMA PS1 New York": {
+  "name": "MoMA PS1",
+  "stars": "4.4",
+  "reviews": "3,440",
+  "addr": "\n22-25 Jackson Ave, Queens, NY 11101",
+  "lat": "40.7456014",
+  "lng": "-73.947097",
+  "hours": {
+   "Friday": "12–6 PM",
+   "Saturday": "10 AM–6 PM",
+   "Sunday": "12–6 PM",
+   "Monday": "12–6 PM",
+   "Tuesday": "Closed",
+   "Wednesday": "Closed",
+   "Thursday": "12–6 PM"
+  }
+ },
+ "Museum of Arts and Design (MAD) New York": {
+  "name": "Museum of Arts and Design",
+  "stars": "4.2",
+  "reviews": "1,961",
+  "addr": "\n2 Columbus Cir, New York, NY 10019",
+  "lat": "40.767375",
+  "lng": "-73.9819472",
+  "hours": {
+   "Friday": "10 AM–6 PM",
+   "Saturday": "10 AM–6 PM",
+   "Sunday": "10 AM–6 PM",
+   "Monday": "Closed",
+   "Tuesday": "10 AM–6 PM",
+   "Wednesday": "12–8 PM",
+   "Thursday": "10 AM–6 PM"
+  }
+ },
+ "Museum of Jewish Heritage New York": {
+  "name": "Museum of Jewish Heritage – A Living Memorial to the Holocaust",
+  "stars": "4.7",
+  "reviews": "1,774",
+  "addr": "\n36 Battery Pl, New York, NY 10280",
+  "lat": "40.706253",
+  "lng": "-74.018778",
+  "hours": {
+   "Friday": "10 AM–5 PM",
+   "Saturday": "Closed",
+   "Sunday": "10 AM–5 PM",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "10 AM–5 PM",
+   "Thursday": "10 AM–8 PM"
+  }
+ },
+ "Museum of Modern Art (MoMA) New York": {
+  "name": "The Museum of Modern Art",
+  "stars": "4.6",
+  "reviews": "62,078",
+  "addr": "\n11 W 53rd St, New York, NY 10019",
+  "lat": "40.7614327",
+  "lng": "-73.9776216",
+  "hours": {
+   "Friday": "10:30 AM–8:30 PM",
+   "Saturday": "10:30 AM–5:30 PM",
+   "Sunday": "10:30 AM–5:30 PM",
+   "Monday": "10:30 AM–5:30 PM",
+   "Tuesday": "10:30 AM–5:30 PM",
+   "Wednesday": "10:30 AM–5:30 PM",
+   "Thursday": "10:30 AM–5:30 PM"
+  }
+ },
+ "Museum of the City of New York New York": {
+  "name": "Museum of the City of New York",
+  "stars": "4.5",
+  "reviews": "6,556",
+  "addr": "\n1220 5th Ave, New York, NY 10029",
+  "lat": "40.7924939",
+  "lng": "-73.9519089",
+  "hours": {
+   "Friday": "10 AM–5 PM",
+   "Saturday": "10 AM–6 PM",
+   "Sunday": "10 AM–6 PM",
+   "Monday": "10 AM–5 PM",
+   "Tuesday": "10 AM–5 PM",
+   "Wednesday": "10 AM–9 PM",
+   "Thursday": "10 AM–5 PM"
+  }
+ },
+ "Museum of the Moving Image New York": {
+  "name": "Museum of the Moving Image",
+  "stars": "4.6",
+  "reviews": "4,509",
+  "addr": "\n36-01 35th Ave, Queens, NY 11106",
+  "lat": "40.7563454",
+  "lng": "-73.9239496",
+  "hours": {
+   "Friday": "2–8 PM",
+   "Saturday": "11 AM–6 PM",
+   "Sunday": "11 AM–6 PM",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "Closed",
+   "Thursday": "2–6 PM"
+  }
+ },
+ "NYPL Stephen A. Schwarzman Building & Treasures New York": {
+  "name": "New York Public Library - Stephen A. Schwarzman Building",
+  "stars": "4.7",
+  "reviews": "8,994",
+  "addr": "\n476 5th Ave, New York, NY 10018",
+  "lat": "40.7531823",
+  "lng": "-73.9822534",
+  "hours": {
+   "Friday": "10 AM–6 PM",
+   "Saturday": "10 AM–6 PM",
+   "Sunday": "1–5 PM",
+   "Monday": "10 AM–6 PM",
+   "Tuesday": "10 AM–8 PM",
+   "Wednesday": "10 AM–8 PM",
+   "Thursday": "10 AM–6 PM"
+  }
+ },
+ "National Museum of the American Indian New York": {
+  "name": "National Museum of the American Indian",
+  "stars": "4.5",
+  "reviews": "6,116",
+  "addr": "\n1 Bowling Green, New York, NY 10004",
+  "lat": "40.7039861",
+  "lng": "-74.0136889",
+  "hours": {
+   "Friday": "10 AM–5 PM",
+   "Saturday": "10 AM–5 PM",
+   "Sunday": "10 AM–5 PM",
+   "Monday": "10 AM–5 PM",
+   "Tuesday": "10 AM–5 PM",
+   "Wednesday": "10 AM–5 PM",
+   "Thursday": "10 AM–5 PM"
+  }
+ },
+ "Neue Galerie New York": {
+  "name": "Neue Galerie New York",
+  "stars": "4.4",
+  "reviews": "3,224",
+  "addr": "\n1048 5th Ave, New York, NY 10028",
+  "lat": "40.781264",
+  "lng": "-73.9603267",
+  "hours": {
+   "Friday": "10 AM–6 PM",
+   "Saturday": "10 AM–6 PM",
+   "Sunday": "10 AM–6 PM",
+   "Monday": "10 AM–6 PM",
+   "Tuesday": "Closed",
+   "Wednesday": "10 AM–6 PM",
+   "Thursday": "10 AM–6 PM"
+  }
+ },
+ "New York Botanical Garden Holiday Train Show New York": {
+  "name": "Holiday Train Show, NYBG",
+  "stars": "4.6",
+  "reviews": "233",
+  "addr": "\n2900 Southern Blvd, Bronx, NY 10458",
+  "lat": "40.863973",
+  "lng": "-73.8818918",
+  "hours": {}
+ },
+ "New York Hall of Science New York": {
+  "name": "New York Hall of Science",
+  "stars": "4.5",
+  "reviews": "6,389",
+  "addr": "\n47-01 111th St, Corona, NY 11368",
+  "lat": "40.7472583",
+  "lng": "-73.8516925",
+  "hours": {
+   "Friday": "10 AM–5 PM",
+   "Saturday": "10 AM–5 PM",
+   "Sunday": "10 AM–5 PM",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "10 AM–5 PM",
+   "Thursday": "10 AM–5 PM"
+  }
+ },
+ "New York Transit Museum New York": {
+  "name": "New York Transit Museum",
+  "stars": "4.7",
+  "reviews": "6,681",
+  "addr": "\n99 Schermerhorn St, Brooklyn, NY 11201",
+  "lat": "40.69057",
+  "lng": "-73.9900678",
+  "hours": {
+   "Friday": "10 AM–4 PM",
+   "Saturday": "10 AM–4 PM",
+   "Sunday": "10 AM–4 PM",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "10 AM–4 PM",
+   "Thursday": "10 AM–4 PM"
+  }
+ },
+ "New-York Historical New York": {
+  "name": "The New York Historical",
+  "stars": "4.5",
+  "reviews": "824",
+  "addr": "\n170 Central Prk W, New York, NY 10024",
+  "lat": "40.7793487",
+  "lng": "-73.9739079",
+  "hours": {
+   "Friday": "11 AM–8 PM",
+   "Saturday": "11 AM–5 PM",
+   "Sunday": "11 AM–5 PM",
+   "Monday": "Closed",
+   "Tuesday": "11 AM–5 PM",
+   "Wednesday": "11 AM–5 PM",
+   "Thursday": "11 AM–5 PM"
+  }
+ },
+ "One World Observatory New York": {
+  "name": "One World Observatory",
+  "stars": "4.7",
+  "reviews": "26,745",
+  "addr": "\n117 West St, New York, NY 10007",
+  "lat": "40.7130062",
+  "lng": "-74.013173",
+  "hours": {
+   "Friday": "9 AM–9 PM",
+   "Saturday": "9 AM–9 PM",
+   "Sunday": "9 AM–9 PM",
+   "Monday": "9 AM–9 PM",
+   "Tuesday": "9 AM–9 PM",
+   "Wednesday": "9 AM–9 PM",
+   "Thursday": "9 AM–9 PM"
+  }
+ },
+ "Poster House New York": {
+  "name": "Poster House",
+  "stars": "4.7",
+  "reviews": "936",
+  "addr": "\n119 W 23rd St, New York, NY 10011",
+  "lat": "40.7435919",
+  "lng": "-73.9933284",
+  "hours": {}
+ },
+ "Queens Museum New York": {
+  "name": "Queens Museum",
+  "stars": "4.5",
+  "reviews": "3,733",
+  "addr": "\nFlushing Meadows Corona Park, Building, Corona, NY 11368",
+  "lat": "40.745914",
+  "lng": "-73.8467247",
+  "hours": {
+   "Friday": "12–5 PM",
+   "Saturday": "11 AM–5 PM",
+   "Sunday": "11 AM–5 PM",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "12–5 PM",
+   "Thursday": "12–4 PM"
+  }
+ },
+ "Radio City Music Hall New York": {
+  "name": "Radio City Music Hall",
+  "stars": "4.8",
+  "reviews": "28,424",
+  "addr": "\n1260 6th Ave, New York, NY 10020",
+  "lat": "40.759976",
+  "lng": "-73.9799772",
+  "hours": {}
+ },
+ "Rockefeller Center Christmas Tree New York": {
+  "name": "Rockefeller Center",
+  "stars": "4.7",
+  "reviews": "204,289",
+  "addr": "\n45 Rockefeller Plaza, New York, NY 10111",
+  "lat": "40.7587402",
+  "lng": "-73.9786736",
+  "hours": {}
+ },
+ "Roosevelt Island Tram New York": {
+  "name": "Roosevelt Island Tramway",
+  "stars": "4.7",
+  "reviews": "10,562",
+  "addr": "\n254 E 60th St, New York, NY 10022",
+  "lat": "40.7612789",
+  "lng": "-73.9641664",
+  "hours": {
+   "Friday": "6 AM–3:30 AM",
+   "Saturday": "6 AM–3:30 AM",
+   "Sunday": "6 AM–2 AM",
+   "Monday": "6 AM–2 AM",
+   "Tuesday": "6 AM–2 AM",
+   "Wednesday": "6 AM–2 AM",
+   "Thursday": "6 AM–2 AM"
+  }
+ },
+ "Roosevelt Island Tramway Manhattan Station": {
+  "name": "Roosevelt Island Tramway - Island station",
+  "stars": "4.7",
+  "reviews": "658",
+  "addr": "\nW Main St, New York, NY 10044",
+  "lat": "40.7572895",
+  "lng": "-73.9541162",
+  "hours": {
+   "Friday": "6 AM–3:30 AM",
+   "Saturday": "6 AM–3:30 AM",
+   "Sunday": "6 AM–2 AM",
+   "Monday": "6 AM–2 AM",
+   "Tuesday": "6 AM–2 AM",
+   "Wednesday": "6 AM–2 AM",
+   "Thursday": "6 AM–2 AM"
+  }
+ },
+ "SUMMIT One Vanderbilt New York": {
+  "name": "SUMMIT One Vanderbilt",
+  "stars": "4.7",
+  "reviews": "38,662",
+  "addr": "\n45 E 42nd St, New York, NY 10017",
+  "lat": "40.7527746",
+  "lng": "-73.9787253",
+  "hours": {
+   "Friday": "8 AM–12 AM",
+   "Saturday": "8 AM–12 AM",
+   "Sunday": "8 AM–12 AM",
+   "Monday": "8 AM–12 AM",
+   "Tuesday": "8 AM–12 AM",
+   "Wednesday": "8 AM–12 AM",
+   "Thursday": "8 AM–12 AM"
+  }
+ },
+ "Saks Fifth Avenue Holiday Light Show New York": {
+  "name": "Saks Fifth Avenue",
+  "stars": "4.4",
+  "reviews": "7,046",
+  "addr": "\n611 5th Ave, New York, NY 10022",
+  "lat": "40.758138",
+  "lng": "-73.9772561",
+  "hours": {}
+ },
+ "Schomburg Center for Research in Black Culture New York": {
+  "name": "Schomburg Center for Research in Black Culture - New York Public Library",
+  "stars": "4.6",
+  "reviews": "437",
+  "addr": "\n515 Malcolm X Blvd, New York, NY 10037",
+  "lat": "40.8145527",
+  "lng": "-73.9408948",
+  "hours": {
+   "Friday": "10 AM–6 PM",
+   "Saturday": "10 AM–6 PM",
+   "Sunday": "Closed",
+   "Monday": "10 AM–6 PM",
+   "Tuesday": "10 AM–6 PM",
+   "Wednesday": "10 AM–6 PM",
+   "Thursday": "10 AM–6 PM"
+  }
+ },
+ "Shu Jiao Fu Zhou New York": {
+  "name": "Shu Jiao Fu Zhou",
+  "stars": "4.6",
+  "reviews": "3,416",
+  "addr": "\n295 Grand St, New York, NY 10002",
+  "lat": "40.7174109",
+  "lng": "-73.9920876",
+  "hours": {
+   "Friday": "8 AM–8 PM",
+   "Saturday": "8 AM–8 PM",
+   "Sunday": "8 AM–8 PM",
+   "Monday": "8 AM–8 PM",
+   "Tuesday": "8 AM–8 PM",
+   "Wednesday": "8 AM–8 PM",
+   "Thursday": "8 AM–8 PM"
+  }
+ },
+ "Smalls Jazz Club New York": {
+  "name": "Smalls Jazz Club",
+  "stars": "4.6",
+  "reviews": "3,818",
+  "addr": "\n183 W 10th St, New York, NY 10014",
+  "lat": "40.7343873",
+  "lng": "-74.002765",
+  "hours": {
+   "Friday": "2 PM–4 AM",
+   "Saturday": "2 PM–4 AM",
+   "Sunday": "2 PM–4 AM",
+   "Monday": "6 PM–4 AM",
+   "Tuesday": "6 PM–4 AM",
+   "Wednesday": "6 PM–4 AM",
+   "Thursday": "2 PM–4 AM"
+  }
+ },
+ "Smoke Jazz Club New York": {
+  "name": "Smoke Jazz & Supper Club",
+  "stars": "4.5",
+  "reviews": "1,458",
+  "addr": "\n2751 Broadway, New York, NY 10025",
+  "lat": "40.8011101",
+  "lng": "-73.9682369",
+  "hours": {}
+ },
+ "Socrates Sculpture Park New York": {
+  "name": "Socrates Sculpture Park",
+  "stars": "4.4",
+  "reviews": "2,148",
+  "addr": "\n32-01 Vernon Blvd, Astoria, NY 11106",
+  "lat": "40.7688089",
+  "lng": "-73.9365099",
+  "hours": {}
+ },
+ "Solomon R. Guggenheim Museum New York": {
+  "name": "Solomon R. Guggenheim Museum",
+  "stars": "4.3",
+  "reviews": "27,179",
+  "addr": "\n1071 5th Ave, New York, NY 10128",
+  "lat": "40.7829796",
+  "lng": "-73.9589706",
+  "hours": {
+   "Friday": "10:30 AM–5:30 PM",
+   "Saturday": "10:30 AM–5:30 PM",
+   "Sunday": "10:30 AM–5:30 PM",
+   "Monday": "10:30 AM–5:30 PM",
+   "Tuesday": "10:30 AM–5:30 PM",
+   "Wednesday": "10:30 AM–5:30 PM",
+   "Thursday": "10:30 AM–5:30 PM"
+  }
+ },
+ "South Street Seaport Museum New York": {
+  "name": "Schermerhorn Row, South Street Seaport Museum",
+  "stars": "4.4",
+  "reviews": "244",
+  "addr": "\n12 Fulton St, New York, NY 10038",
+  "lat": "40.7066419",
+  "lng": "-74.0036687",
+  "hours": {
+   "Friday": "11 AM–5 PM",
+   "Saturday": "11 AM–5 PM",
+   "Sunday": "11 AM–5 PM",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "1–5 PM",
+   "Thursday": "1–5 PM"
+  }
+ },
+ "St. Paul's Church 190 Court St Brooklyn": {
+  "name": "Saint Paul's Roman Catholic Church",
+  "stars": "4.7",
+  "reviews": "87",
+  "addr": "\n234 Congress St, Brooklyn, NY 11201",
+  "lat": "40.6876923",
+  "lng": "-73.99411",
+  "hours": {}
+ },
+ "Staten Island Ferry New York": {
+  "name": "Whitehall Terminal",
+  "stars": "4.7",
+  "reviews": "10,008",
+  "addr": "\n4 Whitehall St, New York, NY 10004",
+  "lat": "40.7010853",
+  "lng": "-74.0131012",
+  "hours": {}
+ },
+ "Staten Island Ferry Whitehall Terminal New York": {
+  "name": "Whitehall Terminal",
+  "stars": "4.7",
+  "reviews": "10,008",
+  "addr": "\n4 Whitehall St, New York, NY 10004",
+  "lat": "40.7010853",
+  "lng": "-74.0131012",
+  "hours": {}
+ },
+ "Strand Bookstore New York": {
+  "name": "Strand Bookstore",
+  "stars": "4.8",
+  "reviews": "17,153",
+  "addr": "\n828 Broadway, New York, NY 10003",
+  "lat": "40.7332515",
+  "lng": "-73.9909532",
+  "hours": {
+   "Friday": "10 AM–9 PM",
+   "Saturday": "10 AM–9 PM",
+   "Sunday": "10 AM–9 PM",
+   "Monday": "10 AM–9 PM",
+   "Tuesday": "10 AM–9 PM",
+   "Wednesday": "10 AM–9 PM",
+   "Thursday": "10 AM–9 PM"
+  }
+ },
+ "Studio Museum in Harlem New York": {
+  "name": "The Studio Museum in Harlem",
+  "stars": "4.6",
+  "reviews": "532",
+  "addr": "\n144 W 125th St, New York, NY 10027",
+  "lat": "40.8082859",
+  "lng": "-73.9476926",
+  "hours": {
+   "Friday": "11 AM–9 PM",
+   "Saturday": "11 AM–6 PM",
+   "Sunday": "11 AM–6 PM",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "11 AM–6 PM",
+   "Thursday": "11 AM–6 PM"
+  }
+ },
+ "Tenement Museum New York": {
+  "name": "Tenement Museum",
+  "stars": "4.6",
+  "reviews": "6,128",
+  "addr": "\n103 Orchard St, New York, NY 10002",
+  "lat": "40.718818",
+  "lng": "-73.9900876",
+  "hours": {
+   "Friday": "10 AM–6 PM",
+   "Saturday": "10 AM–6 PM",
+   "Sunday": "10 AM–6 PM",
+   "Monday": "10 AM–6 PM",
+   "Tuesday": "10 AM–6 PM",
+   "Wednesday": "10 AM–6 PM",
+   "Thursday": "10 AM–6 PM"
+  }
+ },
+ "The Bronx Museum New York": {
+  "name": "The Bronx Museum of the Arts",
+  "stars": "4.4",
+  "reviews": "1,440",
+  "addr": "\n1040 Grand Concourse, Bronx, NY 10456",
+  "lat": "40.8311193",
+  "lng": "-73.9198562",
+  "hours": {
+   "Friday": "11 AM–6 PM",
+   "Saturday": "11 AM–6 PM",
+   "Sunday": "11 AM–6 PM",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "11 AM–6 PM",
+   "Thursday": "11 AM–6 PM"
+  }
+ },
+ "The Django New York": {
+  "name": "The Django",
+  "stars": "4.1",
+  "reviews": "1,335",
+  "addr": "\nThe Roxy Hotel, Cellar Level, 2 6th Ave, New York, NY 10013",
+  "lat": "40.7194085",
+  "lng": "-74.0049093",
+  "hours": {
+   "Friday": "6:30 PM–2 AM",
+   "Saturday": "6:30 PM–2 AM",
+   "Sunday": "6 PM–1 AM",
+   "Monday": "6:30 PM–2 AM",
+   "Tuesday": "6:30 PM–2 AM",
+   "Wednesday": "6:30 PM–2 AM",
+   "Thursday": "6:30 PM–2 AM"
+  }
+ },
+ "The Frick Collection New York": {
+  "name": "The Frick Collection",
+  "stars": "4.6",
+  "reviews": "5,317",
+  "addr": "\n1 E 70th St, New York, NY 10021",
+  "lat": "40.7710857",
+  "lng": "-73.9673861",
+  "hours": {
+   "Friday": "10:30 AM–5:30 PM",
+   "Saturday": "10:30 AM–5:30 PM",
+   "Sunday": "10:30 AM–5:30 PM",
+   "Monday": "10:30 AM–5:30 PM",
+   "Tuesday": "Closed",
+   "Wednesday": "10:30 AM–5:30 PM",
+   "Thursday": "10:30 AM–5:30 PM"
+  }
+ },
+ "The High Line New York": {
+  "name": "The High Line",
+  "stars": "4.7",
+  "reviews": "69,375",
+  "addr": "\nNew York, NY 10011",
+  "lat": "40.7479925",
+  "lng": "-74.0047649",
+  "hours": {
+   "Friday": "7 AM–8 PM",
+   "Saturday": "7 AM–8 PM",
+   "Sunday": "7 AM–8 PM",
+   "Monday": "7 AM–8 PM",
+   "Tuesday": "7 AM–8 PM",
+   "Wednesday": "7 AM–8 PM",
+   "Thursday": "7 AM–8 PM"
+  }
+ },
+ "The Jewish Museum New York": {
+  "name": "The Jewish Museum",
+  "stars": "4.4",
+  "reviews": "1,915",
+  "addr": "\n1109 5th Ave &, E 92nd St, New York, 10128",
+  "lat": "40.785334",
+  "lng": "-73.957351",
+  "hours": {
+   "Friday": "11 AM–4 PM",
+   "Saturday": "11 AM–6 PM",
+   "Sunday": "11 AM–6 PM",
+   "Monday": "11 AM–6 PM",
+   "Tuesday": "Closed",
+   "Wednesday": "Closed",
+   "Thursday": "11 AM–8 PM"
+  }
+ },
+ "The Met Cloisters New York": {
+  "name": "The Met Cloisters",
+  "stars": "4.8",
+  "reviews": "9,295",
+  "addr": "\n99 Margaret Corbin Dr, New York, NY 10040",
+  "lat": "40.8648628",
+  "lng": "-73.9317274",
+  "hours": {
+   "Friday": "10 AM–4:30 PM",
+   "Saturday": "10 AM–4:30 PM",
+   "Sunday": "10 AM–4:30 PM",
+   "Monday": "10 AM–4:30 PM",
+   "Tuesday": "10 AM–4:30 PM",
+   "Wednesday": "Closed",
+   "Thursday": "10 AM–4:30 PM"
+  }
+ },
+ "The Metropolitan Museum of Art New York": {
+  "name": "The Metropolitan Museum of Art",
+  "stars": "4.8",
+  "reviews": "95,950",
+  "addr": "\n1000 5th Ave, New York, NY 10028",
+  "lat": "40.7794366",
+  "lng": "-73.963244",
+  "hours": {
+   "Friday": "10 AM–9 PM",
+   "Saturday": "10 AM–9 PM",
+   "Sunday": "10 AM–5 PM",
+   "Monday": "10 AM–5 PM",
+   "Tuesday": "10 AM–5 PM",
+   "Wednesday": "Closed",
+   "Thursday": "10 AM–5 PM"
+  }
+ },
+ "The Morgan Library & Museum New York": {
+  "name": "The Morgan Library & Museum",
+  "stars": "4.7",
+  "reviews": "5,524",
+  "addr": "\n225 Madison Ave, New York, NY 10016",
+  "lat": "40.7492258",
+  "lng": "-73.9813971",
+  "hours": {
+   "Friday": "10:30 AM–8 PM",
+   "Saturday": "10:30 AM–5 PM",
+   "Sunday": "10:30 AM–5 PM",
+   "Monday": "Closed",
+   "Tuesday": "10:30 AM–5 PM",
+   "Wednesday": "10:30 AM–5 PM",
+   "Thursday": "10:30 AM–5 PM"
+  }
+ },
+ "The Museum at FIT New York": {
+  "name": "The Museum at FIT",
+  "stars": "4.5",
+  "reviews": "1,436",
+  "addr": "\n227 W 27th St, New York, NY 10001",
+  "lat": "40.7464494",
+  "lng": "-73.994427",
+  "hours": {
+   "Friday": "12–8 PM",
+   "Saturday": "10 AM–5 PM",
+   "Sunday": "10 AM–5 PM",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "12–8 PM",
+   "Thursday": "12–8 PM"
+  }
+ },
+ "The Noguchi Museum New York": {
+  "name": "The Noguchi Museum",
+  "stars": "4.7",
+  "reviews": "1,925",
+  "addr": "\n9-01 33rd Rd, Astoria, NY 11106",
+  "lat": "40.766813",
+  "lng": "-73.9380539",
+  "hours": {
+   "Friday": "10 AM–5 PM",
+   "Saturday": "10 AM–5 PM",
+   "Sunday": "10 AM–5 PM",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "10 AM–5 PM",
+   "Thursday": "10 AM–5 PM"
+  }
+ },
+ "The Rink at Bryant Park New York": {
+  "name": "Skating at Bryant Park",
+  "stars": "4.1",
+  "reviews": "545",
+  "addr": "\n5th Ave, New York, NY 10018",
+  "lat": "40.7536931",
+  "lng": "-73.9834296",
+  "hours": {
+   "Friday": "8 AM–10 PM",
+   "Saturday": "8 AM–10 PM",
+   "Sunday": "8 AM–10 PM",
+   "Monday": "8 AM–10 PM",
+   "Tuesday": "8 AM–10 PM",
+   "Wednesday": "8 AM–10 PM",
+   "Thursday": "8 AM–10 PM"
+  }
+ },
+ "The Rink at Rockefeller Center New York": {
+  "name": "The Rink At Rockefeller Center",
+  "stars": "4.5",
+  "reviews": "1,995",
+  "addr": "\n600 5th Avenue, Rockefeller Center, New York, NY 10020",
+  "lat": "40.7586996",
+  "lng": "-73.978375",
+  "hours": {
+   "Friday": "9 AM–12 AM",
+   "Saturday": "9 AM–12 AM",
+   "Sunday": "9 AM–12 AM",
+   "Monday": "9 AM–12 AM",
+   "Tuesday": "9 AM–12 AM",
+   "Wednesday": "9 AM–12 AM",
+   "Thursday": "9 AM–12 AM"
+  }
+ },
+ "The Skyscraper Museum New York": {
+  "name": "The Skyscraper Museum",
+  "stars": "4.1",
+  "reviews": "635",
+  "addr": "\n39 Battery Pl, New York, NY 10280",
+  "lat": "40.7057375",
+  "lng": "-74.017749",
+  "hours": {
+   "Friday": "12–6 PM",
+   "Saturday": "12–6 PM",
+   "Sunday": "Closed",
+   "Monday": "Closed",
+   "Tuesday": "Closed",
+   "Wednesday": "12–6 PM",
+   "Thursday": "12–6 PM"
+  }
+ },
+ "Top of the Rock New York": {
+  "name": "Top of The Rock",
+  "stars": "4.7",
+  "reviews": "95,070",
+  "addr": "\n30 Rockefeller Plaza, New York, NY 10112",
+  "lat": "40.7593495",
+  "lng": "-73.9794087",
+  "hours": {
+   "Friday": "8 AM–12 AM",
+   "Saturday": "8 AM–12 AM",
+   "Sunday": "8 AM–12 AM",
+   "Monday": "8 AM–12 AM",
+   "Tuesday": "8 AM–12 AM",
+   "Wednesday": "8 AM–12 AM",
+   "Thursday": "8 AM–12 AM"
+  }
+ },
+ "Union Square Holiday Market New York": {
+  "name": "Union Square Holiday Market",
+  "stars": "4.5",
+  "reviews": "3,598",
+  "addr": "\nE 14th St, New York, NY 10011",
+  "lat": "40.7353829",
+  "lng": "-73.9912243",
+  "hours": {
+   "Friday": "11 AM–9 PM",
+   "Saturday": "10 AM–9 PM",
+   "Sunday": "11 AM–8 PM",
+   "Monday": "11 AM–8 PM",
+   "Tuesday": "11 AM–8 PM",
+   "Wednesday": "11 AM–8 PM",
+   "Thursday": "11 AM–9 PM"
+  }
+ },
+ "Vanessa's Dumpling House New York": {
+  "name": "Vanessa's Dumpling House",
+  "stars": "4.3",
+  "reviews": "908",
+  "addr": "\n118A Eldridge St, New York, NY 10002",
+  "lat": "40.7183133",
+  "lng": "-73.9917561",
+  "hours": {
+   "Friday": "11 AM–9 PM",
+   "Saturday": "11 AM–9 PM",
+   "Sunday": "11 AM–9 PM",
+   "Monday": "11 AM–9 PM",
+   "Tuesday": "11 AM–9 PM",
+   "Wednesday": "11 AM–9 PM",
+   "Thursday": "11 AM–9 PM"
+  }
+ },
+ "Village Vanguard New York": {
+  "name": "Village Vanguard",
+  "stars": "4.6",
+  "reviews": "2,168",
+  "addr": "\n178 7th Ave S, New York, NY 10014",
+  "lat": "40.7360334",
+  "lng": "-74.0016548",
+  "hours": {
+   "Friday": "7 PM–12 AM",
+   "Saturday": "7 PM–12 AM",
+   "Sunday": "7 PM–12 AM",
+   "Monday": "7 PM–12 AM",
+   "Tuesday": "7 PM–12 AM",
+   "Wednesday": "7 PM–12 AM",
+   "Thursday": "7 PM–12 AM"
+  }
+ },
+ "Whitney Museum of American Art New York": {
+  "name": "Whitney Museum of American Art",
+  "stars": "4.5",
+  "reviews": "15,456",
+  "addr": "\n99 Gansevoort St, New York, NY 10014",
+  "lat": "40.7395877",
+  "lng": "-74.0088629",
+  "hours": {
+   "Friday": "10:30 AM–10 PM",
+   "Saturday": "10:30 AM–6 PM",
+   "Sunday": "10:30 AM–6 PM",
+   "Monday": "10:30 AM–6 PM",
+   "Tuesday": "Closed",
+   "Wednesday": "10:30 AM–6 PM",
+   "Thursday": "10:30 AM–6 PM"
+  }
+ },
+ "Wollman Rink New York": {
+  "name": "Wollman Rink",
+  "stars": "4.3",
+  "reviews": "1,229",
+  "addr": "\nQ29G+46, 830 5th Ave, New York, NY 10065",
+  "lat": "40.7677792",
+  "lng": "-73.9744673",
+  "hours": {
+   "Friday": "10 AM–10 PM",
+   "Saturday": "10 AM–10 PM",
+   "Sunday": "10 AM–10 PM",
+   "Monday": "10 AM–2:30 PM",
+   "Tuesday": "10 AM–2:30 PM",
+   "Wednesday": "10 AM–9 PM",
+   "Thursday": "10 AM–9 PM"
+  }
+ },
+ "Woodbury Common Premium Outlets": {
+  "name": "Woodbury Common Premium Outlets",
+  "stars": "4.5",
+  "reviews": "31,733",
+  "addr": "\n498 Red Apple Ct, Central Valley, NY 10917",
+  "lat": "41.3177184",
+  "lng": "-74.1257385",
+  "hours": {
+   "Friday": "9 AM–9 PM",
+   "Saturday": "9 AM–9 PM",
+   "Sunday": "9 AM–9 PM",
+   "Monday": "9 AM–9 PM",
+   "Tuesday": "9 AM–9 PM",
+   "Wednesday": "9 AM–9 PM",
+   "Thursday": "9 AM–9 PM"
+  }
+ },
+ "Joe's Pizza 7 Carmine St New York": {
+  "name": "Joe's Pizza",
+  "stars": "4.4",
+  "reviews": "10,862",
+  "addr": "\n7 Carmine St, New York, NY 10014",
+  "lat": "40.7306597",
+  "lng": "-74.0021707",
+  "hours": {
+   "Friday": "10 AM–4 AM",
+   "Saturday": "10 AM–4 AM",
+   "Sunday": "10 AM–3 AM",
+   "Monday": "10 AM–3 AM",
+   "Tuesday": "10 AM–3 AM",
+   "Wednesday": "10 AM–3 AM",
+   "Thursday": "10 AM–3 AM"
+  }
+ },
+ "Scarr's Pizza 35 Orchard St New York": {
+  "name": "Scarr's Pizza",
+  "stars": "4.3",
+  "reviews": "5,008",
+  "addr": "\n35 Orchard St, New York, NY 10002",
+  "lat": "40.7157238",
+  "lng": "-73.9916115",
+  "hours": {
+   "Friday": "11:30 AM–2 AM",
+   "Saturday": "11:30 AM–12 AM",
+   "Sunday": "11:30 AM–11 PM",
+   "Monday": "11:30 AM–11 PM",
+   "Tuesday": "11:30 AM–11 PM",
+   "Wednesday": "11:30 AM–11 PM",
+   "Thursday": "11:30 AM–12 AM"
+  }
+ },
+ "Prince Street Pizza 27 Prince St New York": {
+  "name": "Prince Street Pizza",
+  "stars": "4.4",
+  "reviews": "9,346",
+  "addr": "\n27 Prince St, New York, NY 10012",
+  "lat": "40.7230777",
+  "lng": "-73.9945444",
+  "hours": {}
+ },
+ "L'Industrie Pizzeria 104 Christopher St New York": {
+  "name": "L’industrie Pizzeria - West Village",
+  "stars": "4.7",
+  "reviews": "4,511",
+  "addr": "\n104 Christopher St, New York, NY 10014",
+  "lat": "40.7332224",
+  "lng": "-74.0049081",
+  "hours": {
+   "Friday": "12–10 PM",
+   "Saturday": "12–10 PM",
+   "Sunday": "12–10 PM",
+   "Monday": "12–10 PM",
+   "Tuesday": "12–10 PM",
+   "Wednesday": "12–10 PM",
+   "Thursday": "12–10 PM"
+  }
+ },
+ "The Halal Guys 53rd St and 6th Ave New York": {
+  "name": "The Halal Guys",
+  "stars": "4.3",
+  "reviews": "14,276",
+  "addr": "\n6th Avenue &, W 53rd St, New York, NY 10019",
+  "lat": "40.7617724",
+  "lng": "-73.9793516",
+  "hours": {
+   "Friday": "10 AM–5 AM",
+   "Saturday": "10 AM–5 AM",
+   "Sunday": "10 AM–4 AM",
+   "Monday": "10 AM–4 AM",
+   "Tuesday": "10 AM–4 AM",
+   "Wednesday": "10 AM–4 AM",
+   "Thursday": "10 AM–4 AM"
+  }
+ },
+ "Los Tacos No. 1 229 W 43rd St New York": {
+  "name": "LOS TACOS No.1",
+  "stars": "4.8",
+  "reviews": "16,685",
+  "addr": "\n229 W 43rd St, New York, NY 10036",
+  "lat": "40.7573976",
+  "lng": "-73.987463",
+  "hours": {}
+ },
+ "Mamoun's Falafel 119 MacDougal St New York": {
+  "name": "Mamoun's Falafel",
+  "stars": "4.5",
+  "reviews": "3,424",
+  "addr": "\n119 MacDougal St, New York, NY 10012",
+  "lat": "40.7302174",
+  "lng": "-74.0004276",
+  "hours": {}
+ },
+ "Gray's Papaya 2090 Broadway New York": {
+  "name": "Gray's Papaya",
+  "stars": "4.2",
+  "reviews": "6,971",
+  "addr": "\n2090 Broadway, New York, NY 10023",
+  "lat": "40.7783878",
+  "lng": "-73.9815659",
+  "hours": {}
+ },
+ "Crif Dogs 113 St Marks Pl New York": {
+  "name": "Crif Dogs",
+  "stars": "4.4",
+  "reviews": "937",
+  "addr": "\n113 St Marks Pl, New York, NY 10009",
+  "lat": "40.7270598",
+  "lng": "-73.9837997",
+  "hours": {}
+ },
+ "B&H Dairy 127 Second Ave New York": {
+  "name": "B&H Dairy",
+  "stars": "4.6",
+  "reviews": "927",
+  "addr": "\n127 2nd Ave, New York, NY 10003",
+  "lat": "40.7284734",
+  "lng": "-73.9880151",
+  "hours": {
+   "Friday": "7 AM–11 PM",
+   "Saturday": "7 AM–11 PM",
+   "Sunday": "7 AM–11 PM",
+   "Monday": "Closed",
+   "Tuesday": "7 AM–11 PM",
+   "Wednesday": "7 AM–11 PM",
+   "Thursday": "7 AM–11 PM"
+  }
+ },
+ "Liberty Bagels 260 W 35th St New York": {
+  "name": "Liberty Bagels Midtown",
+  "stars": "4.6",
+  "reviews": "5,147",
+  "addr": "\n260 W 35th St, New York, NY 10001",
+  "lat": "40.7524936",
+  "lng": "-73.9925297",
+  "hours": {
+   "Friday": "6 AM–5 PM",
+   "Saturday": "7 AM–5 PM",
+   "Sunday": "7 AM–5 PM",
+   "Monday": "6 AM–5 PM",
+   "Tuesday": "6 AM–5 PM",
+   "Wednesday": "6 AM–5 PM",
+   "Thursday": "6 AM–5 PM"
+  }
+ },
+ "Murray's Bagels 500 6th Ave New York": {
+  "name": "Murray's Bagels",
+  "stars": "4.1",
+  "reviews": "2,211",
+  "addr": "\n500 6th Ave, New York, NY 10011",
+  "lat": "40.7363806",
+  "lng": "-73.9972889",
+  "hours": {
+   "Friday": "6 AM–5 PM",
+   "Saturday": "7 AM–4 PM",
+   "Sunday": "7 AM–4 PM",
+   "Monday": "6 AM–5 PM",
+   "Tuesday": "6 AM–5 PM",
+   "Wednesday": "6 AM–5 PM",
+   "Thursday": "6 AM–5 PM"
+  }
+ },
+ "Tompkins Square Bagels 23 E 17th St New York": {
+  "name": "Tompkins Square Bagels | Union Square Bagel Shop",
+  "stars": "4.5",
+  "reviews": "1,066",
+  "addr": "\n23 E 17th St, New York, NY 10003",
+  "lat": "40.7375006",
+  "lng": "-73.9907455",
+  "hours": {
+   "Friday": "7 AM–5 PM",
+   "Saturday": "7 AM–5 PM",
+   "Sunday": "7 AM–5 PM",
+   "Monday": "7 AM–5 PM",
+   "Tuesday": "7 AM–5 PM",
+   "Wednesday": "7 AM–5 PM",
+   "Thursday": "7 AM–5 PM"
+  }
+ },
+ "Essex Market 88 Essex St New York": {
+  "name": "Essex Market",
+  "stars": "4.5",
+  "reviews": "7,038",
+  "addr": "\n88 Essex St, New York, NY 10002",
+  "lat": "40.7180004",
+  "lng": "-73.98819",
+  "hours": {
+   "Friday": "8 AM–9 PM",
+   "Saturday": "8 AM–9 PM",
+   "Sunday": "10 AM–6 PM",
+   "Monday": "8 AM–8 PM",
+   "Tuesday": "8 AM–8 PM",
+   "Wednesday": "8 AM–8 PM",
+   "Thursday": "8 AM–9 PM"
+  }
+ },
+ "Chelsea Market 75 9th Ave New York": {
+  "name": "Chelsea Market",
+  "stars": "4.6",
+  "reviews": "52,838",
+  "addr": "\n75 9th Ave, New York, NY 10011",
+  "lat": "40.7424396",
+  "lng": "-74.0061439",
+  "hours": {
+   "Friday": "7 AM–10 PM",
+   "Saturday": "7 AM–10 PM",
+   "Sunday": "7 AM–10 PM",
+   "Monday": "7 AM–10 PM",
+   "Tuesday": "7 AM–10 PM",
+   "Wednesday": "7 AM–10 PM",
+   "Thursday": "7 AM–10 PM"
+  }
+ },
+ "Birria-Landia Houston St and Bowery New York": {
+  "name": "Birria-Landia NYC",
+  "stars": "4.8",
+  "reviews": "406",
+  "addr": "\nBowery, E Houston St, New York, NY 10002",
+  "lat": "40.7241489",
+  "lng": "-73.9932169",
+  "hours": {
+   "Friday": "4 PM–1 AM",
+   "Saturday": "12 PM–1 AM",
+   "Sunday": "12 PM–12 AM",
+   "Monday": "4 PM–12 AM",
+   "Tuesday": "4 PM–12 AM",
+   "Wednesday": "4 PM–12 AM",
+   "Thursday": "4 PM–12 AM"
+  }
+ },
+ "Nom Wah Tea Parlor Doyers St New York": {
+  "name": "Nom Wah Tea Parlor",
+  "stars": "4.2",
+  "reviews": "5,432",
+  "addr": "\n13 Doyers St, New York, NY 10013",
+  "lat": "40.7145089",
+  "lng": "-73.998188",
+  "hours": {
+   "Friday": "11 AM–9 PM",
+   "Saturday": "11 AM–9 PM",
+   "Sunday": "11 AM–9 PM",
+   "Monday": "11 AM–9 PM",
+   "Tuesday": "11 AM–9 PM",
+   "Wednesday": "11 AM–9 PM",
+   "Thursday": "11 AM–9 PM"
+  }
+ },
+ "Golden Unicorn 18 East Broadway New York": {
+  "name": "Golden Unicorn",
+  "stars": "4.0",
+  "reviews": "3,674",
+  "addr": "\n18 E Broadway, New York, NY 10002",
+  "lat": "40.7137006",
+  "lng": "-73.997193",
+  "hours": {
+   "Friday": "10 AM–11 PM",
+   "Saturday": "9 AM–11 PM",
+   "Sunday": "9 AM–10 PM",
+   "Monday": "10 AM–10 PM",
+   "Tuesday": "10 AM–10 PM",
+   "Wednesday": "10 AM–10 PM",
+   "Thursday": "10 AM–10 PM"
+  }
+ },
+ "Deluxe Green Bo 66 Bayard St New York": {
+  "name": "Deluxe Green Bo",
+  "stars": "4.3",
+  "reviews": "1,725",
+  "addr": "\n66 Bayard St, New York, NY 10013",
+  "lat": "40.7156177",
+  "lng": "-73.9980053",
+  "hours": {
+   "Friday": "11 AM–10:30 PM",
+   "Saturday": "11 AM–10:30 PM",
+   "Sunday": "11 AM–10 PM",
+   "Monday": "11 AM–10 PM",
+   "Tuesday": "11 AM–10 PM",
+   "Wednesday": "11 AM–10 PM",
+   "Thursday": "11 AM–10 PM"
+  }
+ },
+ "Great NY Noodletown 28 Bowery New York": {
+  "name": "Great NY Noodletown",
+  "stars": "4.1",
+  "reviews": "3,345",
+  "addr": "\n28 Bowery, New York, NY 10013",
+  "lat": "40.7150213",
+  "lng": "-73.997071",
+  "hours": {
+   "Friday": "9 AM–11 PM",
+   "Saturday": "9 AM–11 PM",
+   "Sunday": "9 AM–10 PM",
+   "Monday": "9 AM–10 PM",
+   "Tuesday": "9 AM–10 PM",
+   "Wednesday": "9 AM–10 PM",
+   "Thursday": "9 AM–10 PM"
+  }
+ },
+ "Wah Fung No 1 Fast Food 79 Chrystie St New York": {
+  "name": "Wah Fung No.1 Fast Food",
+  "stars": "4.5",
+  "reviews": "3,779",
+  "addr": "\n79 Chrystie St, New York, NY 10002",
+  "lat": "40.7173189",
+  "lng": "-73.9944649",
+  "hours": {
+   "Friday": "9 AM–7 PM",
+   "Saturday": "9 AM–7 PM",
+   "Sunday": "9 AM–7 PM",
+   "Monday": "Closed",
+   "Tuesday": "9 AM–7 PM",
+   "Wednesday": "9 AM–7 PM",
+   "Thursday": "9 AM–7 PM"
+  }
+ },
+ "Mei Lai Wah Mott St Chinatown New York": {
+  "name": "Mei Lai Wah",
+  "stars": "4.4",
+  "reviews": "4,316",
+  "addr": "\n41 Mott St, New York, NY 10013",
+  "lat": "40.7151726",
+  "lng": "-73.9989063",
+  "hours": {
+   "Friday": "8:30 AM–8 PM",
+   "Saturday": "8:30 AM–8 PM",
+   "Sunday": "8:30 AM–8 PM",
+   "Monday": "8:30 AM–8 PM",
+   "Tuesday": "8:30 AM–8 PM",
+   "Wednesday": "8:30 AM–8 PM",
+   "Thursday": "8:30 AM–8 PM"
+  }
+ },
+ "Spicy Village 68 Forsyth St New York": {
+  "name": "Spicy Village",
+  "stars": "4.5",
+  "reviews": "1,612",
+  "addr": "\n68 Forsyth St B, New York, NY 10002",
+  "lat": "40.7170028",
+  "lng": "-73.9934222",
+  "hours": {
+   "Friday": "10:30 AM–10 PM",
+   "Saturday": "10:30 AM–10 PM",
+   "Sunday": "Closed",
+   "Monday": "10:30 AM–10 PM",
+   "Tuesday": "10:30 AM–10 PM",
+   "Wednesday": "10:30 AM–10 PM",
+   "Thursday": "10:30 AM–10 PM"
+  }
+ },
+ "Wu's Wonton King 165 East Broadway New York": {
+  "name": "Wu's Wonton King",
+  "stars": "4.1",
+  "reviews": "1,719",
+  "addr": "\n165 E Broadway, New York, NY 10002",
+  "lat": "40.7138317",
+  "lng": "-73.989964",
+  "hours": {
+   "Friday": "9 AM–10 PM",
+   "Saturday": "9 AM–10 PM",
+   "Sunday": "9 AM–10 PM",
+   "Monday": "9 AM–10 PM",
+   "Tuesday": "9 AM–10 PM",
+   "Wednesday": "9 AM–10 PM",
+   "Thursday": "9 AM–10 PM"
+  }
+ },
+ "Shu Jiao Fu Zhou 295 Grand St New York": {
+  "name": "Shu Jiao Fu Zhou",
+  "stars": "4.6",
+  "reviews": "3,416",
+  "addr": "\n295 Grand St, New York, NY 10002",
+  "lat": "40.7174109",
+  "lng": "-73.9920876",
+  "hours": {
+   "Friday": "8 AM–8 PM",
+   "Saturday": "8 AM–8 PM",
+   "Sunday": "8 AM–8 PM",
+   "Monday": "8 AM–8 PM",
+   "Tuesday": "8 AM–8 PM",
+   "Wednesday": "8 AM–8 PM",
+   "Thursday": "8 AM–8 PM"
+  }
+ },
+ "Taiwan Pork Chop House 3 Doyers St New York": {
+  "name": "Taiwan Pork Chop House",
+  "stars": "4.3",
+  "reviews": "658",
+  "addr": "\n3 Doyers St, New York, NY 10013",
+  "lat": "40.7142947",
+  "lng": "-73.9980483",
+  "hours": {
+   "Friday": "10:30 AM–9 PM",
+   "Saturday": "10:30 AM–9 PM",
+   "Sunday": "10:30 AM–9 PM",
+   "Monday": "10:30 AM–9 PM",
+   "Tuesday": "Closed",
+   "Wednesday": "10:30 AM–9 PM",
+   "Thursday": "10:30 AM–9 PM"
+  }
+ },
+ "Xi'an Famous Foods 45th St 6th Ave New York": {
+  "name": "Xi'an Famous Foods 西安名吃 | Midtown 45th&6th",
+  "stars": "4.4",
+  "reviews": "516",
+  "addr": "\n60 W 45th St, New York, NY 10036",
+  "lat": "40.7563002",
+  "lng": "-73.9818841",
+  "hours": {
+   "Friday": "11 AM–9 PM",
+   "Saturday": "11 AM–9 PM",
+   "Sunday": "11 AM–9 PM",
+   "Monday": "11 AM–9 PM",
+   "Tuesday": "11 AM–9 PM",
+   "Wednesday": "11 AM–9 PM",
+   "Thursday": "11 AM–9 PM"
+  }
+ },
+ "Szechuan Mountain House St Marks Pl New York": {
+  "name": "Mountain House East Village",
+  "stars": "4.7",
+  "reviews": "3,034",
+  "addr": "\n23 St Marks Pl, New York, NY 10003",
+  "lat": "40.7291176",
+  "lng": "-73.9885834",
+  "hours": {}
+ },
+ "New World Mall food court Roosevelt Ave Flushing": {
+  "name": "New World Mall Food Court",
+  "stars": "4.4",
+  "reviews": "97",
+  "addr": "\n136-20 Roosevelt Ave, Flushing, NY 11354",
+  "lat": "40.7591598",
+  "lng": "-73.8292522",
+  "hours": {
+   "Friday": "10 AM–10 PM",
+   "Saturday": "10 AM–10 PM",
+   "Sunday": "10 AM–10 PM",
+   "Monday": "10 AM–10 PM",
+   "Tuesday": "10 AM–10 PM",
+   "Wednesday": "10 AM–10 PM",
+   "Thursday": "10 AM–10 PM"
+  }
+ },
+ "White Bear 135-02 Roosevelt Ave Flushing": {
+  "name": "White Bear",
+  "stars": "4.3",
+  "reviews": "964",
+  "addr": "\n135-02 Roosevelt Ave, Flushing, NY 11354",
+  "lat": "40.758775",
+  "lng": "-73.8316571",
+  "hours": {
+   "Friday": "10 AM–6:30 PM",
+   "Saturday": "10 AM–6:30 PM",
+   "Sunday": "10 AM–6:30 PM",
+   "Monday": "10 AM–6:30 PM",
+   "Tuesday": "10 AM–6:30 PM",
+   "Wednesday": "Closed",
+   "Thursday": "10 AM–6:30 PM"
+  }
+ },
+ "Shanghai You Garden 40th Rd Flushing": {
+  "name": "Shanghai You Garden",
+  "stars": "4.3",
+  "reviews": "2,581",
+  "addr": "\n135-33 40th Rd, Flushing, NY 11354",
+  "lat": "40.7588918",
+  "lng": "-73.8304711",
+  "hours": {
+   "Friday": "9 AM–10 PM",
+   "Saturday": "8:30 AM–10 PM",
+   "Sunday": "8:30 AM–10 PM",
+   "Monday": "9 AM–10 PM",
+   "Tuesday": "9 AM–10 PM",
+   "Wednesday": "9 AM–10 PM",
+   "Thursday": "9 AM–10 PM"
+  }
+ },
+ "Asian Jewels Seafood Restaurant 39th Ave Flushing": {
+  "name": "Asian Jewels",
+  "stars": "4.2",
+  "reviews": "3,220",
+  "addr": "\n133-30 39th Ave, Flushing, NY 11354",
+  "lat": "40.7591397",
+  "lng": "-73.8333631",
+  "hours": {
+   "Friday": "10 AM–11 PM",
+   "Saturday": "9 AM–11 PM",
+   "Sunday": "9 AM–11 PM",
+   "Monday": "10 AM–11 PM",
+   "Tuesday": "10 AM–11 PM",
+   "Wednesday": "10 AM–11 PM",
+   "Thursday": "10 AM–11 PM"
+  }
+ },
+ "East Harbor Seafood Palace 65th St Brooklyn": {
+  "name": "East Harbor Seafood Palace",
+  "stars": "4.3",
+  "reviews": "2,260",
+  "addr": "\n714 65th St, Brooklyn, NY 11220",
+  "lat": "40.6335359",
+  "lng": "-74.0143293",
+  "hours": {
+   "Friday": "9 AM–10 PM",
+   "Saturday": "9 AM–10 PM",
+   "Sunday": "9 AM–10 PM",
+   "Monday": "9 AM–10 PM",
+   "Tuesday": "9 AM–10 PM",
+   "Wednesday": "9 AM–10 PM",
+   "Thursday": "9 AM–10 PM"
+  }
+ },
+ "Joe's Steam Rice Roll 58th St Brooklyn": {
+  "name": "Joe's Steam Rice Roll 石磨肠粉王",
+  "stars": "3.8",
+  "reviews": "67",
+  "addr": "\n774 58th St, Brooklyn, NY 11220",
+  "lat": "40.6367449",
+  "lng": "-74.0089776",
+  "hours": {
+   "Friday": "7 AM–6 PM",
+   "Saturday": "7 AM–6 PM",
+   "Sunday": "7 AM–6 PM",
+   "Monday": "7 AM–6 PM",
+   "Tuesday": "7 AM–6 PM",
+   "Wednesday": "7 AM–6 PM",
+   "Thursday": "7 AM–6 PM"
+  }
+ },
+ "Awang Kitchen 84-05 Queens Blvd Elmhurst New York": {
+  "name": "Awang Kitchen",
+  "stars": "4.6",
+  "reviews": "663",
+  "addr": "\n84-05 Queens Blvd #1C, Elmhurst, NY 11373",
+  "lat": "40.7374199",
+  "lng": "-73.8789519",
+  "hours": {}
+ },
+ "Sky Cafe 86-20 Whitney Ave Elmhurst New York": {
+  "name": "Sumatera Restaurant NYC",
+  "stars": "4.8",
+  "reviews": "909",
+  "addr": "\n86-20 Whitney Ave, Elmhurst, NY 11373",
+  "lat": "40.741907",
+  "lng": "-73.8784125",
+  "hours": {
+   "Friday": "11 AM–9 PM",
+   "Saturday": "11 AM–9 PM",
+   "Sunday": "11 AM–9 PM",
+   "Monday": "1 AM–9 PM",
+   "Tuesday": "11 AM–9 PM",
+   "Wednesday": "11 AM–9 PM",
+   "Thursday": "11 AM–9 PM"
+  }
+ },
+ "Asian Taste 86 Whitney Ave Elmhurst New York": {
+  "name": "Asian Taste 86",
+  "stars": "4.7",
+  "reviews": "449",
+  "addr": "\n86-10 Whitney Ave, Flushing, NY 11373",
+  "lat": "40.7417645",
+  "lng": "-73.8786261",
+  "hours": {}
+ },
+ "Wayan 20 Spring St New York": {
+  "name": "Wayan",
+  "stars": "4.3",
+  "reviews": "1,449",
+  "addr": "\n20 Spring St, New York, NY 10012",
+  "lat": "40.7213692",
+  "lng": "-73.9950855",
+  "hours": {}
+ },
+ "Jakarta Munch Urban Hawker 135 W 50th St New York": {
+  "name": "Jakarta Munch",
+  "stars": "4.3",
+  "reviews": "183",
+  "addr": "\n135 W 50th St, New York, NY 10020",
+  "lat": "40.7608781",
+  "lng": "-73.982472",
+  "hours": {}
+ },
+ "Kopitiam 151 E Broadway New York": {
+  "name": "Kopitiam",
+  "stars": "4.2",
+  "reviews": "1,642",
+  "addr": "\n151 E Broadway, New York, NY 10002",
+  "lat": "40.7137994",
+  "lng": "-73.9909127",
+  "hours": {
+   "Friday": "10 AM–10 PM",
+   "Saturday": "10 AM–10 PM",
+   "Sunday": "10 AM–10 PM",
+   "Monday": "10 AM–10 PM",
+   "Tuesday": "10 AM–10 PM",
+   "Wednesday": "10 AM–10 PM",
+   "Thursday": "10 AM–10 PM"
+  }
+ },
+ "Rasa 25 W 8th St New York": {
+  "name": "Rasa",
+  "stars": "4.5",
+  "reviews": "1,409",
+  "addr": "\n25 W 8th St, New York, NY 10011",
+  "lat": "40.7329711",
+  "lng": "-73.9976527",
+  "hours": {
+   "Friday": "11:30 AM–10 PM",
+   "Saturday": "11:30 AM–10 PM",
+   "Sunday": "11:30 AM–9:30 PM",
+   "Monday": "11:30 AM–9:30 PM",
+   "Tuesday": "11:30 AM–9:30 PM",
+   "Wednesday": "11:30 AM–9:30 PM",
+   "Thursday": "11:30 AM–9:30 PM"
+  }
+ },
+ "Thai Diner 186 Mott St New York": {
+  "name": "Thai Diner",
+  "stars": "4.4",
+  "reviews": "3,218",
+  "addr": "\n186 Mott St, New York, NY 10012",
+  "lat": "40.7207143",
+  "lng": "-73.99565",
+  "hours": {}
+ },
+ "Pure Thai Cookhouse 766 9th Ave New York": {
+  "name": "Pure Thai Cookhouse",
+  "stars": "4.6",
+  "reviews": "3,196",
+  "addr": "\n766 9th Ave, New York, NY 10019",
+  "lat": "40.7642969",
+  "lng": "-73.9881674",
+  "hours": {
+   "Friday": "11:30 AM–11 PM",
+   "Saturday": "11:30 AM–11 PM",
+   "Sunday": "11:30 AM–10 PM",
+   "Monday": "11:30 AM–10 PM",
+   "Tuesday": "11:30 AM–10 PM",
+   "Wednesday": "11:30 AM–10 PM",
+   "Thursday": "11:30 AM–10 PM"
+  }
+ },
+ "Banh Mi Saigon Bakery 198 Grand St New York": {
+  "name": "Bánh Mì Saigon",
+  "stars": "4.6",
+  "reviews": "1,257",
+  "addr": "\n198 Grand St, New York, NY 10013",
+  "lat": "40.719286",
+  "lng": "-73.996697",
+  "hours": {
+   "Friday": "10 AM–5:30 PM",
+   "Saturday": "10 AM–5:30 PM",
+   "Sunday": "10 AM–5:30 PM",
+   "Monday": "Closed",
+   "Tuesday": "10 AM–5:30 PM",
+   "Wednesday": "10 AM–5:30 PM",
+   "Thursday": "10 AM–5:30 PM"
+  }
+ },
+ "Food Gallery 32 11 W 32nd St New York": {
+  "name": "Food Gallery 32",
+  "stars": "4.4",
+  "reviews": "3,210",
+  "addr": "\n11 W 32nd St, New York, NY 10001",
+  "lat": "40.7476264",
+  "lng": "-73.9863304",
+  "hours": {
+   "Friday": "11 AM–11 PM",
+   "Saturday": "11 AM–11 PM",
+   "Sunday": "11 AM–11 PM",
+   "Monday": "11 AM–11 PM",
+   "Tuesday": "11 AM–11 PM",
+   "Wednesday": "11 AM–11 PM",
+   "Thursday": "11 AM–11 PM"
+  }
+ },
+ "Jongro BBQ 22 W 32nd St New York": {
+  "name": "Jongro BBQ",
+  "stars": "4.5",
+  "reviews": "5,643",
+  "addr": "\n22 W 32nd St 2nd floor, New York, NY 10001",
+  "lat": "40.7476718",
+  "lng": "-73.9869686",
+  "hours": {
+   "Friday": "11:30 AM–1 AM",
+   "Saturday": "11:30 AM–1 AM",
+   "Sunday": "11:30 AM–12 AM",
+   "Monday": "11:30 AM–12 AM",
+   "Tuesday": "11:30 AM–12 AM",
+   "Wednesday": "11:30 AM–12 AM",
+   "Thursday": "11:30 AM–12 AM"
+  }
+ },
+ "Ippudo NY 65 4th Ave New York": {
+  "name": "IPPUDO NY",
+  "stars": "4.4",
+  "reviews": "5,544",
+  "addr": "\n65 4th Ave, New York, NY 10003",
+  "lat": "40.730948",
+  "lng": "-73.990287",
+  "hours": {
+   "Friday": "11 AM–11 PM",
+   "Saturday": "11 AM–11 PM",
+   "Sunday": "11 AM–10:30 PM",
+   "Monday": "11:30 AM–10:30 PM",
+   "Tuesday": "11:30 AM–10:30 PM",
+   "Wednesday": "11:30 AM–10:30 PM",
+   "Thursday": "11:30 AM–10:30 PM"
+  }
+ },
+ "Sugarfish Flatiron 33 E 20th St New York": {
+  "name": "SUGARFISH by sushi nozawa",
+  "stars": "4.5",
+  "reviews": "2,105",
+  "addr": "\n33 E 20th St, New York, NY 10003",
+  "lat": "40.739001",
+  "lng": "-73.9888323",
+  "hours": {}
+ },
+ "Jollibee 1500 Broadway Times Square New York": {
+  "name": "Jollibee",
+  "stars": "4.1",
+  "reviews": "2,220",
+  "addr": "\n1500 Broadway Street, Times Sq, New York, NY 10036",
+  "lat": "40.7568878",
+  "lng": "-73.9858781",
+  "hours": {
+   "Friday": "9 AM–1 AM",
+   "Saturday": "9 AM–1 AM",
+   "Sunday": "9 AM–1 AM",
+   "Monday": "9 AM–1 AM",
+   "Tuesday": "9 AM–1 AM",
+   "Wednesday": "9 AM–1 AM",
+   "Thursday": "9 AM–1 AM"
+  }
+ },
+ "Punjabi Grocery & Deli 114 E 1st St New York": {
+  "name": "Punjabi Deli",
+  "stars": "4.6",
+  "reviews": "1,206",
+  "addr": "\n114 E 1st St, New York, NY 10009",
+  "lat": "40.7226468",
+  "lng": "-73.9867099",
+  "hours": {
+   "Friday": "8 AM–10 PM",
+   "Saturday": "8 AM–10 PM",
+   "Sunday": "8 AM–10 PM",
+   "Monday": "8 AM–10 PM",
+   "Tuesday": "8 AM–10 PM",
+   "Wednesday": "8 AM–10 PM",
+   "Thursday": "8 AM–10 PM"
+  }
+ },
+ "Kati Roll Company 99 MacDougal St New York": {
+  "name": "The Kati Roll Company",
+  "stars": "4.2",
+  "reviews": "1,639",
+  "addr": "\n99 MacDougal St, New York, NY 10012",
+  "lat": "40.7296128",
+  "lng": "-74.0009837",
+  "hours": {
+   "Friday": "11:30 AM–3 AM",
+   "Saturday": "12 PM–3 AM",
+   "Sunday": "12 PM–12 AM",
+   "Monday": "11:30 AM–12 AM",
+   "Tuesday": "11:30 AM–12 AM",
+   "Wednesday": "11:30 AM–12 AM",
+   "Thursday": "11:30 AM–12 AM"
+  }
+ },
+ "Phayul 37-65 74th St Jackson Heights New York": {
+  "name": "Phayul",
+  "stars": "4.1",
+  "reviews": "770",
+  "addr": "\n37-65 74th St., Jackson Heights, NY 11372",
+  "lat": "40.7471617",
+  "lng": "-73.891349",
+  "hours": {
+   "Friday": "11 AM–10:30 PM",
+   "Saturday": "11 AM–10:30 PM",
+   "Sunday": "11 AM–10:30 PM",
+   "Monday": "11 AM–10:30 PM",
+   "Tuesday": "11 AM–10:30 PM",
+   "Wednesday": "11 AM–10:30 PM",
+   "Thursday": "11 AM–10:30 PM"
+  }
+ }
+}

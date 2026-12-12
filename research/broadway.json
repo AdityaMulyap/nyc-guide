@@ -1,0 +1,1278 @@
+{
+ "flags": [
+  "Monday 14 Dec: only 7 shows play: Chicago, Six, Great Gatsby, Harry Potter, Downstate, Here There Are Blueberries, Dolly.",
+  "You leave Tuesday afternoon and there are no Tuesday matinees, so plan for Sat, Sun or Mon night.",
+  "TKTS Times Square: Sat-Sun 11 AM-8 PM, Mon 3-8 PM. Lincoln Center booth closed Sun and Mon.",
+  "Most lotteries close the day before: Saturday ones closed Fri. Enter Sat for Sunday, Sun for Monday.",
+  "NYC Broadway Week 2-for-1 is not valid these dates (runs Jan 19-Feb 11, 2027)."
+ ],
+ "sections": [
+  {
+   "id": "broadway",
+   "title": "Broadway shows",
+   "intro": "All 38 Broadway shows with performances 12-15 Dec 2026. Prices are the lowest seen for these dates and change daily.",
+   "items": [
+    {
+     "name": "860",
+     "kind": "Play",
+     "venue": "Imperial Theatre",
+     "address": "249 W 45th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 8:00 PM",
+      "sun": "3:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from about $97 (Tue); weekend from about $140",
+     "deal": "$59: Telecharge lottery (rush.telecharge.com): enter from midnight to 3 PM the day before; $59 box-office rush (10 AM, Sun noon); $59 Telecharge digital rush at 11 AM.",
+     "review": "Billy Crystal's solo show; reviews are warm (EW gave it an A).",
+     "note": "1h40, no intermission. Ages 12+. Closes Feb 28, 2027.",
+     "url": "https://playbill.com/production/860-broadway-imperial-theatre-2026",
+     "maps_query": "Imperial Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/860-broadway-imperial-theatre-2026",
+      "https://www.broadway.com/shows/860/"
+     ]
+    },
+    {
+     "name": "A Few Good Men",
+     "kind": "Play",
+     "venue": "Vivian Beaumont Theater (Lincoln Center)",
+     "address": "150 W 65th St",
+     "area": "Lincoln Center / Upper West Side",
+     "hours": {
+      "sat": "2:00 PM, 8:00 PM",
+      "sun": "3:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $259",
+     "deal": "$49: Telecharge lottery (rush.telecharge.com): enter from midnight to 3 PM the day before. LincTix ($35-$40.50) for ages 18-35, US residents.",
+     "review": "Critics and audiences call it a gripping courtroom drama with strong acting.",
+     "note": "2h35 with intermission. Under 5 not admitted. Closes Jan 10, 2027.",
+     "url": "https://www.lct.org",
+     "maps_query": "Vivian Beaumont Theater (Lincoln Center) New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/47264-a-few-good-men",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/a-few-good-men-broadway-vivian-beaumont-theater-2026",
+      "https://www.lct.org/linctix/"
+     ]
+    },
+    {
+     "name": "Aladdin",
+     "kind": "Musical",
+     "venue": "New Amsterdam Theatre",
+     "address": "214 W 42nd St",
+     "area": "Theater District / Times Square",
+     "hours": {
+      "sat": "2:00 PM, 7:30 PM",
+      "sun": "1:00 PM, 6:30 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $65",
+     "deal": "$45 digital lottery at aladdinthemusical.com/lottery: 9 AM-3 PM the day before. 18+.",
+     "review": "Audiences love the big Disney spectacle and the show-stealing Genie.",
+     "note": "2h30 with intermission. Ages 6+.",
+     "url": "https://aladdinthemusical.com",
+     "maps_query": "New Amsterdam Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/105-disneys-aladdin-tickets",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+     ]
+    },
+    {
+     "name": "Awake and Sing!",
+     "kind": "Play",
+     "venue": "Samuel J. Friedman Theatre",
+     "address": "261 W 47th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "Dark",
+      "sun": "Dark",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $129",
+     "deal": "No rush or lottery listed yet. MTC35: $35 seats for ages 35 and under.",
+     "review": "No reviews yet: Tue 15 Dec is the first preview.",
+     "note": "Manhattan Theatre Club revival of the Clifford Odets play. Ages 13+. Runs to Feb 7, 2027.",
+     "url": "https://www.manhattantheatreclub.com",
+     "maps_query": "Samuel J. Friedman Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/45488-awake-and-sing",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/awake-and-sing-broadway-samuel-j-friedman-theatre-2027",
+      "https://playbill.com/shows/upcoming-broadway",
+      "https://www.manhattantheatreclub.com/join/mtc35/"
+     ]
+    },
+    {
+     "name": "Blue Man Group \"A New Holiday Surprise\"",
+     "kind": "Play",
+     "venue": "Lunt-Fontanne Theatre",
+     "address": "205 W 46th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "11:00 AM, 3:00 PM, 7:30 PM",
+      "sun": "11:00 AM, 3:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $63",
+     "deal": "none found",
+     "review": "No critic consensus found; a holiday version of the family percussion show.",
+     "note": "1h30, no intermission. Ages 3+. Closes Jan 3, 2027.",
+     "url": "https://www.blueman.com",
+     "maps_query": "Lunt-Fontanne Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/48213-blue-man-group-a-new-holiday-surprise",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/blue-man-group-a-new-holiday-surprise-broadway-lunt-fontanne-theatre-2026"
+     ]
+    },
+    {
+     "name": "The Book of Mormon",
+     "kind": "Musical",
+     "venue": "Eugene O'Neill Theatre",
+     "address": "230 W 49th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 7:00 PM",
+      "sun": "2:00 PM, 7:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $116",
+     "deal": "$49 Lucky Seat lottery (weekend entries closed Fri 9:30 AM; Tue entries close Mon 9:30 AM); $53 TodayTix rush at 9 AM.",
+     "review": "Long-running crude satire that audiences still find very funny, with heart.",
+     "note": "2h30 with intermission. Ages 13+.",
+     "url": "https://bookofmormonbroadway.com",
+     "maps_query": "Eugene O'Neill Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/127-the-book-of-mormon-tickets",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+     ]
+    },
+    {
+     "name": "Buena Vista Social Club",
+     "kind": "Musical",
+     "venue": "Gerald Schoenfeld Theatre",
+     "address": "236 W 45th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 7:30 PM",
+      "sun": "3:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $64",
+     "deal": "$49: Telecharge lottery (rush.telecharge.com): enter from midnight to 3 PM the day before; $45 box-office rush (10 AM, Sun noon).",
+     "review": "Praised for its live Cuban music and dancing.",
+     "note": "2h10 with intermission. Ages 8+. Closes Jan 17, 2027.",
+     "url": "https://buenavistamusical.com",
+     "maps_query": "Gerald Schoenfeld Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/31351-buena-vista-social-club",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/buena-vista-social-club-broadway-gerald-schoenfeld-theatre-2025"
+     ]
+    },
+    {
+     "name": "Chicago",
+     "kind": "Musical",
+     "venue": "Ambassador Theatre",
+     "address": "219 W 49th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:30 PM, 8:00 PM",
+      "sun": "2:00 PM, 7:00 PM",
+      "mon": "7:00 PM",
+      "tue": "7:00 PM"
+     },
+     "price": "from $91",
+     "deal": "$49 box-office rush, 25 seats (10 AM, Sun noon); $39 standing room if sold out.",
+     "review": "Classic Fosse-style razzle-dazzle; a reliable, sleek night out.",
+     "note": "2h30 with intermission. Ages 13+. Plays Monday.",
+     "url": "https://chicagothemusical.com",
+     "maps_query": "Ambassador Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/22-chicago-tickets",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
+     ]
+    },
+    {
+     "name": "Dolly: A True Original Musical",
+     "kind": "Musical",
+     "venue": "St. James Theatre",
+     "address": "246 W 44th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "8:00 PM",
+      "sun": "Dark",
+      "mon": "8:00 PM",
+      "tue": "8:00 PM"
+     },
+     "price": "from $168",
+     "deal": "$45 Lucky Seat lottery (weekday entries until 10:30 AM day before); $45 box-office rush (10 AM).",
+     "review": "In previews; no reviews until it opens Jan 19, 2027.",
+     "note": "New Dolly Parton musical in previews. Evening shows only this week. Ages 9+.",
+     "url": "https://www.dollymusical.com",
+     "maps_query": "St. James Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/41212-dolly-an-original-musical-on-broadway",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/dolly-a-true-original-musical-broadway-st-james-theatre-2027"
+     ]
+    },
+    {
+     "name": "Downstate",
+     "kind": "Play",
+     "venue": "Booth Theatre",
+     "address": "222 W 45th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 8:00 PM",
+      "sun": "1:00 PM, 6:30 PM",
+      "mon": "7:00 PM",
+      "tue": "7:00 PM"
+     },
+     "price": "from $56",
+     "deal": "$49: Telecharge lottery (rush.telecharge.com): enter from midnight to 3 PM the day before.",
+     "review": "Critics and audiences call it gut-wrenching and thought-provoking.",
+     "note": "Ages 17+ (mature themes). Plays Monday. Closes Feb 14, 2027.",
+     "url": "https://playbill.com/production/downstate-broadway-booth-theatre-2026",
+     "maps_query": "Booth Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/47978-downstate-on-broadway",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/downstate-broadway-booth-theatre-2026"
+     ]
+    },
+    {
+     "name": "The Fantasticks",
+     "kind": "Musical",
+     "venue": "Hayes Theater",
+     "address": "240 W 44th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 7:00 PM",
+      "sun": "2:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $61",
+     "deal": "Second Stage: $30 for ages 30 and under (code 30UNDER30); $25 student rush 2 hrs before; TodayTix rush 9 AM.",
+     "review": "A charming classic, freshly reimagined with a queer love story.",
+     "note": "2h05 with intermission. Ages 5+. Closes Feb 7, 2027.",
+     "url": "https://fantasticksbroadway.com",
+     "maps_query": "Hayes Theater New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/47137-the-fantasticks-on-broadway",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/the-fantasticks-broadway-helen-hayes-theater-2026",
+      "https://2st.com/visit/rush-30-under-30"
+     ]
+    },
+    {
+     "name": "Galileo",
+     "kind": "Musical",
+     "venue": "Shubert Theatre",
+     "address": "225 W 44th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 8:00 PM",
+      "sun": "3:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $48",
+     "deal": "$45: Telecharge lottery (rush.telecharge.com): enter from midnight to 3 PM the day before; $45 box-office rush (10 AM, Sun noon).",
+     "review": "Big voices and strong singing; the story is called uneven.",
+     "note": "2h30 with intermission. Ages 10+.",
+     "url": "https://galileomusical.com",
+     "maps_query": "Shubert Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/46289-galileo-on-broadway",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/galileo-broadway-sam-s-shubert-theatre-2026"
+     ]
+    },
+    {
+     "name": "The Great Gatsby",
+     "kind": "Musical",
+     "venue": "Broadway Theatre",
+     "address": "1681 Broadway (at 53rd St)",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 8:00 PM",
+      "sun": "3:00 PM",
+      "mon": "7:00 PM",
+      "tue": "Dark"
+     },
+     "price": "from $105",
+     "deal": "$45: Telecharge lottery (rush.telecharge.com): enter from midnight to 3 PM the day before; $40 box-office rush, $25 student rush (10 AM, Sun noon).",
+     "review": "Lavish sets and costumes with big vocals; a crowd-pleasing spectacle.",
+     "note": "2h30 with intermission. Ages 10+. Plays Monday, dark Tuesday.",
+     "url": "https://playbill.com/production/the-great-gatsby-broadway-broadway-theatre-2024",
+     "maps_query": "Broadway Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/38749-the-great-gatsby-on-broadway",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/the-great-gatsby-broadway-broadway-theatre-2024"
+     ]
+    },
+    {
+     "name": "Hadestown",
+     "kind": "Musical",
+     "venue": "Walter Kerr Theatre",
+     "address": "219 W 48th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 7:30 PM",
+      "sun": "2:00 PM, 7:30 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $129",
+     "deal": "$49 Lucky Seat lottery (weekend entries closed Fri 9:30 AM); $39 standing room if sold out (noon matinee, 5 PM evening).",
+     "review": "Tony-winning folk-jazz myth; audiences find it moving and the music gorgeous.",
+     "note": "2h30 with intermission. Ages 8+.",
+     "url": "https://hadestown.com",
+     "maps_query": "Walter Kerr Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/14748-hadestown-tickets",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
+     ]
+    },
+    {
+     "name": "Hamilton",
+     "kind": "Musical",
+     "venue": "Richard Rodgers Theatre",
+     "address": "226 W 46th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "1:00 PM, 7:00 PM",
+      "sun": "1:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $363",
+     "deal": "$10 weekly lottery in the Hamilton app; this week's entries closed Thu noon, so too late.",
+     "review": "Still a landmark hit; audiences rave about the score and staging.",
+     "note": "2h45 with intermission. Ages 10+. Priciest show this week.",
+     "url": "https://hamiltonmusical.com/new-york/",
+     "maps_query": "Richard Rodgers Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/384-hamilton-tickets",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
+     ]
+    },
+    {
+     "name": "Harry Potter and the Cursed Child",
+     "kind": "Play",
+     "venue": "Lyric Theatre",
+     "address": "214 W 43rd St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 8:00 PM",
+      "sun": "1:00 PM, 7:00 PM",
+      "mon": "7:00 PM",
+      "tue": "Dark"
+     },
+     "price": "from $115",
+     "deal": "$40 Friday Forty on TodayTix (this week's entries closed Fri 1 PM); full-price cancellation line at box office.",
+     "review": "Fans love the stage magic and illusions.",
+     "note": "2h55 with intermission. Ages 8+. Added Mon 14 Dec show; Tue 15 not listed for sale.",
+     "url": "https://www.harrypottertheplay.com/us/",
+     "maps_query": "Lyric Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/13709-harry-potter-and-the-cursed-child-tickets",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018",
+      "https://www.newyorktheatreguide.com/news-features/holiday-schedules-for-broadway-shows"
+     ]
+    },
+    {
+     "name": "Here There Are Blueberries",
+     "kind": "Play",
+     "venue": "Ethel Barrymore Theatre",
+     "address": "243 W 47th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 7:00 PM",
+      "sun": "3:00 PM",
+      "mon": "7:00 PM",
+      "tue": "Dark"
+     },
+     "price": "from $103",
+     "deal": "$49: Telecharge lottery (rush.telecharge.com): enter from midnight to 3 PM the day before; $49 Telecharge digital rush 11 AM; $10 student tickets at box office.",
+     "review": "Haunting documentary play about Auschwitz photos; called powerful and sobering.",
+     "note": "1h30, no intermission. Ages 12+. Plays Monday, dark Tuesday. Closes Jan 10, 2027.",
+     "url": "https://www.herethereareblueberries.com",
+     "maps_query": "Ethel Barrymore Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/47840-here-there-are-blueberries",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/here-there-are-blueberries-broadway-ethel-barrymore-theatre-2026"
+     ]
+    },
+    {
+     "name": "Inter Alia",
+     "kind": "Play",
+     "venue": "Music Box Theatre",
+     "address": "239 W 45th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "1:00 PM, 7:00 PM",
+      "sun": "2:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $71",
+     "deal": "$45: Telecharge lottery (rush.telecharge.com): enter from midnight to 3 PM the day before.",
+     "review": "Rosamund Pike's lead performance is widely praised in a gripping drama.",
+     "note": "1h45, no intermission. Ages 14+.",
+     "url": "https://interaliabroadway.com",
+     "maps_query": "Music Box Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/46738-inter-alia-on-broadway",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/inter-alia-broadway-music-box-theatre-2026"
+     ]
+    },
+    {
+     "name": "It's a Wonderful Life: A Live Radio Play",
+     "kind": "Play",
+     "venue": "Broadhurst Theatre",
+     "address": "235 W 44th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "1:00 PM, 7:00 PM",
+      "sun": "1:00 PM, 6:30 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $78",
+     "deal": "$49: Telecharge lottery (rush.telecharge.com): enter from midnight to 3 PM the day before; $49 box-office rush (10 AM, Sun noon); $49 Telecharge digital rush 11 AM.",
+     "review": "Cozy, nostalgic holiday show; a gentle seasonal pick.",
+     "note": "1h30, no intermission. Ages 5+. Closes Jan 3, 2027.",
+     "url": "https://wonderfulliferadioplay.com",
+     "maps_query": "Broadhurst Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/48284-its-a-wonderful-life-the-live-radio-play",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/its-a-wonderful-life-a-live-radio-play-broadway-broadhurst-theatre-2026"
+     ]
+    },
+    {
+     "name": "& Juliet",
+     "kind": "Musical",
+     "venue": "Stephen Sondheim Theatre",
+     "address": "124 W 43rd St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 8:00 PM",
+      "sun": "1:00 PM, 6:30 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $125",
+     "deal": "$49 TodayTix rush at 9 AM; $49 box-office rush at 10 AM; $45 standing room if sold out.",
+     "review": "A pop-song jukebox party; fans say it is pure fun.",
+     "note": "2h40 with intermission. Ages 8+. Closes Jan 3, 2027.",
+     "url": "https://andjulietbroadway.com",
+     "maps_query": "Stephen Sondheim Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/25598-and-juliet-on-broadway",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
+     ]
+    },
+    {
+     "name": "Just in Time",
+     "kind": "Musical",
+     "venue": "Circle in the Square Theatre",
+     "address": "235 W 50th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 8:00 PM",
+      "sun": "3:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $72",
+     "deal": "$40 box-office rush (10 AM, Sun noon).",
+     "review": "Energetic Bobby Darin story; the lead's vocals get the praise.",
+     "note": "2h30 with intermission. Under 8 not admitted. Sat 8 PM not listed for sale on NYTG (may be sold out).",
+     "url": "https://justintimebroadway.com",
+     "maps_query": "Circle in the Square Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/42905-just-in-time-on-broadway",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
+     ]
+    },
+    {
+     "name": "The Lion King",
+     "kind": "Musical",
+     "venue": "Minskoff Theatre",
+     "address": "200 W 45th St (1515 Broadway)",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 7:30 PM",
+      "sun": "1:00 PM, 6:30 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $129",
+     "deal": "$60 Broadway Direct lottery: 9 AM-3 PM the day before.",
+     "review": "Breathtaking puppetry and design; a family favorite.",
+     "note": "2h30 with intermission. Ages 6+.",
+     "url": "https://lionking.com",
+     "maps_query": "Minskoff Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/42-the-lion-king-tickets",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+     ]
+    },
+    {
+     "name": "The Lost Boys",
+     "kind": "Musical",
+     "venue": "Palace Theatre",
+     "address": "160 W 47th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 7:30 PM",
+      "sun": "2:00 PM, 7:30 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $64",
+     "deal": "$45 Broadway Direct lottery: 7 AM-2 PM the day before; $45 box-office rush (10 AM Tue-Sat, Sun noon).",
+     "review": "Rock vampire spectacle with flying effects; a 2026 Tony winner.",
+     "note": "2h30 with intermission. Ages 10+.",
+     "url": "https://www.lostboysmusical.com",
+     "maps_query": "Palace Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/43812-the-lost-boys-on-broadway",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+     ]
+    },
+    {
+     "name": "Maybe Happy Ending",
+     "kind": "Musical",
+     "venue": "Belasco Theatre",
+     "address": "111 W 44th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 7:00 PM",
+      "sun": "2:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $65",
+     "deal": "$20.64 Telecharge lottery (rush.telecharge.com): enter from midnight to 3 PM the day before; $49 box-office rush; $49 Telecharge digital rush 11 AM; $49 standing room.",
+     "review": "Tony-winning robot love story; many say it made them cry.",
+     "note": "1h40, no intermission. Ages 8+.",
+     "url": "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024",
+     "maps_query": "Belasco Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/41018-maybe-happy-ending-on-broadway",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+     ]
+    },
+    {
+     "name": "MJ The Musical",
+     "kind": "Musical",
+     "venue": "Neil Simon Theatre",
+     "address": "250 W 52nd St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 8:00 PM",
+      "sun": "3:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $197",
+     "deal": "$49 Broadway Direct lottery: 9 AM-3 PM the day before.",
+     "review": "Electric dancing and Michael Jackson hits; the choreography wins people over.",
+     "note": "2h30 with intermission. Ages 8+.",
+     "url": "https://mjthemusical.com",
+     "maps_query": "Neil Simon Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/23379-mj-the-musical-tickets",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+     ]
+    },
+    {
+     "name": "Much Ado About Nothing",
+     "kind": "Play",
+     "venue": "Winter Garden Theatre",
+     "address": "1634 Broadway (at 50th St)",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 8:00 PM",
+      "sun": "3:00 PM (NYTG says 2:00 PM)",
+      "mon": "Dark",
+      "tue": "8:00 PM"
+     },
+     "price": "from $129",
+     "deal": "$49: Telecharge lottery (rush.telecharge.com): enter from midnight to 3 PM the day before.",
+     "review": "Tom Hiddleston and Hayley Atwell lead a lively, joyful Shakespeare comedy.",
+     "note": "2h20 with intermission. Ages 12+. Sunday time differs between sources: check ticket.",
+     "url": "https://muchadobroadway.com",
+     "maps_query": "Winter Garden Theatre New York",
+     "verified": false,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/46347-much-ado-about-nothing-on-broadway",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/much-ado-about-nothing-broadway-winter-garden-theatre-2026"
+     ]
+    },
+    {
+     "name": "Now You See Me Live",
+     "kind": "Play",
+     "venue": "Al Hirschfeld Theatre",
+     "address": "302 W 45th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "11:00 AM, 3:00 PM, 7:30 PM",
+      "sun": "11:00 AM, 3:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $51",
+     "deal": "$42 Lucky Seat lottery (draws 11 AM); $42 TodayTix rush 9 AM; $42 box-office rush (10 AM, Sun noon).",
+     "review": "High-energy magic show with big illusions; fun for families.",
+     "note": "1h30, no intermission. Ages 5+. Closes Jan 3, 2027.",
+     "url": "https://nowyouseemelive.com",
+     "maps_query": "Al Hirschfeld Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/48040-now-you-see-me-live",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/now-you-see-me-live-broadway-al-hirschfeld-theatre-2026"
+     ]
+    },
+    {
+     "name": "Oh, Mary!",
+     "kind": "Play",
+     "venue": "Lyceum Theatre",
+     "address": "149 W 45th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "5:00 PM, 8:30 PM",
+      "sun": "3:00 PM, 6:30 PM",
+      "mon": "Dark",
+      "tue": "7:30 PM"
+     },
+     "price": "from about $196",
+     "deal": "$47: Telecharge lottery (rush.telecharge.com): enter from midnight to 3 PM the day before; $43 box-office rush (10 AM, Sun noon).",
+     "review": "Outrageous, much-praised camp comedy about Mary Todd Lincoln.",
+     "note": "80 min, no intermission. Ages 14+. Bowen Yang plays Mary through Jan 17, 2027.",
+     "url": "https://www.ohmaryplay.com",
+     "maps_query": "Lyceum Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/oh-mary-broadway-lyceum-theatre-2024",
+      "https://www.broadway.com/shows/oh-mary/"
+     ]
+    },
+    {
+     "name": "Operation Mincemeat",
+     "kind": "Musical",
+     "venue": "John Golden Theatre",
+     "address": "252 W 45th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 7:30 PM",
+      "sun": "2:00 PM, 7:30 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $65",
+     "deal": "$49: Telecharge lottery (rush.telecharge.com): enter from midnight to 3 PM the day before; $49 box-office rush (10 AM, Sun noon).",
+     "review": "Hilarious, touching WWII spy caper from a tiny, brilliant cast.",
+     "note": "2h35 with intermission. Ages 5+.",
+     "url": "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025",
+     "maps_query": "John Golden Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/42735-operation-mincemeat-on-broadway",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+     ]
+    },
+    {
+     "name": "Other Desert Cities",
+     "kind": "Play",
+     "venue": "Hudson Theatre",
+     "address": "141 W 44th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 8:00 PM",
+      "sun": "3:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from about $359 (near sold out)",
+     "deal": "$49 Lucky Seat lottery (entries from 10:30 AM the day before); $49 TodayTix rush 9 AM.",
+     "review": "No review summary checked; star-cast revival with very high demand.",
+     "note": "2h15 with intermission. Ages 12+. Julia Louis-Dreyfus, Ed Harris, Allison Janney. Closes Jan 17, 2027.",
+     "url": "https://otherdesertcitiesbroadway.com",
+     "maps_query": "Hudson Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/other-desert-cities-broadway-hudson-theatre-2026",
+      "https://www.broadway.com/shows/other-desert-cities/"
+     ]
+    },
+    {
+     "name": "The Outsiders",
+     "kind": "Musical",
+     "venue": "Bernard B. Jacobs Theatre",
+     "address": "242 W 45th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 8:00 PM",
+      "sun": "3:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $112",
+     "deal": "$49: Telecharge lottery (rush.telecharge.com): enter from midnight to 3 PM the day before; $45 rush; $30 under-30 tickets; $39 standing room (box office 10 AM, Sun noon).",
+     "review": "Emotional Tony winner with striking choreography and a rain-soaked fight.",
+     "note": "2h25 with intermission. Ages 10+.",
+     "url": "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024",
+     "maps_query": "Bernard B. Jacobs Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/34093-the-outsiders",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+     ]
+    },
+    {
+     "name": "Paranormal Activity",
+     "kind": "Play",
+     "venue": "August Wilson Theatre",
+     "address": "245 W 52nd St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 8:00 PM",
+      "sun": "2:00 PM, 7:30 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $60",
+     "deal": "$40 TodayTix rush at 9 AM.",
+     "review": "Broadway horror that gets the whole audience screaming.",
+     "note": "2h10 with intermission. Ages 15+. Closes Feb 28, 2027.",
+     "url": "https://www.paranormalactivitybroadway.com",
+     "maps_query": "August Wilson Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/46971-paranormal-activity",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/paranormal-activity-broadway-august-wilson-theatre-2026"
+     ]
+    },
+    {
+     "name": "The Rocky Horror Show",
+     "kind": "Musical",
+     "venue": "Studio 54",
+     "address": "254 W 54th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "3:00 PM, 8:00 PM",
+      "sun": "2:00 PM, 7:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $69",
+     "deal": "$30 TodayTix lottery (5 PM day before to 9 AM); 50% off student rush 30 min before; Roundabout HipTix $30 (ages 18-40).",
+     "review": "Campy, energetic revival; a party with the classic songs.",
+     "note": "1h50 with intermission. Ages 14+. Roundabout Theatre Company production.",
+     "url": "https://www.roundabouttheatre.org/production/2025-2026-season/richard-o-brien-s-the-rocky-horror-show/",
+     "maps_query": "Studio 54 New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/43905-the-rocky-horror-show-on-broadway",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026",
+      "https://www.roundabouttheatre.org/get-tickets/hiptix/"
+     ]
+    },
+    {
+     "name": "Schmigadoon!",
+     "kind": "Musical",
+     "venue": "Nederlander Theatre",
+     "address": "208 W 41st St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 7:30 PM",
+      "sun": "3:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $64",
+     "deal": "$45 Broadway Direct lottery: 10 AM-2 PM the day before; $40 box-office rush (10 AM Tue-Sat, Sun noon).",
+     "review": "Joyful, campy love letter to classic musicals; 2026 Tony winner.",
+     "note": "2h30 with intermission. Ages 10+. Closes Jun 13, 2027.",
+     "url": "https://schmigadoonbroadway.com",
+     "maps_query": "Nederlander Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/45429-schmigadoon-on-broadway",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+     ]
+    },
+    {
+     "name": "SIX: The Musical",
+     "kind": "Musical",
+     "venue": "Lena Horne Theatre",
+     "address": "256 W 47th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "3:00 PM, 8:00 PM",
+      "sun": "2:00 PM, 7:00 PM",
+      "mon": "7:00 PM",
+      "tue": "Dark"
+     },
+     "price": "from $103",
+     "deal": "$45 Broadway Direct lottery: 9 AM-6 PM the day before; $35 student rush; $49 standing room.",
+     "review": "Short, loud pop-concert take on Henry VIII's wives; huge fun.",
+     "note": "1h20, no intermission. Ages 10+. Plays Monday, dark Tuesday. Closes Jan 3, 2027.",
+     "url": "https://sixonbroadway.com",
+     "maps_query": "Lena Horne Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/20737-six-musical-tickets",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/six-the-musicallena-horne-theatre-2021-2022"
+     ]
+    },
+    {
+     "name": "Stranger Things: The First Shadow",
+     "kind": "Play",
+     "venue": "Marquis Theatre",
+     "address": "1535 Broadway (46th St)",
+     "area": "Theater District",
+     "hours": {
+      "sat": "1:00 PM, 7:00 PM",
+      "sun": "1:00 PM, 7:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $76",
+     "deal": "none found on Playbill's list",
+     "review": "Stunning stage effects bring the Upside Down to life.",
+     "note": "2h45 with intermission. Ages 12+. Closes Jan 3, 2027.",
+     "url": "https://broadway.strangerthingsonstage.com",
+     "maps_query": "Marquis Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/41967-stranger-things-the-first-shadow-on-broadway",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+     ]
+    },
+    {
+     "name": "Wanted",
+     "kind": "Musical",
+     "venue": "James Earl Jones Theatre",
+     "address": "138 W 48th St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 8:00 PM",
+      "sun": "3:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $65",
+     "deal": "$35: Telecharge lottery (rush.telecharge.com): enter from midnight to 3 PM the day before.",
+     "review": "New musical praised for powerhouse vocals.",
+     "note": "2h10 with intermission. Ages 10+.",
+     "url": "https://wantedthemusical.com",
+     "maps_query": "James Earl Jones Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/44366-wanted",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/wanted-broadway-james-earl-jones-theatre-2026"
+     ]
+    },
+    {
+     "name": "Wicked",
+     "kind": "Musical",
+     "venue": "Gershwin Theatre",
+     "address": "222 W 51st St",
+     "area": "Theater District",
+     "hours": {
+      "sat": "2:00 PM, 8:00 PM",
+      "sun": "2:00 PM, 7:00 PM",
+      "mon": "Dark",
+      "tue": "7:00 PM"
+     },
+     "price": "from $112",
+     "deal": "$55 Broadway Direct lottery: 9 AM-3 PM the day before; $45 box-office rush (10 AM, Sun noon).",
+     "review": "Beloved spectacle; audiences still call it magical.",
+     "note": "2h45 with intermission. Ages 8+.",
+     "url": "https://wickedthemusical.com",
+     "maps_query": "Gershwin Theatre New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
+      "https://www.newyorktheatreguide.com/show/1-wicked-musical-tickets",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "broadway-deals",
+   "title": "How to get cheap Broadway tickets",
+   "intro": "Same-day booths, lotteries and rush can cut prices to $30-$60. Limits are usually 2 tickets.",
+   "items": [
+    {
+     "name": "TKTS Times Square",
+     "kind": "Deal",
+     "venue": "TKTS booth, Father Duffy Square",
+     "address": "Broadway at W 47th St",
+     "area": "Times Square",
+     "hours": {
+      "sat": "11:00 AM-8:00 PM",
+      "sun": "11:00 AM-8:00 PM",
+      "mon": "3:00 PM-8:00 PM",
+      "tue": "3:00 PM-8:00 PM"
+     },
+     "price": "up to 50% off + $8 fee per ticket",
+     "deal": "Same-day tickets; walk up and check the board. Cards and cash.",
+     "review": "",
+     "note": "Recent board: Chicago, Six, Gatsby, Hadestown, MJ, Mormon, Outsiders and more. No Hamilton or Wicked.",
+     "url": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
+     "maps_query": "TKTS Times Square New York",
+     "verified": true,
+     "sources": [
+      "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
+      "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/"
+     ]
+    },
+    {
+     "name": "TKTS Lincoln Center",
+     "kind": "Deal",
+     "venue": "TKTS Lincoln Center",
+     "address": "61 W 62nd St",
+     "area": "Lincoln Center / Upper West Side",
+     "hours": {
+      "sat": "11:00 AM-6:00 PM",
+      "sun": "Closed",
+      "mon": "Closed",
+      "tue": "11:00 AM-6:00 PM"
+     },
+     "price": "up to 50% off + $8 fee per ticket",
+     "deal": "Same-day tickets, usually shorter lines than Times Square.",
+     "review": "",
+     "note": "Closed Sunday and Monday.",
+     "url": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
+     "maps_query": "TKTS Lincoln Center New York",
+     "verified": true,
+     "sources": [
+      "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/"
+     ]
+    },
+    {
+     "name": "Telecharge digital lotteries and rush",
+     "kind": "Deal",
+     "venue": "Online",
+     "address": "rush.telecharge.com",
+     "area": "Online",
+     "hours": {
+      "sat": "Online",
+      "sun": "Online",
+      "mon": "Online",
+      "tue": "Online"
+     },
+     "price": "$20.64-$59",
+     "deal": "Lottery opens midnight, closes 3 PM the day before; draws 10 AM and 3 PM. Some shows add 11 AM day-of digital rush.",
+     "review": "",
+     "note": "Covers Shubert shows: Maybe Happy Ending, Oh Mary!, Outsiders, Mincemeat, Galileo, Gatsby and more.",
+     "url": "https://rush.telecharge.com",
+     "maps_query": "Online New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003"
+     ]
+    },
+    {
+     "name": "Broadway Direct lotteries",
+     "kind": "Deal",
+     "venue": "Online",
+     "address": "lottery.broadwaydirect.com",
+     "area": "Online",
+     "hours": {
+      "sat": "Online",
+      "sun": "Online",
+      "mon": "Online",
+      "tue": "Online"
+     },
+     "price": "$45-$60",
+     "deal": "Usually opens 9 AM, closes 3 PM the day before; pay within 60 min if you win.",
+     "review": "",
+     "note": "Wicked, Lion King, MJ, Six, Lost Boys, Schmigadoon.",
+     "url": "https://lottery.broadwaydirect.com",
+     "maps_query": "Online New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003"
+     ]
+    },
+    {
+     "name": "Lucky Seat lotteries",
+     "kind": "Deal",
+     "venue": "Online",
+     "address": "luckyseat.com",
+     "area": "Online",
+     "hours": {
+      "sat": "Online",
+      "sun": "Online",
+      "mon": "Online",
+      "tue": "Online"
+     },
+     "price": "$42-$49",
+     "deal": "Mormon and Hadestown: weekend and Monday entries closed Fri 9:30 AM; Tuesday entries close Mon 9:30 AM.",
+     "review": "",
+     "note": "Book of Mormon, Hadestown, Dolly, Now You See Me Live, Other Desert Cities.",
+     "url": "https://www.luckyseat.com",
+     "maps_query": "Online New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003"
+     ]
+    },
+    {
+     "name": "TodayTix lotteries and rush",
+     "kind": "Deal",
+     "venue": "TodayTix app",
+     "address": "todaytix.com",
+     "area": "Online",
+     "hours": {
+      "sat": "Rush opens 9 AM",
+      "sun": "Rush opens 9 AM",
+      "mon": "Rush opens 9 AM",
+      "tue": "Rush opens 9 AM"
+     },
+     "price": "$30-$53",
+     "deal": "Day-of rush in the app at 9 AM; lotteries for Rocky Horror ($30) and Harry Potter Friday Forty ($40).",
+     "review": "",
+     "note": "Rush: & Juliet, Mormon, Paranormal, Other Desert Cities, Now You See Me, Fantasticks.",
+     "url": "https://www.todaytix.com",
+     "maps_query": "TodayTix app New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+      "https://2st.com/visit/rush-30-under-30"
+     ]
+    },
+    {
+     "name": "Box-office general rush",
+     "kind": "Deal",
+     "venue": "Theatre box offices",
+     "address": "Each theatre",
+     "area": "Theater District",
+     "hours": {
+      "sat": "From 10:00 AM",
+      "sun": "From 12:00 PM",
+      "mon": "From 10:00 AM",
+      "tue": "From 10:00 AM"
+     },
+     "price": "$40-$59",
+     "deal": "Line up at the box office when it opens; limit 2, cash or card, subject to availability.",
+     "review": "",
+     "note": "Chicago, Wicked, Galileo, Gatsby, BVSC, Outsiders, Oh Mary!, Mincemeat, 860 and more. Arrive early on weekends.",
+     "url": "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+     "maps_query": "Theatre box offices New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003"
+     ]
+    },
+    {
+     "name": "Standing room",
+     "kind": "Deal",
+     "venue": "Theatre box offices",
+     "address": "Each theatre",
+     "area": "Theater District",
+     "hours": {
+      "sat": "From 10:00 AM",
+      "sun": "From 12:00 PM",
+      "mon": "From 10:00 AM",
+      "tue": "From 10:00 AM"
+     },
+     "price": "$39-$49",
+     "deal": "Sold only when a performance is sold out; stand at back of orchestra.",
+     "review": "",
+     "note": "Chicago $39, Hadestown $39, Outsiders $39, & Juliet $45, Six $49, Maybe Happy Ending $49.",
+     "url": "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003",
+     "maps_query": "Theatre box offices New York",
+     "verified": true,
+     "sources": [
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003"
+     ]
+    },
+    {
+     "name": "Student and young-adult programs",
+     "kind": "Deal",
+     "venue": "Online / box office",
+     "address": "Varies",
+     "area": "Varies",
+     "hours": {
+      "sat": "Varies",
+      "sun": "Varies",
+      "mon": "Varies",
+      "tue": "Varies"
+     },
+     "price": "$10-$40.50",
+     "deal": "LincTix $35-$40.50 (18-35, US residents; A Few Good Men). Roundabout HipTix $30 (18-40; Rocky Horror). MTC35 $35 (35 and under; Awake and Sing!). Second Stage $30 (30 and under; Fantasticks).",
+     "review": "",
+     "note": "Free sign-up for most; ID needed. Student rush: Gatsby $25, Six $35, Blueberries $10.",
+     "url": "https://www.lct.org/linctix/",
+     "maps_query": "Online / box office New York",
+     "verified": true,
+     "sources": [
+      "https://www.lct.org/linctix/",
+      "https://www.roundabouttheatre.org/get-tickets/hiptix/",
+      "https://www.manhattantheatreclub.com/join/mtc35/",
+      "https://2st.com/visit/rush-30-under-30",
+      "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003"
+     ]
+    },
+    {
+     "name": "TDF Membership",
+     "kind": "Deal",
+     "venue": "Online (tdf.org)",
+     "address": "tdf.org",
+     "area": "Online",
+     "hours": {
+      "sat": "Online",
+      "sun": "Online",
+      "mon": "Online",
+      "tue": "Online"
+     },
+     "price": "$42/year; Broadway seats $53.50-$62.50",
+     "deal": "For 30 and under, full-time students, retirees, union members, artists and others; proof needed.",
+     "review": "",
+     "note": "Online purchase up to 4 weeks ahead; seats assigned by box office.",
+     "url": "https://www.tdf.org/discount-ticket-programs/tdf-membership/",
+     "maps_query": "Online (tdf.org) New York",
+     "verified": true,
+     "sources": [
+      "https://www.tdf.org/discount-ticket-programs/tdf-membership/"
+     ]
+    },
+    {
+     "name": "NYC Broadway Week 2-for-1",
+     "kind": "Deal",
+     "venue": "Online (nyctourism.com)",
+     "address": "nyctourism.com/broadway-week",
+     "area": "Online",
+     "hours": {
+      "sat": "Not valid",
+      "sun": "Not valid",
+      "mon": "Not valid",
+      "tue": "Not valid"
+     },
+     "price": "2-for-1",
+     "deal": "Not usable for 12-15 Dec: winter 2027 edition runs Jan 19-Feb 11; sales open Jan 6, 10 AM.",
+     "review": "",
+     "note": "Skip for this trip.",
+     "url": "https://www.nyctourism.com/broadway-week/",
+     "maps_query": "Online (nyctourism.com) New York",
+     "verified": true,
+     "sources": [
+      "https://www.nyctourism.com/broadway-week/"
+     ]
+    }
+   ]
+  }
+ ]
+}

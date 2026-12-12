@@ -1,0 +1,1773 @@
+{
+ "flags": [
+  "Free inside the trip: Jewish Museum (Sat 12), Whitney all day (Sun 13), Studio Museum (Sun 13), MCNY Free Night (Sat 12, to 9 PM), 9/11 Museum Mon 14 5:30-7 PM.",
+  "Pay-what-you-wish in trip: Guggenheim Sun 13 & Tue 15 4-5:30 PM; Cooper Hewitt daily 5-6 PM; Brooklyn Botanic Garden all day; Morgan library rooms free Sun/Tue 3-5 PM.",
+  "Closed Tue 15: Whitney, Frick, Neue Galerie, Jewish Museum, MoMA PS1. Closed Mon 14 and Tue 15: Brooklyn Museum, Studio Museum, Bronx Museum, Folk Art, FIT, Queens Museum.",
+  "SantaCon is Sat 12 Dec, 9 AM-9 PM: Midtown (W 31st-40th St) and East Village bars and trains will be packed.",
+  "Sun 13 Dec: Fifth Ave car-free 12-6 PM (48th-57th St); Holiday Nostalgia Train 10-5; Unsilent Night likely 6 PM (unconfirmed)."
+ ],
+ "sections": [
+  {
+   "id": "museums",
+   "title": "Museums",
+   "intro": "Big names, free museums and pay-what-you-wish deals. Hours are for Sat 12 - Tue 15 Dec 2026.",
+   "items": [
+    {
+     "name": "The Metropolitan Museum of Art",
+     "kind": "Art museum",
+     "address": "1000 Fifth Ave",
+     "area": "Upper East Side, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 9:00 PM",
+      "sun": "10:00 AM - 5:00 PM",
+      "mon": "10:00 AM - 5:00 PM",
+      "tue": "10:00 AM - 5:00 PM"
+     },
+     "price": "$30",
+     "deal": "Pay-what-you-wish only for NY State residents and NY/NJ/CT students; visitors pay $30. Ticket also covers The Met Cloisters.",
+     "review": "Enormous; people say one day is not enough.",
+     "note": "Closed Wednesdays only. Saturday late hours to 9 PM are the quietest time.",
+     "url": "https://www.metmuseum.org/plan-your-visit",
+     "maps_query": "The Metropolitan Museum of Art New York",
+     "verified": true,
+     "sources": [
+      "https://www.metmuseum.org/press-releases/holidays-2026",
+      "https://www.metmuseum.org/plan-your-visit"
+     ]
+    },
+    {
+     "name": "The Met Cloisters",
+     "kind": "Art museum",
+     "address": "99 Margaret Corbin Dr, Fort Tryon Park",
+     "area": "Washington Heights, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 5:00 PM",
+      "sun": "10:00 AM - 5:00 PM",
+      "mon": "10:00 AM - 5:00 PM",
+      "tue": "10:00 AM - 5:00 PM"
+     },
+     "price": "$30",
+     "deal": "Same ticket as The Met Fifth Avenue (valid both sites same day). PWYW for NY residents only.",
+     "review": "Peaceful medieval cloisters; visitors love the river views.",
+     "note": "Medieval art in a castle-like building. Long subway ride; pair with Fort Tryon Park.",
+     "url": "https://www.metmuseum.org/plan-your-visit/met-cloisters",
+     "maps_query": "The Met Cloisters New York",
+     "verified": true,
+     "sources": [
+      "https://www.metmuseum.org/press-releases/holidays-2026"
+     ]
+    },
+    {
+     "name": "Museum of Modern Art (MoMA)",
+     "kind": "Art museum",
+     "address": "11 W 53rd St",
+     "area": "Midtown, Manhattan",
+     "hours": {
+      "sat": "10:30 AM - 5:30 PM",
+      "sun": "10:30 AM - 5:30 PM",
+      "mon": "10:30 AM - 5:30 PM",
+      "tue": "10:30 AM - 5:30 PM"
+     },
+     "price": "$30",
+     "deal": "Free Fridays 5:30-8:30 PM for NY State residents only (not in trip). Free for 16 and under.",
+     "review": "World-class modern art; crowded at Starry Night.",
+     "note": "Book a timed ticket online. Go at opening to beat crowds.",
+     "url": "https://www.moma.org/visit",
+     "maps_query": "Museum of Modern Art (MoMA) New York",
+     "verified": true,
+     "sources": [
+      "https://www.moma.org/visit/tips",
+      "https://visit.moma.org/select"
+     ]
+    },
+    {
+     "name": "American Museum of Natural History",
+     "kind": "Science museum",
+     "address": "200 Central Park West",
+     "area": "Upper West Side, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 5:30 PM",
+      "sun": "10:00 AM - 5:30 PM",
+      "mon": "10:00 AM - 5:30 PM",
+      "tue": "10:00 AM - 5:30 PM"
+     },
+     "price": "$37",
+     "deal": "Pay-what-you-wish for NY State residents only. Extended holiday hours on select December dates; check site.",
+     "review": "Dinosaurs and the blue whale; kids and adults both love it.",
+     "note": "Origami Holiday Tree on view. Use 81st St entrance outside core hours.",
+     "url": "https://www.amnh.org/plan-your-visit",
+     "maps_query": "American Museum of Natural History New York",
+     "verified": true,
+     "sources": [
+      "https://www.amnh.org/plan-your-visit/hours",
+      "https://tickets.amnh.org/select",
+      "https://secretnyc.co/best-things-to-do-nyc-december-2026/"
+     ]
+    },
+    {
+     "name": "Solomon R. Guggenheim Museum",
+     "kind": "Art museum",
+     "address": "1071 Fifth Ave",
+     "area": "Upper East Side, Manhattan",
+     "hours": {
+      "sat": "10:30 AM - 5:30 PM",
+      "sun": "10:30 AM - 5:30 PM",
+      "mon": "10:30 AM - 5:30 PM",
+      "tue": "10:30 AM - 5:30 PM"
+     },
+     "price": "$30",
+     "deal": "Pay-what-you-wish Sun 13 Dec and Tue 15 Dec, 4:00-5:30 PM. Reserve online in advance.",
+     "review": "The spiral building is the star; shows vary.",
+     "note": "Inside the trip: two PWYW windows. Last tickets about 15 minutes before close.",
+     "url": "https://www.guggenheim.org/plan-your-visit",
+     "maps_query": "Solomon R. Guggenheim Museum New York",
+     "verified": true,
+     "sources": [
+      "https://www.guggenheim.org/plan-your-visit",
+      "https://secure.guggenheim.org/events/1f5243e9-777b-9e6c-b78d-a503c5239e8b"
+     ]
+    },
+    {
+     "name": "Whitney Museum of American Art",
+     "kind": "Art museum",
+     "address": "99 Gansevoort St",
+     "area": "Meatpacking District, Manhattan",
+     "hours": {
+      "sat": "10:30 AM - 6:00 PM",
+      "sun": "10:30 AM - 6:00 PM",
+      "mon": "10:30 AM - 6:00 PM",
+      "tue": "Closed"
+     },
+     "price": "$30",
+     "deal": "FREE all day Sun 13 Dec (Free Second Sunday). Also free Fridays 5-10 PM. Ground floor always free. 25 and under free.",
+     "review": "Great American art and terraces with Hudson views.",
+     "note": "Book the free Sunday ticket early. Start or end of the High Line.",
+     "url": "https://whitney.org/visit",
+     "maps_query": "Whitney Museum of American Art New York",
+     "verified": true,
+     "sources": [
+      "https://whitney.org/visit"
+     ]
+    },
+    {
+     "name": "Brooklyn Museum",
+     "kind": "Art museum",
+     "address": "200 Eastern Pkwy",
+     "area": "Prospect Heights, Brooklyn",
+     "hours": {
+      "sat": "11:00 AM - 6:00 PM",
+      "sun": "11:00 AM - 6:00 PM",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "Suggested $20",
+     "deal": "General admission is pay-what-you-can (suggested). Ticketed shows cost extra. 19 and under free.",
+     "review": "Huge, varied collection; calmer than Manhattan museums.",
+     "note": "Closed Mon-Tue, so go Sat or Sun. Next to Brooklyn Botanic Garden.",
+     "url": "https://www.brooklynmuseum.org/visit",
+     "maps_query": "Brooklyn Museum New York",
+     "verified": true,
+     "sources": [
+      "https://www.brooklynmuseum.org/visit/hours_admission/museum_hours",
+      "https://www.brooklynmuseum.org/visit/tickets"
+     ]
+    },
+    {
+     "name": "The Frick Collection",
+     "kind": "Art museum",
+     "address": "1 E 70th St",
+     "area": "Upper East Side, Manhattan",
+     "hours": {
+      "sat": "10:30 AM - 5:30 PM",
+      "sun": "10:30 AM - 5:30 PM",
+      "mon": "10:30 AM - 5:30 PM",
+      "tue": "Closed"
+     },
+     "price": "$30",
+     "deal": "Pay-what-you-wish Wednesdays 1:30-5:30 PM only (not in trip). Under 10 not admitted.",
+     "review": "Intimate mansion of Old Masters; recently renovated.",
+     "note": "Closed Tuesdays. Timed tickets recommended.",
+     "url": "https://www.frick.org/visit",
+     "maps_query": "The Frick Collection New York",
+     "verified": true,
+     "sources": [
+      "https://www.frick.org/visit",
+      "https://www.frick.org/tickets"
+     ]
+    },
+    {
+     "name": "The Morgan Library & Museum",
+     "kind": "Library / art museum",
+     "address": "225 Madison Ave",
+     "area": "Murray Hill, Manhattan",
+     "hours": {
+      "sat": "10:30 AM - 5:00 PM",
+      "sun": "10:30 AM - 5:00 PM",
+      "mon": "Closed",
+      "tue": "10:30 AM - 5:00 PM"
+     },
+     "price": "$25 (2025 price; check)",
+     "deal": "Free 3-5 PM Sun 13 Dec and Tue 15 Dec for Morgan's historic library rooms only; no reservation. Free Fridays 5-8 PM.",
+     "review": "The library rooms are jaw-dropping; quick visit.",
+     "note": "Closed Mondays. Free library-room hours fall on Sun and Tue of the trip.",
+     "url": "https://www.themorgan.org/visit",
+     "maps_query": "The Morgan Library & Museum New York",
+     "verified": true,
+     "sources": [
+      "https://www.themorgan.org/visit",
+      "https://nyctourism.com/articles/free-museums-in-nyc"
+     ]
+    },
+    {
+     "name": "Cooper Hewitt, Smithsonian Design Museum",
+     "kind": "Design museum",
+     "address": "2 E 91st St",
+     "area": "Upper East Side, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 6:00 PM",
+      "sun": "10:00 AM - 6:00 PM",
+      "mon": "10:00 AM - 6:00 PM",
+      "tue": "10:00 AM - 6:00 PM"
+     },
+     "price": "$18 (reduced)",
+     "deal": "Pay-what-you-wish daily 5-6 PM, so every day of the trip. Price reduced now: third-floor galleries closed for changeover.",
+     "review": "Hands-on design museum in the Carnegie mansion.",
+     "note": "Partly closed for exhibition changeover; the garden is pleasant.",
+     "url": "https://www.cooperhewitt.org/visit/plan-your-visit/",
+     "maps_query": "Cooper Hewitt, Smithsonian Design Museum New York",
+     "verified": true,
+     "sources": [
+      "https://www.cooperhewitt.org/visit/plan-your-visit/"
+     ]
+    },
+    {
+     "name": "New-York Historical",
+     "kind": "History museum",
+     "address": "170 Central Park West",
+     "area": "Upper West Side, Manhattan",
+     "hours": {
+      "sat": "11:00 AM - 5:00 PM",
+      "sun": "11:00 AM - 5:00 PM",
+      "mon": "Closed",
+      "tue": "11:00 AM - 5:00 PM"
+     },
+     "price": "$24",
+     "deal": "Pay-as-you-wish Fridays 5-8 PM only (not in trip).",
+     "review": "Good NYC and US history; Tiffany lamp gallery is a favorite.",
+     "note": "Closed Mondays. Next door to the Natural History Museum.",
+     "url": "https://www.nyhistory.org/visit",
+     "maps_query": "New-York Historical New York",
+     "verified": true,
+     "sources": [
+      "https://nyhistory.org/visit"
+     ]
+    },
+    {
+     "name": "Museum of the City of New York",
+     "kind": "History museum",
+     "address": "1220 Fifth Ave",
+     "area": "East Harlem, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 9:00 PM",
+      "sun": "10:00 AM - 7:00 PM",
+      "mon": "10:00 AM - 5:00 PM",
+      "tue": "10:00 AM - 5:00 PM"
+     },
+     "price": "$23",
+     "deal": "Sat 12 Dec: open late to 9 PM for a Free Night event. Free Wednesdays (not in trip). PWYW for NYC residents.",
+     "review": "Lively take on NYC history; fewer crowds.",
+     "note": "Special late hours Sat 12 and Sun 13 Dec. Free Wednesday tickets at counter only.",
+     "url": "https://www.mcny.org/visit",
+     "maps_query": "Museum of the City of New York New York",
+     "verified": true,
+     "sources": [
+      "https://www.mcny.org/visit"
+     ]
+    },
+    {
+     "name": "Neue Galerie",
+     "kind": "Art museum",
+     "address": "1048 Fifth Ave",
+     "area": "Upper East Side, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 6:00 PM",
+      "sun": "10:00 AM - 6:00 PM",
+      "mon": "10:00 AM - 6:00 PM",
+      "tue": "Closed"
+     },
+     "price": "$28",
+     "deal": "Free First Fridays 5-8 PM on select dates (Dec 4 passed; next Jan 8). No children under 12.",
+     "review": "Klimt's Woman in Gold; Cafe Sabarsky has long lines.",
+     "note": "Closed Tuesdays. Small; an hour is enough.",
+     "url": "https://www.neuegalerie.org/visit",
+     "maps_query": "Neue Galerie New York",
+     "verified": true,
+     "sources": [
+      "https://www.neuegalerie.org/visit",
+      "https://www.neuegalerie.org/programs/first-fridays-dec-2026"
+     ]
+    },
+    {
+     "name": "The Jewish Museum",
+     "kind": "Art / history museum",
+     "address": "1109 Fifth Ave",
+     "area": "Upper East Side, Manhattan",
+     "hours": {
+      "sat": "11:00 AM - 6:00 PM",
+      "sun": "11:00 AM - 6:00 PM",
+      "mon": "11:00 AM - 6:00 PM",
+      "tue": "Closed"
+     },
+     "price": "$24",
+     "deal": "FREE every Saturday, so free Sat 12 Dec. 18 and under free.",
+     "review": "Thoughtful shows in a Fifth Avenue mansion.",
+     "note": "Closed Tue-Wed. Advance timed tickets available online or in lobby.",
+     "url": "https://thejewishmuseum.org/visit/",
+     "maps_query": "The Jewish Museum New York",
+     "verified": true,
+     "sources": [
+      "https://thejewishmuseum.org/visit/"
+     ]
+    },
+    {
+     "name": "Intrepid Museum",
+     "kind": "Military / science museum",
+     "address": "Pier 86, W 46th St & 12th Ave",
+     "area": "Hell's Kitchen, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 5:00 PM",
+      "sun": "10:00 AM - 5:00 PM",
+      "mon": "10:00 AM - 5:00 PM",
+      "tue": "10:00 AM - 5:00 PM"
+     },
+     "price": "$38",
+     "deal": "No free window. NYC residents get 50% off. Last entry 4 PM.",
+     "review": "Aircraft carrier, Concorde and space shuttle; big hit with kids.",
+     "note": "Plan 2-3 hours. Windy on deck in December; dress warm.",
+     "url": "https://intrepidmuseum.org/plan-your-visit/visitor-information",
+     "maps_query": "Intrepid Museum New York",
+     "verified": true,
+     "sources": [
+      "https://intrepidmuseum.org/plan-your-visit/visitor-information/tickets"
+     ]
+    },
+    {
+     "name": "9/11 Memorial & Museum",
+     "kind": "History museum",
+     "address": "180 Greenwich St",
+     "area": "Financial District, Manhattan",
+     "hours": {
+      "sat": "9:00 AM - 7:00 PM",
+      "sun": "9:00 AM - 7:00 PM",
+      "mon": "9:00 AM - 7:00 PM",
+      "tue": "9:00 AM - 7:00 PM"
+     },
+     "price": "$36 (third-party listing)",
+     "deal": "Free Mon 14 Dec, 5:30-7 PM; free tickets released online that Monday 7 AM, first come. Memorial plaza always free.",
+     "review": "Moving and somber; allow two to three hours.",
+     "note": "Open every Tuesday in December 2026. Last entry 5:30 PM. Advance tickets required.",
+     "url": "https://www.911memorial.org/visit",
+     "maps_query": "9/11 Memorial & Museum New York",
+     "verified": true,
+     "sources": [
+      "https://www.911memorial.org/visit",
+      "https://911memorial.org/special-hours",
+      "https://www.911memorial.org/public-programs-faqs"
+     ]
+    },
+    {
+     "name": "Tenement Museum",
+     "kind": "History museum",
+     "address": "103 Orchard St",
+     "area": "Lower East Side, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 6:00 PM",
+      "sun": "10:00 AM - 6:00 PM",
+      "mon": "10:00 AM - 6:00 PM",
+      "tue": "10:00 AM - 6:00 PM"
+     },
+     "price": "$30 per tour",
+     "deal": "No free window. Tours only (60-90 min); they sell out, book ahead.",
+     "review": "Guided apartment tours bring immigrant stories to life.",
+     "note": "Hours are the visitor center; tour times vary by day.",
+     "url": "https://www.tenement.org/plan-a-visit/",
+     "maps_query": "Tenement Museum New York",
+     "verified": true,
+     "sources": [
+      "https://www.tenement.org/plan-a-visit/",
+      "https://www.tenement.org/faqs/"
+     ]
+    },
+    {
+     "name": "MoMA PS1",
+     "kind": "Art museum",
+     "address": "22-25 Jackson Ave",
+     "area": "Long Island City, Queens",
+     "hours": {
+      "sat": "10:00 AM - 6:00 PM",
+      "sun": "12:00 PM - 6:00 PM",
+      "mon": "12:00 PM - 6:00 PM",
+      "tue": "Closed"
+     },
+     "price": "Free",
+     "deal": "Free always since 2026; reserve a free ticket online.",
+     "review": "Experimental contemporary art in an old school.",
+     "note": "Closed Tue-Wed. One subway stop from Midtown.",
+     "url": "https://www.momaps1.org/en/visit",
+     "maps_query": "MoMA PS1 New York",
+     "verified": true,
+     "sources": [
+      "https://www.momaps1.org/en/visit",
+      "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
+     ]
+    },
+    {
+     "name": "National Museum of the American Indian",
+     "kind": "History / art museum",
+     "address": "1 Bowling Green",
+     "area": "Financial District, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 5:00 PM",
+      "sun": "10:00 AM - 5:00 PM",
+      "mon": "10:00 AM - 5:00 PM",
+      "tue": "10:00 AM - 5:00 PM"
+     },
+     "price": "Free",
+     "deal": "Free always; no tickets needed.",
+     "review": "Beautiful Beaux-Arts building; rotunda is a highlight.",
+     "note": "Smithsonian museum in the old Custom House. Near the Staten Island Ferry.",
+     "url": "https://americanindian.si.edu/visit/ny",
+     "maps_query": "National Museum of the American Indian New York",
+     "verified": true,
+     "sources": [
+      "https://americanindian.si.edu/visit/ny"
+     ]
+    },
+    {
+     "name": "The Museum at FIT",
+     "kind": "Fashion museum",
+     "address": "227 W 27th St",
+     "area": "Chelsea, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 5:00 PM",
+      "sun": "10:00 AM - 5:00 PM",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "Free",
+     "deal": "Free always; no reservation needed.",
+     "review": "Small, stylish fashion shows; quick free stop.",
+     "note": "Closed Mon-Tue, so visit on the weekend.",
+     "url": "https://www.fitnyc.edu/museum/visit/index.php",
+     "maps_query": "The Museum at FIT New York",
+     "verified": true,
+     "sources": [
+      "https://www.fitnyc.edu/museum/index.php",
+      "https://www.fitnyc.edu/museum/about/faq.php"
+     ]
+    },
+    {
+     "name": "American Folk Art Museum",
+     "kind": "Art museum",
+     "address": "2 Lincoln Square (Columbus Ave at 66th St)",
+     "area": "Upper West Side, Manhattan",
+     "hours": {
+      "sat": "11:30 AM - 6:00 PM",
+      "sun": "11:30 AM - 6:00 PM",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "Free",
+     "deal": "Free always.",
+     "review": "Charming, compact, free; easy add-on to Lincoln Center.",
+     "note": "Closed Mon-Tue. Locating Girlhood show runs to Feb 28, 2027.",
+     "url": "https://folkartmuseum.org/",
+     "maps_query": "American Folk Art Museum New York",
+     "verified": true,
+     "sources": [
+      "https://folkartmuseum.org/news/visitor-guidelines/",
+      "https://folkartmuseum.org/"
+     ]
+    },
+    {
+     "name": "The Bronx Museum",
+     "kind": "Art museum",
+     "address": "1040 Grand Concourse",
+     "area": "Concourse, Bronx",
+     "hours": {
+      "sat": "11:00 AM - 6:00 PM",
+      "sun": "11:00 AM - 7:00 PM",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "Free",
+     "deal": "Free always, including events. Sat 12 Dec Family Day; Sun 13 Dec open to 7 PM.",
+     "review": "Free contemporary art; friendly local feel.",
+     "note": "South wing under renovation; north wing open. Near Yankee Stadium.",
+     "url": "https://bronxmuseum.org/visit/",
+     "maps_query": "The Bronx Museum New York",
+     "verified": true,
+     "sources": [
+      "https://bronxmuseum.org/visit/",
+      "https://bronxmuseum.org/"
+     ]
+    },
+    {
+     "name": "Hispanic Society Museum & Library",
+     "kind": "Art museum",
+     "address": "613 W 155th St (Audubon Terrace)",
+     "area": "Washington Heights, Manhattan",
+     "hours": {
+      "sat": "12:00 PM - 5:00 PM",
+      "sun": "12:00 PM - 5:00 PM",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "Free (suggested $15)",
+     "deal": "Free, but reserve a free ticket before entering. Suggested donation $15.",
+     "review": "Hidden gem with Sorolla murals; few crowds.",
+     "note": "Open Thu-Sun only. Main Court closed for an install; Sorolla room on view.",
+     "url": "https://hispanicsociety.org/visit/",
+     "maps_query": "Hispanic Society Museum & Library New York",
+     "verified": true,
+     "sources": [
+      "https://hispanicsociety.org/visit/"
+     ]
+    },
+    {
+     "name": "El Museo del Barrio",
+     "kind": "Art museum",
+     "address": "1230 Fifth Ave",
+     "area": "East Harlem, Manhattan",
+     "hours": {
+      "sat": "11:00 AM - 5:00 PM",
+      "sun": "11:00 AM - 5:00 PM",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "$9",
+     "deal": "Earlier listings say PWYW for permanent collection; current page shows $9. Not confirmed.",
+     "review": "Latin American and Caribbean art; good value.",
+     "note": "Unverified: site showed a temporary-closure banner and could not be loaded. Check before going.",
+     "url": "https://elmuseo.org/visit/plan-your-visit/",
+     "maps_query": "El Museo del Barrio New York",
+     "verified": false,
+     "sources": [
+      "https://elmuseo.org/visit/plan-your-visit/",
+      "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
+     ]
+    },
+    {
+     "name": "Studio Museum in Harlem",
+     "kind": "Art museum",
+     "address": "144 W 125th St",
+     "area": "Harlem, Manhattan",
+     "hours": {
+      "sat": "11:00 AM - 6:00 PM",
+      "sun": "11:00 AM - 6:00 PM",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "Suggested $16",
+     "deal": "FREE every Sunday (Studio Sundays), so free Sun 13 Dec; ticket still needed. Otherwise pay-what-you-can.",
+     "review": "New Adjaye building; strong Black contemporary art.",
+     "note": "Opened its new home Nov 2025. Book Sunday tickets ahead.",
+     "url": "https://www.studiomuseum.org/visit",
+     "maps_query": "Studio Museum in Harlem New York",
+     "verified": true,
+     "sources": [
+      "https://www.studiomuseum.org/visit"
+     ]
+    },
+    {
+     "name": "New York Transit Museum",
+     "kind": "History museum",
+     "address": "99 Schermerhorn St",
+     "area": "Downtown Brooklyn, Brooklyn",
+     "hours": {
+      "sat": "10:00 AM - 4:00 PM",
+      "sun": "10:00 AM - 4:00 PM",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "$15",
+     "deal": "No free window. Advance tickets encouraged.",
+     "review": "Vintage subway cars in a real station; kids love it.",
+     "note": "In a 1930s subway station. Free Grand Central gallery is separate.",
+     "url": "https://www.nytransitmuseum.org/know-before-you-visit/",
+     "maps_query": "New York Transit Museum New York",
+     "verified": true,
+     "sources": [
+      "https://www.nytransitmuseum.org/know-before-you-visit/"
+     ]
+    },
+    {
+     "name": "South Street Seaport Museum",
+     "kind": "History museum",
+     "address": "12 Fulton St",
+     "area": "Seaport, Manhattan",
+     "hours": {
+      "sat": "11:00 AM - 5:00 PM",
+      "sun": "11:00 AM - 5:00 PM",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "$18",
+     "deal": "No free window. Bowne & Co. Stationers print shop is free Wed-Sun 11-5.",
+     "review": "Small maritime museum; tall ships are the draw.",
+     "note": "Sat hours conflict on site (5 PM vs 7 PM). Walk-ups OK Fri-Sun.",
+     "url": "https://southstreetseaportmuseum.org/admission/",
+     "maps_query": "South Street Seaport Museum New York",
+     "verified": true,
+     "sources": [
+      "https://southstreetseaportmuseum.org/admission/"
+     ]
+    },
+    {
+     "name": "Museum of Arts and Design (MAD)",
+     "kind": "Design museum",
+     "address": "2 Columbus Circle",
+     "area": "Columbus Circle, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 6:00 PM",
+      "sun": "10:00 AM - 6:00 PM",
+      "mon": "Closed",
+      "tue": "10:00 AM - 6:00 PM"
+     },
+     "price": "$20",
+     "deal": "PWYW first Wednesday 5-8 PM only (not in trip). 12 and under free.",
+     "review": "Craft and design shows; ninth-floor views of Central Park.",
+     "note": "Closed Mondays. Combine with Columbus Circle market and light show.",
+     "url": "https://madmuseum.org/visit",
+     "maps_query": "Museum of Arts and Design (MAD) New York",
+     "verified": true,
+     "sources": [
+      "https://madmuseum.org/visit"
+     ]
+    },
+    {
+     "name": "Museum of the Moving Image",
+     "kind": "Film museum",
+     "address": "36-01 35th Ave",
+     "area": "Astoria, Queens",
+     "hours": {
+      "sat": "11:00 AM - 6:00 PM",
+      "sun": "11:00 AM - 6:00 PM",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "See site (not confirmed)",
+     "deal": "Free Thursdays 2-6 PM (not in trip).",
+     "review": "Fun, hands-on film and TV exhibits; Jim Henson gallery.",
+     "note": "Open Thu-Sun only. Adult price could not be confirmed.",
+     "url": "https://movingimage.org/visit/",
+     "maps_query": "Museum of the Moving Image New York",
+     "verified": true,
+     "sources": [
+      "https://movingimage.org/visit/"
+     ]
+    },
+    {
+     "name": "Queens Museum",
+     "kind": "Art museum",
+     "address": "New York City Building, Flushing Meadows Corona Park",
+     "area": "Flushing Meadows, Queens",
+     "hours": {
+      "sat": "11:00 AM - 5:00 PM",
+      "sun": "11:00 AM - 5:00 PM",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "PWYW (suggested $8)",
+     "deal": "Pay-what-you-wish always.",
+     "review": "The giant NYC Panorama model is unforgettable.",
+     "note": "Closed Mon-Tue. Next to the Unisphere and NY Hall of Science.",
+     "url": "https://queensmuseum.org/visit/",
+     "maps_query": "Queens Museum New York",
+     "verified": true,
+     "sources": [
+      "https://queensmuseum.org/visit/"
+     ]
+    },
+    {
+     "name": "The Noguchi Museum",
+     "kind": "Art museum",
+     "address": "9-01 33rd Rd",
+     "area": "Long Island City, Queens",
+     "hours": {
+      "sat": "10:00 AM - 5:00 PM",
+      "sun": "10:00 AM - 5:00 PM",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "$16",
+     "deal": "Free first Friday of month (Dec 4 passed). No free window in trip.",
+     "review": "Serene sculpture garden; calm and contemplative.",
+     "note": "Open Wed-Sun. Pair with Socrates Sculpture Park nearby.",
+     "url": "https://www.noguchi.org/museum/visit/plan/",
+     "maps_query": "The Noguchi Museum New York",
+     "verified": true,
+     "sources": [
+      "https://www.noguchi.org/museum/visit/plan/"
+     ]
+    },
+    {
+     "name": "Socrates Sculpture Park",
+     "kind": "Outdoor art park",
+     "address": "32-01 Vernon Blvd",
+     "area": "Long Island City, Queens",
+     "hours": {
+      "sat": "9:00 AM - sunset",
+      "sun": "9:00 AM - sunset",
+      "mon": "9:00 AM - sunset",
+      "tue": "9:00 AM - sunset"
+     },
+     "price": "Free",
+     "deal": "Free always; open 365 days.",
+     "review": "Outdoor sculptures with Manhattan skyline views.",
+     "note": "Short visit in winter; go in daylight.",
+     "url": "https://socratessculpturepark.org/plan-your-visit/",
+     "maps_query": "Socrates Sculpture Park New York",
+     "verified": true,
+     "sources": [
+      "https://socratessculpturepark.org/plan-your-visit/"
+     ]
+    },
+    {
+     "name": "Poster House",
+     "kind": "Design museum",
+     "address": "119 W 23rd St",
+     "area": "Chelsea, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 6:00 PM",
+      "sun": "10:00 AM - 6:00 PM",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "$15",
+     "deal": "Free Fridays and third Sunday (Dec 20); neither in trip. Under 18 free. Walk-in only.",
+     "review": "Small, smart poster shows; great shop.",
+     "note": "Closed Mon-Wed.",
+     "url": "https://posterhouse.org/hours-admission-location/",
+     "maps_query": "Poster House New York",
+     "verified": true,
+     "sources": [
+      "https://posterhouse.org/hours-admission-location/"
+     ]
+    },
+    {
+     "name": "Museum of Jewish Heritage",
+     "kind": "History museum",
+     "address": "36 Battery Place",
+     "area": "Battery Park City, Manhattan",
+     "hours": {
+      "sat": "Closed",
+      "sun": "10:00 AM - 5:00 PM",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "See site",
+     "deal": "Free Thursdays 4-8 PM (not in trip).",
+     "review": "Powerful Holocaust memorial museum by the harbor.",
+     "note": "Open only Sunday during the trip. Adult price not confirmed.",
+     "url": "https://mjhnyc.org/visitor-information/",
+     "maps_query": "Museum of Jewish Heritage New York",
+     "verified": true,
+     "sources": [
+      "https://mjhnyc.org/visitor-information/"
+     ]
+    },
+    {
+     "name": "Schomburg Center for Research in Black Culture",
+     "kind": "Library / history museum",
+     "address": "515 Malcolm X Blvd",
+     "area": "Harlem, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 6:00 PM",
+      "sun": "Closed",
+      "mon": "10:00 AM - 6:00 PM",
+      "tue": "10:00 AM - 6:00 PM"
+     },
+     "price": "Free",
+     "deal": "Free always.",
+     "review": "Rich exhibitions on Black history and culture.",
+     "note": "NYPL research center. Two shows on view into 2027.",
+     "url": "https://www.nypl.org/locations/schomburg",
+     "maps_query": "Schomburg Center for Research in Black Culture New York",
+     "verified": true,
+     "sources": [
+      "https://www.nypl.org/locations/schomburg",
+      "https://nyctourism.com/articles/free-museums-in-nyc"
+     ]
+    },
+    {
+     "name": "The Skyscraper Museum",
+     "kind": "Architecture museum",
+     "address": "39 Battery Place",
+     "area": "Battery Park City, Manhattan",
+     "hours": {
+      "sat": "12:00 PM - 6:00 PM",
+      "sun": "Closed",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "Free",
+     "deal": "Free; book a timed ticket (limited walk-ins).",
+     "review": "Niche but fascinating for architecture fans.",
+     "note": "Open Wed-Sat only, so Saturday is the one chance.",
+     "url": "https://www.skyscraper.org/visit/",
+     "maps_query": "The Skyscraper Museum New York",
+     "verified": true,
+     "sources": [
+      "https://www.skyscraper.org/visit/"
+     ]
+    },
+    {
+     "name": "Merchant's House Museum",
+     "kind": "Historic house",
+     "address": "29 E 4th St (enter 35 E 4th St)",
+     "area": "NoHo, Manhattan",
+     "hours": {
+      "sat": "1:00 PM - 5:00 PM",
+      "sun": "1:00 PM - 5:00 PM",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "$15.50",
+     "deal": "No free window. Guided tour $20.50.",
+     "review": "Intact 1800s home; spooky and atmospheric.",
+     "note": "Self-guided Wed-Sun; last entry 4:30 PM.",
+     "url": "https://merchantshouse.org/visit/",
+     "maps_query": "Merchant's House Museum New York",
+     "verified": true,
+     "sources": [
+      "https://merchantshouse.org/visit/"
+     ]
+    },
+    {
+     "name": "Japan Society Gallery",
+     "kind": "Art museum",
+     "address": "333 E 47th St",
+     "area": "Turtle Bay, Manhattan",
+     "hours": {
+      "sat": "12:00 PM - 6:00 PM",
+      "sun": "12:00 PM - 6:00 PM",
+      "mon": "Closed",
+      "tue": "11:00 AM - 5:00 PM"
+     },
+     "price": "See site",
+     "deal": "Free First Fridays 5-7 PM (Dec 4 passed; next Jan 8).",
+     "review": "Quiet, beautifully designed gallery.",
+     "note": "Show: Gen'ichiro Inokuma's NYC Salon, to Jan 10, 2027. Price not listed.",
+     "url": "https://japansociety.org/gallery/",
+     "maps_query": "Japan Society Gallery New York",
+     "verified": true,
+     "sources": [
+      "https://japansociety.org/about/visit-us/",
+      "https://japansociety.org/gallery/"
+     ]
+    },
+    {
+     "name": "New York Hall of Science",
+     "kind": "Science museum",
+     "address": "47-01 111th St",
+     "area": "Corona, Queens",
+     "hours": {
+      "sat": "10:00 AM - 5:00 PM",
+      "sun": "10:00 AM - 5:00 PM",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "$22",
+     "deal": "Free Fridays 2-5 PM with reservation (not in trip).",
+     "review": "Hands-on science; best for kids.",
+     "note": "Closed Mon-Tue. Last entry 4 PM.",
+     "url": "https://nysci.org/visit",
+     "maps_query": "New York Hall of Science New York",
+     "verified": true,
+     "sources": [
+      "https://nysci.org/visit"
+     ]
+    },
+    {
+     "name": "New York Botanical Garden Holiday Train Show",
+     "kind": "Botanical garden / holiday",
+     "address": "2900 Southern Blvd",
+     "area": "Bedford Park, Bronx",
+     "hours": {
+      "sat": "10:00 AM - 8:00 PM",
+      "sun": "10:00 AM - 6:00 PM",
+      "mon": "Check site",
+      "tue": "10:00 AM - 6:00 PM"
+     },
+     "price": "Not confirmed for 2026 (2025: $35-39)",
+     "deal": "No free window in trip. Untimed tickets on most weekdays. Sat 12 Dec late hours to 8 PM.",
+     "review": "Model trains among plant-made NYC landmarks; very popular.",
+     "note": "Runs Nov 14, 2026 - Jan 10, 2027. 2026 prices and Sun/Mon hours not confirmed.",
+     "url": "https://www.nybg.org/event/holiday-train-show-2026/",
+     "maps_query": "New York Botanical Garden Holiday Train Show New York",
+     "verified": false,
+     "sources": [
+      "https://www.nybg.org/event/holiday-train-show-2026/"
+     ]
+    },
+    {
+     "name": "Brooklyn Botanic Garden",
+     "kind": "Botanical garden",
+     "address": "990 Washington Ave",
+     "area": "Prospect Heights, Brooklyn",
+     "hours": {
+      "sat": "10:00 AM - 3:30 PM",
+      "sun": "10:00 AM - 3:30 PM",
+      "mon": "Closed",
+      "tue": "10:00 AM - 3:30 PM"
+     },
+     "price": "$22",
+     "deal": "Pay-what-you-wish all daytime hours through Jan 15, 2027, so Sat, Sun and Tue of the trip.",
+     "review": "Lovely even in winter; conservatory is warm.",
+     "note": "Closed Mondays. Last entry 3 PM. Lightscape (paid) on select evenings.",
+     "url": "https://www.bbg.org/visit/hours",
+     "maps_query": "Brooklyn Botanic Garden New York",
+     "verified": true,
+     "sources": [
+      "https://www.bbg.org/visit/hours"
+     ]
+    },
+    {
+     "name": "Louis Armstrong House Museum",
+     "kind": "Historic house",
+     "address": "34-56 107th St",
+     "area": "Corona, Queens",
+     "hours": {
+      "sat": "11:00 AM - 4:00 PM",
+      "sun": "Closed",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "$20 house tour",
+     "deal": "No free window. Exhibits-only ticket $10.",
+     "review": "Warm, personal tour of Satchmo's home.",
+     "note": "Open Thu-Sat only; tours hourly, 10 people max.",
+     "url": "https://www.louisarmstronghouse.org/visit/",
+     "maps_query": "Louis Armstrong House Museum New York",
+     "verified": true,
+     "sources": [
+      "https://www.louisarmstronghouse.org/visit/"
+     ]
+    },
+    {
+     "name": "Leslie-Lohman Museum of Art",
+     "kind": "Art museum",
+     "address": "26 Wooster St",
+     "area": "SoHo, Manhattan",
+     "hours": {
+      "sat": "12:00 PM - 6:00 PM",
+      "sun": "12:00 PM - 6:00 PM",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "Suggested $10",
+     "deal": "Suggested donation; pay what you can.",
+     "review": "Small LGBTQ+ art museum; thoughtful shows.",
+     "note": "Closed Mon-Tue. Easy add-on to SoHo shopping.",
+     "url": "https://leslielohman.org/visit",
+     "maps_query": "Leslie-Lohman Museum of Art New York",
+     "verified": true,
+     "sources": [
+      "https://leslielohman.org/visit"
+     ]
+    },
+    {
+     "name": "Dia Chelsea",
+     "kind": "Art museum",
+     "address": "537 W 22nd St",
+     "area": "Chelsea, Manhattan",
+     "hours": {
+      "sat": "12:00 PM - 6:00 PM",
+      "sun": "Closed",
+      "mon": "Closed",
+      "tue": "Closed"
+     },
+     "price": "Free",
+     "deal": "Free always.",
+     "review": "Minimal, spacious contemporary art.",
+     "note": "Open Wed-Sat; combine with Chelsea galleries on Saturday.",
+     "url": "https://diaart.org/visit/visit/dia-chelsea-new-york-united-states/",
+     "maps_query": "Dia Chelsea New York",
+     "verified": true,
+     "sources": [
+      "https://diaart.org/visit/visit/dia-chelsea-new-york-united-states/",
+      "https://nyctourism.com/articles/free-museums-in-nyc"
+     ]
+    },
+    {
+     "name": "Asia Society Museum",
+     "kind": "Art museum",
+     "address": "725 Park Ave",
+     "area": "Upper East Side, Manhattan",
+     "hours": {
+      "sat": "11:00 AM - 6:00 PM",
+      "sun": "11:00 AM - 6:00 PM",
+      "mon": "Closed",
+      "tue": "11:00 AM - 6:00 PM"
+     },
+     "price": "Not confirmed",
+     "deal": "Past policy: free Friday evenings 6-9 PM (not in trip).",
+     "review": "Calm galleries of Asian art.",
+     "note": "Unverified: hours and price from older pages; official site could not be loaded.",
+     "url": "https://asiasociety.org/new-york/visit",
+     "maps_query": "Asia Society Museum New York",
+     "verified": false,
+     "sources": [
+      "https://asiasociety.org/new-york/visit"
+     ]
+    },
+    {
+     "name": "Fraunces Tavern Museum",
+     "kind": "History museum",
+     "address": "54 Pearl St",
+     "area": "Financial District, Manhattan",
+     "hours": {
+      "sat": "12:00 PM - 5:00 PM",
+      "sun": "12:00 PM - 5:00 PM",
+      "mon": "12:00 PM - 5:00 PM",
+      "tue": "12:00 PM - 5:00 PM"
+     },
+     "price": "$10",
+     "deal": "No free window found.",
+     "review": "Revolutionary War history above a working tavern.",
+     "note": "Unverified: hours and price from an undated site page.",
+     "url": "https://www.frauncestavernmuseum.org/",
+     "maps_query": "Fraunces Tavern Museum New York",
+     "verified": false,
+     "sources": [
+      "https://www.frauncestavernmuseum.org/group-tours/"
+     ]
+    },
+    {
+     "name": "Statue of Liberty & Ellis Island",
+     "kind": "Landmark / history museum",
+     "address": "Ferry from Battery Park (Castle Clinton)",
+     "area": "Battery Park, Manhattan",
+     "hours": {
+      "sat": "Check site",
+      "sun": "Check site",
+      "mon": "Check site",
+      "tue": "Check site"
+     },
+     "price": "Paid ferry ticket (price not confirmed)",
+     "deal": "No free window. Book the official ferry ahead.",
+     "review": "Iconic; security lines are long, start early.",
+     "note": "Unverified: 2026 ferry times and prices not checked. The free Staten Island Ferry passes the statue.",
+     "url": "https://www.nps.gov/stli/",
+     "maps_query": "Statue of Liberty & Ellis Island New York",
+     "verified": false,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": "free",
+   "title": "Free entertainment",
+   "intro": "Holiday lights, markets, classic free sights and dated free events during the trip.",
+   "items": [
+    {
+     "name": "Rockefeller Center Christmas Tree",
+     "kind": "Holiday",
+     "address": "45 Rockefeller Plaza",
+     "area": "Midtown, Manhattan",
+     "hours": {
+      "sat": "5:00 AM - 1:00 AM",
+      "sun": "5:00 AM - 1:00 AM",
+      "mon": "5:00 AM - 1:00 AM",
+      "tue": "5:00 AM - 1:00 AM"
+     },
+     "price": "Free",
+     "deal": "Free always. Rink skating is paid.",
+     "review": "Magical but packed; late night is calmer.",
+     "note": "Lit since Dec 2. Go after 10 PM or early morning for fewer crowds.",
+     "url": "https://www.rockefellercenter.com/holidays/",
+     "maps_query": "Rockefeller Center Christmas Tree New York",
+     "verified": true,
+     "sources": [
+      "https://www.rockefellercenter.com/es-us/events/2026-rockefeller-center-christmas-tree-lighting-ceremony/"
+     ]
+    },
+    {
+     "name": "Saks Fifth Avenue Holiday Light Show",
+     "kind": "Holiday",
+     "address": "611 Fifth Ave",
+     "area": "Midtown, Manhattan",
+     "hours": {
+      "sat": "5:00 PM - 11:00 PM",
+      "sun": "5:00 PM - 11:00 PM",
+      "mon": "5:00 PM - 11:00 PM",
+      "tue": "5:00 PM - 11:00 PM"
+     },
+     "price": "Free",
+     "deal": "Free; watch from across Fifth Ave at Rockefeller Center.",
+     "review": "Short, dazzling show set to music.",
+     "note": "Reported every 10 minutes 5-11 PM; Saks has not posted official showtimes.",
+     "url": "https://www.saksfifthavenue.com/",
+     "maps_query": "Saks Fifth Avenue Holiday Light Show New York",
+     "verified": true,
+     "sources": [
+      "https://www.amny.com/lifestyle/holidays/saks-fifth-avenue-light-up-holiday-season/",
+      "https://secretnyc.co/saks-fifth-avenue-holiday-light-show-2026/"
+     ]
+    },
+    {
+     "name": "Department store holiday windows",
+     "kind": "Holiday",
+     "address": "Macy's 151 W 34th St; Bloomingdale's 1000 Third Ave; Fifth Ave stores",
+     "area": "Midtown, Manhattan",
+     "hours": {
+      "sat": "All day",
+      "sun": "All day",
+      "mon": "All day",
+      "tue": "All day"
+     },
+     "price": "Free",
+     "deal": "Free from the sidewalk.",
+     "review": "A classic walk; evenings look best.",
+     "note": "Macy's 2026 windows star the Blue Hippo (to Jan 4). Bloomingdale's teamed with Ralph Lauren.",
+     "url": "https://www.macys.com/",
+     "maps_query": "Department store holiday windows New York",
+     "verified": true,
+     "sources": [
+      "https://secretnyc.co/macys-holiday-windows-2026/",
+      "https://theimpression.com/?p=12076486"
+     ]
+    },
+    {
+     "name": "Bank of America Winter Village at Bryant Park",
+     "kind": "Market",
+     "address": "Bryant Park, 6th Ave between 40th & 42nd St",
+     "area": "Midtown, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 8:00 PM",
+      "sun": "10:00 AM - 8:00 PM",
+      "mon": "11:00 AM - 8:00 PM",
+      "tue": "11:00 AM - 8:00 PM"
+     },
+     "price": "Free",
+     "deal": "Entry and skating free with own skates; rentals about $19-64. Rink open 8 AM - midnight.",
+     "review": "Cozy market and rink; crowded on weekends.",
+     "note": "Hours shown are the 180+ holiday shops. Free Santa photos on select dates.",
+     "url": "https://bryantpark.org/amenities/bank-of-america-winter-village-at-bryant-park",
+     "maps_query": "Bank of America Winter Village at Bryant Park New York",
+     "verified": true,
+     "sources": [
+      "https://www.fox5ny.com/news/bank-america-winter-village-bryant-park-2026-hours-free-admission-skating-holiday-shops"
+     ]
+    },
+    {
+     "name": "Union Square Holiday Market",
+     "kind": "Market",
+     "address": "Union Square Park, 14th-17th St",
+     "area": "Union Square, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 9:00 PM",
+      "sun": "11:00 AM - 8:00 PM",
+      "mon": "11:00 AM - 8:00 PM",
+      "tue": "11:00 AM - 8:00 PM"
+     },
+     "price": "Free",
+     "deal": "Free entry.",
+     "review": "Lots of local makers; good gifts and snacks.",
+     "note": "About 200 vendors; runs to Dec 24.",
+     "url": "https://urbanspacemarkets.com/pages/union-square",
+     "maps_query": "Union Square Holiday Market New York",
+     "verified": true,
+     "sources": [
+      "https://secretnyc.co/urbanspace-union-square-holiday-market-2026/"
+     ]
+    },
+    {
+     "name": "Columbus Circle Holiday Market",
+     "kind": "Market",
+     "address": "Central Park SW corner, 59th St & Central Park West",
+     "area": "Columbus Circle, Manhattan",
+     "hours": {
+      "sat": "Check site",
+      "sun": "Check site",
+      "mon": "Check site",
+      "tue": "Check site"
+     },
+     "price": "Free",
+     "deal": "Free entry.",
+     "review": "Smaller market at the edge of Central Park.",
+     "note": "Runs Dec 1-31, 2026. 2026 hours not confirmed (2025: about 10/11 AM - 8 PM).",
+     "url": "https://urbanspacemarkets.com/",
+     "maps_query": "Columbus Circle Holiday Market New York",
+     "verified": false,
+     "sources": [
+      "https://secretnyc.co/columbus-circle-holiday-market-december-central-park/"
+     ]
+    },
+    {
+     "name": "Grand Central Holiday Fair",
+     "kind": "Market",
+     "address": "Vanderbilt Hall, 89 E 42nd St",
+     "area": "Midtown East, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 7:00 PM",
+      "sun": "11:00 AM - 6:00 PM",
+      "mon": "10:00 AM - 7:00 PM",
+      "tue": "10:00 AM - 7:00 PM"
+     },
+     "price": "Free",
+     "deal": "Free entry.",
+     "review": "Indoor and warm; nice crafts.",
+     "note": "Runs to Dec 24. Same building as the free train show.",
+     "url": "https://grandcentralterminal.com/holiday-fair",
+     "maps_query": "Grand Central Holiday Fair New York",
+     "verified": true,
+     "sources": [
+      "https://grandcentralterminal.com/wp-content/uploads/2026/03/GCT_HF_VendorOnePager_260312-FINAL.pdf"
+     ]
+    },
+    {
+     "name": "Holiday Under the Stars light show",
+     "kind": "Holiday",
+     "address": "The Shops at Columbus Circle, 10 Columbus Circle",
+     "area": "Columbus Circle, Manhattan",
+     "hours": {
+      "sat": "5:00 PM - 12:00 AM",
+      "sun": "5:00 PM - 12:00 AM",
+      "mon": "5:00 PM - 12:00 AM",
+      "tue": "5:00 PM - 12:00 AM"
+     },
+     "price": "Free",
+     "deal": "Free; show every 30 minutes.",
+     "review": "Pretty indoor light show; short and sweet.",
+     "note": "Runs to Jan 3, 2027. Pair with the market across the street.",
+     "url": "https://www.theshopsatcolumbuscircle.com/",
+     "maps_query": "Holiday Under the Stars light show New York",
+     "verified": true,
+     "sources": [
+      "https://www.nycforfree.co/events/holiday-under-the-stars-columbus-circle-2026"
+     ]
+    },
+    {
+     "name": "Transit Museum Holiday Train Show",
+     "kind": "Holiday",
+     "address": "Grand Central shuttle passage, 42nd St & Park Ave",
+     "area": "Midtown East, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 6:00 PM",
+      "sun": "10:00 AM - 6:00 PM",
+      "mon": "10:00 AM - 7:30 PM",
+      "tue": "10:00 AM - 7:30 PM"
+     },
+     "price": "Free",
+     "deal": "Free always.",
+     "review": "NYC's only free holiday train display; kids love it.",
+     "note": "Model trains in the Transit Museum gallery. Runs to Feb 2027.",
+     "url": "https://grandcentralterminal.com/event/new-york-transit-museums-holiday-train-show",
+     "maps_query": "Transit Museum Holiday Train Show New York",
+     "verified": true,
+     "sources": [
+      "https://secretnyc.co/new-york-transit-museum-holiday-train-show-2026/",
+      "https://www.nytransitmuseum.org/know-before-you-visit/"
+     ]
+    },
+    {
+     "name": "Dyker Heights Christmas Lights",
+     "kind": "Holiday",
+     "address": "83rd-86th St between 11th & 13th Ave",
+     "area": "Dyker Heights, Brooklyn",
+     "hours": {
+      "sat": "Dusk - 9:00 PM",
+      "sun": "Dusk - 9:00 PM",
+      "mon": "Dusk - 9:00 PM",
+      "tue": "Dusk - 9:00 PM"
+     },
+     "price": "Free",
+     "deal": "Free to walk; bus tours are paid.",
+     "review": "Over-the-top house displays; worth the trip.",
+     "note": "Dusk about 4:30 PM; some houses lit later. Take the D train to 79th St.",
+     "url": "https://www.nyctourism.com/",
+     "maps_query": "Dyker Heights Christmas Lights New York",
+     "verified": true,
+     "sources": [
+      "https://secretnyc.co/dyker-heights-christmas-lights-brooklyn-2026-guide/",
+      "https://www.amny.com/news/dyker-heights-christmas-lights-2026-everything-to-know-before-you-go/"
+     ]
+    },
+    {
+     "name": "Fifth Avenue Holiday Open Streets",
+     "kind": "Event",
+     "address": "Fifth Ave, 48th-57th St",
+     "area": "Midtown, Manhattan",
+     "hours": {
+      "sat": "-",
+      "sun": "12:00 PM - 6:00 PM",
+      "mon": "-",
+      "tue": "-"
+     },
+     "price": "Free",
+     "deal": "Free; one day only.",
+     "when": "Sun 13 Dec 2026, 12:00-6:00 PM",
+     "review": "Strolling Fifth Ave car-free is a treat.",
+     "note": "Fifth Ave closed to cars past the tree, Saks and windows.",
+     "url": "https://www.nyc.gov/html/dot/",
+     "maps_query": "Fifth Avenue Holiday Open Streets New York",
+     "verified": true,
+     "sources": [
+      "https://secretnyc.co/fifth-avenue-closes-cars-sunday-december-13/",
+      "https://nyc.streetsblog.org/2026/12/02/fifth-avenue-holiday-open-street-returns-for-only-six-hours"
+     ]
+    },
+    {
+     "name": "SantaCon (heads-up)",
+     "kind": "Event",
+     "address": "Bars across Midtown and East Village",
+     "area": "Midtown & East Village, Manhattan",
+     "hours": {
+      "sat": "9:00 AM - 9:00 PM",
+      "sun": "-",
+      "mon": "-",
+      "tue": "-"
+     },
+     "price": "$20-30 wristband (not free)",
+     "deal": "Not a free event; listed so you can avoid it.",
+     "when": "Sat 12 Dec 2026, 9:00 AM-9:00 PM",
+     "review": "Rowdy bar crawl; locals avoid it.",
+     "note": "25,000+ Santas; W 31st-40th St and East Village bars packed. Expect drunk crowds on trains.",
+     "url": "https://secretnyc.co/santacon-nyc-2026/",
+     "maps_query": "SantaCon (heads-up) New York",
+     "verified": true,
+     "sources": [
+      "https://secretnyc.co/santacon-nyc-2026/",
+      "https://www.fox5ny.com/news/santacon-returns-nyc-dec-12-ticket-prices-wristband-pickup-what-know"
+     ]
+    },
+    {
+     "name": "Unsilent Night",
+     "kind": "Event",
+     "address": "Washington Square Arch",
+     "area": "Greenwich Village, Manhattan",
+     "hours": {
+      "sat": "-",
+      "sun": "6:00 PM",
+      "mon": "-",
+      "tue": "-"
+     },
+     "price": "Free",
+     "deal": "Free; bring a phone or speaker to join.",
+     "when": "Likely Sun 13 Dec 2026, 6:00 PM (unconfirmed)",
+     "review": "Quirky, joyful boombox parade.",
+     "note": "Unverified: past years held 2nd Sunday of December, 6 PM; 2026 date not confirmed.",
+     "url": "https://www.unsilentnight.com/",
+     "maps_query": "Unsilent Night New York",
+     "verified": false,
+     "sources": [
+      "https://www.timeout.com/newyork/things-to-do/unsilent-night-1"
+     ]
+    },
+    {
+     "name": "Holiday Nostalgia Train",
+     "kind": "Event",
+     "address": "2 Av-Houston St station (F) / 96 St-2 Av (Q)",
+     "area": "Lower East Side, Manhattan",
+     "hours": {
+      "sat": "-",
+      "sun": "10:00 AM - 5:00 PM",
+      "mon": "-",
+      "tue": "-"
+     },
+     "price": "Subway fare",
+     "deal": "Ride vintage 1930s subway cars for a normal fare.",
+     "when": "Sun 13 Dec 2026, 10:00 AM-5:00 PM",
+     "review": "Fun throwback ride; costumed riders.",
+     "note": "Runs Sundays in December, weather permitting.",
+     "url": "https://www.nytransitmuseum.org/holidaynostalgiarides",
+     "maps_query": "Holiday Nostalgia Train New York",
+     "verified": true,
+     "sources": [
+      "https://www.6sqft.com/holiday-season-ride-a-vintage-1930s-subway-around-nyc-2026/",
+      "https://www.nycforfree.co/events/nyc-holiday-nostalgia-rides-2026"
+     ]
+    },
+    {
+     "name": "Juilliard: Chanhee Jin violin recital",
+     "kind": "Event",
+     "address": "Paul Hall, 155 W 65th St",
+     "area": "Lincoln Center, Manhattan",
+     "hours": {
+      "sat": "4:00 PM",
+      "sun": "-",
+      "mon": "-",
+      "tue": "-"
+     },
+     "price": "Free",
+     "deal": "Free; no tickets. Arrive 30-60 min early to get a visitor badge.",
+     "when": "Sat 12 Dec 2026, 4:00 PM",
+     "review": "Juilliard student recitals are high quality.",
+     "note": "Bach, Prokofiev and Grieg by a pre-college violinist.",
+     "url": "https://www.juilliard.edu/event/190911/chanhee-jin-violin",
+     "maps_query": "Juilliard: Chanhee Jin violin recital New York",
+     "verified": true,
+     "sources": [
+      "https://www.juilliard.edu/event/190911/chanhee-jin-violin"
+     ]
+    },
+    {
+     "name": "Juilliard MAP Chorus: Home for the Holidays",
+     "kind": "Event",
+     "address": "Aaron Davis Hall, 129 Convent Ave (City College)",
+     "area": "Hamilton Heights, Manhattan",
+     "hours": {
+      "sat": "7:30 PM",
+      "sun": "-",
+      "mon": "-",
+      "tue": "-"
+     },
+     "price": "Free",
+     "deal": "Free; no tickets required.",
+     "when": "Sat 12 Dec 2026, 7:30 PM",
+     "review": "Cheerful youth choir holiday concert.",
+     "note": "Holiday choral concert at City College in Harlem.",
+     "url": "https://www.juilliard.edu/event/191231/map-chorus-home-holidays",
+     "maps_query": "Juilliard MAP Chorus: Home for the Holidays New York",
+     "verified": true,
+     "sources": [
+      "https://www.juilliard.edu/event/191231/map-chorus-home-holidays"
+     ]
+    },
+    {
+     "name": "Juilliard Rush Hour concerts",
+     "kind": "Event",
+     "address": "Juilliard Station, Juilliard School, 155 W 65th St",
+     "area": "Lincoln Center, Manhattan",
+     "hours": {
+      "sat": "-",
+      "sun": "-",
+      "mon": "-",
+      "tue": "4:00 PM & 5:30 PM"
+     },
+     "price": "Free",
+     "deal": "Free; all Juilliard Station shows are free.",
+     "when": "Tue 15 Dec 2026, 4:00 PM and 5:30 PM",
+     "review": "Short, polished after-work concerts.",
+     "note": "Room location within Juilliard not confirmed; check juilliard.edu.",
+     "url": "https://www.juilliard.edu/",
+     "maps_query": "Juilliard Rush Hour concerts New York",
+     "verified": true,
+     "sources": [
+      "https://www.broadwayworld.com/article/Juilliard-Reveals-December-Programming-Featuring-NEW-DANCES-MESSIAH-and-More-20261123"
+     ]
+    },
+    {
+     "name": "Secret Book Club x Nude Project book swap",
+     "kind": "Event",
+     "address": "42 Greene St",
+     "area": "SoHo, Manhattan",
+     "hours": {
+      "sat": "-",
+      "sun": "11:00 AM - 1:00 PM",
+      "mon": "-",
+      "tue": "-"
+     },
+     "price": "Free",
+     "deal": "Free; RSVP required.",
+     "when": "Sun 13 Dec 2026, 11:00 AM-1:00 PM",
+     "review": "Casual social swap; bring a book.",
+     "note": "Bring a book, leave with another.",
+     "url": "https://secretnyc.co/best-things-to-do-nyc-december-2026/",
+     "maps_query": "Secret Book Club x Nude Project book swap New York",
+     "verified": true,
+     "sources": [
+      "https://secretnyc.co/best-things-to-do-nyc-december-2026/"
+     ]
+    },
+    {
+     "name": "Staten Island Ferry",
+     "kind": "Landmark",
+     "address": "Whitehall Terminal, 4 South St",
+     "area": "Financial District, Manhattan",
+     "hours": {
+      "sat": "24 hours",
+      "sun": "24 hours",
+      "mon": "24 hours",
+      "tue": "24 hours"
+     },
+     "price": "Free",
+     "deal": "Free always.",
+     "review": "Best free view of the Statue of Liberty.",
+     "note": "25 minutes each way; every 30 min off-peak. Stand on the right side going out.",
+     "url": "https://siferry.com/",
+     "maps_query": "Staten Island Ferry New York",
+     "verified": true,
+     "sources": [
+      "https://www.nyc.gov/html/dot/html/ferrybus/ferry-facts.shtml",
+      "https://portal.311.nyc.gov/article/?kanumber=KA-02299"
+     ]
+    },
+    {
+     "name": "The High Line",
+     "kind": "Park",
+     "address": "Gansevoort St to W 34th St",
+     "area": "Chelsea, Manhattan",
+     "hours": {
+      "sat": "7:00 AM - 8:00 PM",
+      "sun": "7:00 AM - 8:00 PM",
+      "mon": "7:00 AM - 8:00 PM",
+      "tue": "7:00 AM - 8:00 PM"
+     },
+     "price": "Free",
+     "deal": "Free always.",
+     "review": "Elevated park walk; great city views.",
+     "note": "Start at the Whitney and walk north to Hudson Yards.",
+     "url": "https://www.thehighline.org/visit/",
+     "maps_query": "The High Line New York",
+     "verified": true,
+     "sources": [
+      "https://www.thehighline.org/visit/"
+     ]
+    },
+    {
+     "name": "Brooklyn Bridge walk",
+     "kind": "Landmark",
+     "address": "Entrance at Park Row & Centre St",
+     "area": "Financial District, Manhattan / DUMBO, Brooklyn",
+     "hours": {
+      "sat": "Open 24 hours",
+      "sun": "Open 24 hours",
+      "mon": "Open 24 hours",
+      "tue": "Open 24 hours"
+     },
+     "price": "Free",
+     "deal": "Free always.",
+     "review": "Iconic walk; crowded midday, magic at sunset.",
+     "note": "Walk Manhattan to DUMBO, then Brooklyn Bridge Park. Hours not rechecked for 2026.",
+     "url": "https://www.nyc.gov/html/dot/",
+     "maps_query": "Brooklyn Bridge walk New York",
+     "verified": false,
+     "sources": []
+    },
+    {
+     "name": "Central Park",
+     "kind": "Park",
+     "address": "59th St to 110th St, Fifth Ave to Central Park West",
+     "area": "Manhattan",
+     "hours": {
+      "sat": "6:00 AM - 1:00 AM",
+      "sun": "6:00 AM - 1:00 AM",
+      "mon": "6:00 AM - 1:00 AM",
+      "tue": "6:00 AM - 1:00 AM"
+     },
+     "price": "Free",
+     "deal": "Free always. Wollman Rink skating is paid.",
+     "review": "Beautiful in winter; huge, so pick a route.",
+     "note": "Bethesda Terrace, the Mall and Bow Bridge. Hours not rechecked for 2026.",
+     "url": "https://www.centralparknyc.org/",
+     "maps_query": "Central Park New York",
+     "verified": false,
+     "sources": []
+    },
+    {
+     "name": "Grand Central Terminal",
+     "kind": "Landmark",
+     "address": "89 E 42nd St",
+     "area": "Midtown East, Manhattan",
+     "hours": {
+      "sat": "5:15 AM - 2:00 AM",
+      "sun": "5:15 AM - 2:00 AM",
+      "mon": "5:15 AM - 2:00 AM",
+      "tue": "5:15 AM - 2:00 AM"
+     },
+     "price": "Free",
+     "deal": "Free to visit. Official guided tour costs from $35 (not free).",
+     "review": "Stunning main concourse ceiling.",
+     "note": "Try the Whispering Gallery. Holiday fair and free train show inside.",
+     "url": "https://grandcentralterminal.com/visit/",
+     "maps_query": "Grand Central Terminal New York",
+     "verified": true,
+     "sources": [
+      "https://grandcentralterminal.com/guided-tour/"
+     ]
+    },
+    {
+     "name": "NYPL Stephen A. Schwarzman Building & Treasures",
+     "kind": "Landmark / exhibition",
+     "address": "476 Fifth Ave",
+     "area": "Midtown, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 6:00 PM",
+      "sun": "1:00 PM - 5:00 PM",
+      "mon": "10:00 AM - 6:00 PM",
+      "tue": "10:00 AM - 8:00 PM"
+     },
+     "price": "Free",
+     "deal": "Free always. Free 45-min Treasures tours Mon-Sat 12:30 & 3:30 PM.",
+     "review": "Rose Reading Room and treasures are a must.",
+     "note": "Treasures exhibit is free. Sunday hours conflict on NYPL pages; check.",
+     "url": "https://www.nypl.org/locations/schwarzman",
+     "maps_query": "NYPL Stephen A. Schwarzman Building & Treasures New York",
+     "verified": true,
+     "sources": [
+      "https://www.nypl.org/locations/schwarzman/visitor-center",
+      "https://www.nypl.org/events/exhibitions/treasures"
+     ]
+    },
+    {
+     "name": "9/11 Memorial plaza",
+     "kind": "Landmark",
+     "address": "180 Greenwich St",
+     "area": "Financial District, Manhattan",
+     "hours": {
+      "sat": "8:00 AM - 8:00 PM",
+      "sun": "8:00 AM - 8:00 PM",
+      "mon": "8:00 AM - 8:00 PM",
+      "tue": "8:00 AM - 8:00 PM"
+     },
+     "price": "Free",
+     "deal": "Free always; no ticket needed.",
+     "review": "Quiet and moving; the pools are striking.",
+     "note": "Museum is separate (free Mon 14 Dec 5:30-7 PM).",
+     "url": "https://www.911memorial.org/visit",
+     "maps_query": "9/11 Memorial plaza New York",
+     "verified": true,
+     "sources": [
+      "https://www.911memorial.org/visit"
+     ]
+    },
+    {
+     "name": "Little Island",
+     "kind": "Park",
+     "address": "Pier 55, Hudson River Park at W 13th St",
+     "area": "Meatpacking District, Manhattan",
+     "hours": {
+      "sat": "6:00 AM - 9:00 PM",
+      "sun": "6:00 AM - 9:00 PM",
+      "mon": "6:00 AM - 9:00 PM",
+      "tue": "6:00 AM - 9:00 PM"
+     },
+     "price": "Free",
+     "deal": "Free always; only Amph shows are ticketed.",
+     "review": "Quirky park on stilts; quick photo stop.",
+     "note": "Lawns closed Mon-Tue. Near the Whitney and High Line.",
+     "url": "https://littleisland.org/rules-faq/",
+     "maps_query": "Little Island New York",
+     "verified": true,
+     "sources": [
+      "https://littleisland.org/rules-faq/"
+     ]
+    },
+    {
+     "name": "Chelsea art galleries",
+     "kind": "Art galleries",
+     "address": "W 18th-27th St between 10th & 11th Ave",
+     "area": "Chelsea, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 6:00 PM",
+      "sun": "Closed",
+      "mon": "Closed",
+      "tue": "10:00 AM - 6:00 PM"
+     },
+     "price": "Free",
+     "deal": "Free always.",
+     "review": "Museum-quality shows at no cost.",
+     "note": "Most open Tue-Sat; check each gallery. Zwirner, Gagosian, Pace.",
+     "url": "https://www.galleriesnow.net/new-york-chelsea/",
+     "maps_query": "Chelsea art galleries New York",
+     "verified": true,
+     "sources": [
+      "https://www.galleriesnow.net/new-york-chelsea/",
+      "https://davidzwirner.com/galleries/new-york"
+     ]
+    },
+    {
+     "name": "Roosevelt Island Tram",
+     "kind": "Landmark",
+     "address": "E 59th St & Second Ave",
+     "area": "Upper East Side, Manhattan",
+     "hours": {
+      "sat": "6:00 AM - late",
+      "sun": "6:00 AM - 2:00 AM",
+      "mon": "6:00 AM - 2:00 AM",
+      "tue": "6:00 AM - 2:00 AM"
+     },
+     "price": "Subway fare",
+     "deal": "Costs one subway fare (OMNY accepted); not free.",
+     "review": "Cheap aerial views of the East River.",
+     "note": "Fri-Sat closing time and 2026 fare not confirmed.",
+     "url": "https://www.rioc.ny.gov/community/transportation/tram",
+     "maps_query": "Roosevelt Island Tram New York",
+     "verified": false,
+     "sources": [
+      "https://www.rioc.ny.gov/community/transportation/tram"
+     ]
+    },
+    {
+     "name": "Governors Island",
+     "kind": "Park",
+     "address": "Ferry: Battery Maritime Building, 10 South St",
+     "area": "Governors Island, Manhattan",
+     "hours": {
+      "sat": "7:00 AM - 6:00 PM",
+      "sun": "7:00 AM - 6:00 PM",
+      "mon": "7:00 AM - 6:00 PM",
+      "tue": "7:00 AM - 6:00 PM"
+     },
+     "price": "Free island; ferry $5 round trip",
+     "deal": "Ferry free for all Sat and Sun before 11 AM. Island always free.",
+     "review": "Quiet in winter with great harbor views.",
+     "note": "Ferries every 30 min. Reservations recommended.",
+     "url": "https://www.govisland.com/ferry",
+     "maps_query": "Governors Island New York",
+     "verified": true,
+     "sources": [
+      "https://www.govisland.com/ferry"
+     ]
+    },
+    {
+     "name": "Big Apple Greeter",
+     "kind": "Tour",
+     "address": "Meets at your hotel or agreed spot",
+     "area": "Citywide",
+     "hours": {
+      "sat": "9:00 AM - 3:00 PM starts",
+      "sun": "9:00 AM - 3:00 PM starts",
+      "mon": "9:00 AM - 3:00 PM starts",
+      "tue": "9:00 AM - 3:00 PM starts"
+     },
+     "price": "Free",
+     "deal": "Free volunteer-led visit; request 3-4 weeks ahead.",
+     "review": "Friendly locals show you around.",
+     "note": "Likely too late for this trip; needs 2+ night stay and early request.",
+     "url": "https://bigapplegreeter.org/visitors/",
+     "maps_query": "Big Apple Greeter New York",
+     "verified": true,
+     "sources": [
+      "https://www.bigapplegreeter.org/visitor-faqs"
+     ]
+    },
+    {
+     "name": "Luminaries at Brookfield Place",
+     "kind": "Holiday",
+     "address": "230 Vesey St (Winter Garden)",
+     "area": "Battery Park City, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 8:00 PM",
+      "sun": "10:00 AM - 8:00 PM",
+      "mon": "10:00 AM - 8:00 PM",
+      "tue": "10:00 AM - 8:00 PM"
+     },
+     "price": "Free",
+     "deal": "Free.",
+     "review": "Glowing lantern canopy over a glass atrium.",
+     "note": "Unverified: 2026 dates and hours not confirmed.",
+     "url": "https://bfplny.com/",
+     "maps_query": "Luminaries at Brookfield Place New York",
+     "verified": false,
+     "sources": [
+      "https://bfplny.com/"
+     ]
+    }
+   ]
+  }
+ ]
+}

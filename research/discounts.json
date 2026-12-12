@@ -1,0 +1,1694 @@
+{
+ "flags": [
+  "Restaurant Week, Broadway Week and Must-See Week run 19 Jan to 11 Feb 2027. None covers 12-15 Dec.",
+  "Hotel Week covers stays 2 Jan to 11 Feb 2027 only. Off-Broadway Week and 20at20 have no winter 2027 dates yet.",
+  "Bank of America Museums on Us was 5-6 Dec 2026, one week before the trip.",
+  "Subway and bus: $3 per tap. OMNY stops charging after 12 rides ($35) in 7 days.",
+  "Statue of Liberty: buy only from Statue City Cruises ($26 adult). NYC Ballet's Nutcracker is excluded from its $30 and rush deals."
+ ],
+ "sections": [
+  {
+   "id": "deals-passes",
+   "title": "Attraction passes",
+   "intro": "Passes only pay off if you visit 3 or more paid attractions in a few days.",
+   "items": [
+    {
+     "name": "New York CityPASS",
+     "kind": "Pass",
+     "address": "",
+     "area": "",
+     "price": "Adult (18+) $149, child (6-17) $129, plus $2 fee per ticket",
+     "deal": "5 of 10 attractions (Empire State, Top of the Rock, Edge, AMNH, 9/11 Museum, Statue/Ellis, Circle Line, Intrepid, Guggenheim, Whitney). Up to 51% off the gate prices.",
+     "when": "Valid 9 days from first use; start within 1 year of purchase",
+     "review": "Good value if you use all five; most attractions need reservations.",
+     "note": "No December sale listed on the official page as of 11 Dec 2026.",
+     "url": "https://www.citypass.com/new-york",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.citypass.com/new-york"
+     ]
+    },
+    {
+     "name": "New York C3 (CityPASS)",
+     "kind": "Pass",
+     "address": "",
+     "area": "",
+     "price": "Adult (13+) $109, child (6-12) $89, plus $2 fee",
+     "deal": "Any 3 of 11 attractions, including MoMA, which the 5-pack lacks. Up to 42% off.",
+     "when": "Valid 9 days from first use",
+     "review": "Fits a short 4-day trip better than the 5-attraction pass.",
+     "note": "Book timed slots at each attraction after buying.",
+     "url": "https://www.citypass.com/new-york-c3",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.citypass.com/new-york-c3"
+     ]
+    },
+    {
+     "name": "Go City All-Inclusive Pass",
+     "kind": "Pass",
+     "address": "",
+     "area": "",
+     "price": "From $169 (1 day, adult); multi-day prices on gocity.com",
+     "deal": "Unlimited entry to 110 attractions for the days you pick, including all four big decks, MoMA, AMNH, 9/11 Museum, Intrepid, Big Bus.",
+     "when": "Choose 1-10 consecutive days; valid 1 year from purchase",
+     "review": "Worth it only for packed days; easy to overspend time travelling between sites.",
+     "note": "A reseller listed the 1-day pass at $159 in Aug 2026. No December sale found.",
+     "url": "https://gocity.com/new-york/en-us/products/all-inclusive",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://gocity.com/new-york/en-us/products/all-inclusive",
+      "https://www.tripster.com/detail/new-york-pass-by-go-city.md"
+     ]
+    },
+    {
+     "name": "Go City Explorer Pass",
+     "kind": "Pass",
+     "address": "",
+     "area": "",
+     "price": "From $89 (2 attractions)",
+     "deal": "Pick 2 to 10 attractions from 100+; use at your own pace.",
+     "when": "Check validity at purchase",
+     "review": "Flexible for a relaxed pace; compare against single tickets first.",
+     "note": "Starting price confirmed on gocity.com; validity period not confirmed.",
+     "url": "https://gocity.com/en/new-york/passes/explorer",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://gocity.com/new-york/en-us/products/all-inclusive"
+     ]
+    },
+    {
+     "name": "The New York Pass (Go City)",
+     "kind": "Pass",
+     "address": "",
+     "area": "",
+     "price": "Empire State lists it from $89; full price table not shown",
+     "deal": "1-10 days, unlimited attractions, plus food and drink extras. Site claims up to 50% off. Unactivated passes refundable within 90 days.",
+     "when": "Choose 1-10 days",
+     "review": "Same company as Go City; compare both before buying.",
+     "note": "Exact day prices and any sale end date not shown on the fetched page.",
+     "url": "https://www.newyorkpass.com/en-us",
+     "maps_query": "",
+     "verified": false,
+     "sources": [
+      "https://www.newyorkpass.com/en-us",
+      "https://www.esbnyc.com/buy-tickets"
+     ]
+    },
+    {
+     "name": "Go City Essentials Pass",
+     "kind": "Pass",
+     "address": "",
+     "area": "",
+     "price": "Not shown",
+     "deal": "1 observation deck (Empire State, Edge, Top of the Rock or One World) plus 2 top attractions.",
+     "when": "Check at purchase",
+     "review": "Simple bundle for a first visit with one skyline view.",
+     "note": "Listed on newyorkpass.com; price could not be confirmed.",
+     "url": "https://gocity.com/en/new-york/passes/essentials",
+     "maps_query": "",
+     "verified": false,
+     "sources": [
+      "https://www.newyorkpass.com/en-us"
+     ]
+    },
+    {
+     "name": "Sightseeing Pass New York",
+     "kind": "Pass",
+     "address": "",
+     "area": "",
+     "price": "Reported $159 (1-day unlimited), $329 (3-day), Flex 2 attractions $64",
+     "deal": "Day Pass (unlimited) or Flex Pass (pick a number of attractions), often with a bus tour.",
+     "when": "Unknown",
+     "review": "Sources conflict on whether it is still sold.",
+     "note": "Official site failed to load; one guide says suspended in 2025. Prices from an April 2026 third-party page.",
+     "url": "https://www.sightseeingpass.com/en/new-york",
+     "maps_query": "",
+     "verified": false,
+     "sources": [
+      "https://audiala.com/en/united-states/new-york-city/city-passes/",
+      "https://thebettervacation.com/new-york/nyc-citypass-vs-go-city-vs-sightseeing-pass/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deals-attractions",
+   "title": "Observation decks and big attractions",
+   "intro": "Book direct online: decks price by time slot, and sunset costs more.",
+   "items": [
+    {
+     "name": "Empire State Building Observatory",
+     "kind": "Ticket deal",
+     "address": "20 W 34th St, New York, NY 10001",
+     "area": "Midtown",
+     "hours": {
+      "sat": "10am-10pm",
+      "sun": "10am-10pm",
+      "mon": "10am-10pm",
+      "tue": "10am-10pm"
+     },
+     "price": "86th floor from $46; 86th + 102nd from $81; Express from $87",
+     "deal": "Cheapest: 86th-floor ticket online. AM/PM ticket ($67) gives two visits same day. 25% off for NYC residents only.",
+     "when": "Daily",
+     "review": "Classic view; skip Express on weekdays, lines are short in December mornings.",
+     "note": "Hours as shown on the ticket page; check the hours page before going. Sunset slot may cost extra.",
+     "url": "https://www.esbnyc.com/buy-tickets",
+     "maps_query": "Empire State Building New York",
+     "verified": true,
+     "sources": [
+      "https://www.esbnyc.com/buy-tickets"
+     ]
+    },
+    {
+     "name": "Edge at Hudson Yards",
+     "kind": "Ticket deal",
+     "address": "30 Hudson Yards, New York, NY 10001",
+     "area": "Hudson Yards",
+     "hours": {
+      "sat": "not confirmed",
+      "sun": "not confirmed",
+      "mon": "not confirmed",
+      "tue": "not confirmed"
+     },
+     "price": "General admission from $44",
+     "deal": "Advance Saver from $36 needs 14+ days' notice, so too late for this trip. Family bundle 20% off 4+ tickets; Edge + Vessel 10% off.",
+     "when": "Daily",
+     "review": "Glass floor and open-air deck; night slots usually cheaper than sunset.",
+     "note": "Tri-state residents save up to 20%. Regular hours not shown on the ticket page.",
+     "url": "https://www.edgenyc.com/tickets/",
+     "maps_query": "Edge Hudson Yards New York",
+     "verified": true,
+     "sources": [
+      "https://www.edgenyc.com/tickets/"
+     ]
+    },
+    {
+     "name": "SUMMIT One Vanderbilt",
+     "kind": "Ticket deal",
+     "address": "45 E 42nd St, New York, NY 10017",
+     "area": "Midtown East",
+     "hours": {
+      "sat": "8am-midnight",
+      "sun": "8am-midnight",
+      "mon": "8am-midnight",
+      "tue": "8am-midnight"
+     },
+     "price": "SUMMIT Experience from $39-$44, plus $3 order fee",
+     "deal": "Lowest prices at off-peak morning slots. Free or reduced tickets for active and retired US military (contact SUMMIT).",
+     "when": "Daily, last entry 10:30pm",
+     "review": "Mirror rooms are the draw; go early morning to avoid crowds.",
+     "note": "NYC and Long Island resident rates exist (billing zip check).",
+     "url": "https://summitov.com/tickets/",
+     "maps_query": "SUMMIT One Vanderbilt New York",
+     "verified": true,
+     "sources": [
+      "https://summitov.com/tickets/"
+     ]
+    },
+    {
+     "name": "Top of the Rock",
+     "kind": "Ticket deal",
+     "address": "30 Rockefeller Plaza, New York, NY 10112",
+     "area": "Midtown",
+     "hours": {
+      "sat": "not confirmed",
+      "sun": "not confirmed",
+      "mon": "not confirmed",
+      "tue": "not confirmed"
+     },
+     "price": "General from $42-$49 depending on slot",
+     "deal": "Visa cardholder early-access slots from $42. Combos: RockMoMA from $63, Beam Combo from $73. Kids under 5 free.",
+     "when": "Daily",
+     "review": "Best view of the Empire State Building and the tree below.",
+     "note": "Official site blocked automated access; prices from official page listings in search.",
+     "url": "https://www.rockefellercenter.com/attractions/top-of-the-rock-observation-deck/",
+     "maps_query": "Top of the Rock New York",
+     "verified": true,
+     "sources": [
+      "https://www.rockefellercenter.com/buy-tickets/families-and-kids/first-time-visitors/locals/visa-cardholders/skyline-views"
+     ]
+    },
+    {
+     "name": "One World Observatory",
+     "kind": "Ticket deal",
+     "address": "117 West St, New York, NY 10007",
+     "area": "Financial District",
+     "hours": {
+      "sat": "9am-9pm",
+      "sun": "9am-9pm",
+      "mon": "9am-9pm",
+      "tue": "9am-9pm"
+     },
+     "price": "Standard from $44, plus $3.50 fee",
+     "deal": "Late Night Package: 50% off visits after 8pm. Holiday offer: $45 admission with $20 food and drink credit.",
+     "when": "Holiday offer 'limited time'; late-night deal ongoing",
+     "review": "Highest deck; the after-8pm half-price slot is the best deck deal in town.",
+     "note": "Hours shown as the contact line on the ticket page; confirm before going.",
+     "url": "https://www.oneworldobservatory.com/buy-tickets/",
+     "maps_query": "One World Observatory New York",
+     "verified": true,
+     "sources": [
+      "https://www.oneworldobservatory.com/buy-tickets/"
+     ]
+    },
+    {
+     "name": "Statue of Liberty and Ellis Island ferry (official)",
+     "kind": "Ticket deal",
+     "address": "Castle Clinton, Battery Park, New York, NY 10004",
+     "area": "Battery Park",
+     "hours": {
+      "sat": "check schedule",
+      "sun": "check schedule",
+      "mon": "check schedule",
+      "tue": "check schedule"
+     },
+     "price": "Adult $26, senior (62+) $23, child (4-12) $17, under 4 free",
+     "deal": "Official price includes both islands. Pedestal or Crown access only +$0.30, but book ahead.",
+     "when": "Daily (fees page updated 2 Mar 2026)",
+     "review": "Cheapest way to see the statue up close; arrive early for security.",
+     "note": "Statue City Cruises is the only authorized seller. Also departs Liberty State Park, Jersey City.",
+     "url": "https://statuecitycruises.com/tickets",
+     "maps_query": "Castle Clinton New York",
+     "verified": true,
+     "sources": [
+      "https://www.nps.gov/stli/planyourvisit/fees.htm",
+      "https://statuecitycruises.com/tickets"
+     ]
+    },
+    {
+     "name": "Statue of Liberty resellers near the Battery",
+     "kind": "Warning",
+     "address": "",
+     "area": "Battery Park",
+     "price": "Often far above $26",
+     "deal": "Avoid. Street sellers may sell harbor cruises that do not land, or fake tickets.",
+     "when": "Ongoing",
+     "review": "Common tourist trap; National Park Service warns about it.",
+     "note": "Free alternative view: Staten Island Ferry passes the statue.",
+     "url": "https://www.nps.gov/stli/planyourvisit/fees.htm",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.nps.gov/stli/planyourvisit/fees.htm"
+     ]
+    },
+    {
+     "name": "Intrepid Museum",
+     "kind": "Ticket deal",
+     "address": "Pier 86, W 46th St & 12th Ave, New York, NY 10036",
+     "area": "Hell's Kitchen",
+     "hours": {
+      "sat": "10am-5pm",
+      "sun": "10am-5pm",
+      "mon": "10am-5pm",
+      "tue": "10am-5pm"
+     },
+     "price": "Adult $38, child $28",
+     "deal": "Free for US military and veterans with ID; 20% off for active-duty spouses. Included in CityPASS and C3.",
+     "when": "Winter hours 1 Oct-31 Mar; last entry 4pm",
+     "review": "Space Shuttle and carrier deck; good half-day for families.",
+     "note": "Concorde tour costs extra.",
+     "url": "https://intrepidmuseum.org/plan-your-visit/visitor-information",
+     "maps_query": "Intrepid Museum New York",
+     "verified": true,
+     "sources": [
+      "https://intrepidmuseum.org/plan-your-visit/visitor-information",
+      "https://intrepidmuseum.org/ticket-information"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deals-performing-arts",
+   "title": "Performing arts beyond Broadway",
+   "intro": "Rush, lottery and choose-what-you-pay seats cut prices to $5-$45.",
+   "items": [
+    {
+     "name": "Broadway (summary)",
+     "kind": "Summary",
+     "address": "",
+     "area": "Theater District",
+     "price": "Varies",
+     "deal": "See the Broadway section: TKTS booths and TodayTix rush/lottery are the main same-day discounts.",
+     "when": "Daily",
+     "review": "",
+     "note": "Covered in detail by another section.",
+     "url": "https://www.tdf.org/tkts",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.tdf.org/tkts"
+     ]
+    },
+    {
+     "name": "TKTS Times Square booth",
+     "kind": "Ticket deal",
+     "address": "Father Duffy Square, Broadway & W 47th St, New York, NY 10036",
+     "area": "Times Square",
+     "hours": {
+      "sat": "11am-8pm",
+      "sun": "11am-8pm",
+      "mon": "3pm-8pm",
+      "tue": "3pm-8pm"
+     },
+     "price": "Up to 50% off same-day Broadway and Off-Broadway",
+     "deal": "Walk up; prices include an $8 per-ticket service charge. Cards and cash accepted. TKTS Live page shows what is on sale.",
+     "when": "Daily",
+     "review": "Reliable for Off-Broadway too; lines move fast on weekdays.",
+     "note": "Hours from TDF page; some TDF snapshots differ, so check tdf.org/tktslive.",
+     "url": "https://www.tdf.org/tktslive",
+     "maps_query": "TKTS Times Square New York",
+     "verified": true,
+     "sources": [
+      "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/?tab=TimesSquare"
+     ]
+    },
+    {
+     "name": "TodayTix Rush and Lottery",
+     "kind": "Ticket deal",
+     "address": "",
+     "area": "",
+     "price": "Often around $45-$49 per seat",
+     "deal": "App only. Rush: same-day seats from about 9am, first come. Lottery: enter 1-2 days ahead.",
+     "when": "Daily, show by show",
+     "review": "Works well for Off-Broadway; popular shows sell out in minutes.",
+     "note": "Prices vary by show; no fixed 2026 price list published.",
+     "url": "https://www.todaytix.com/us/static/lotteryandrush",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.todaytix.com/us/static/lotteryandrush",
+      "https://wareontheglobe.com/2026/08/27/broadway-lottery-rush-guide/"
+     ]
+    },
+    {
+     "name": "Metropolitan Opera rush tickets",
+     "kind": "Ticket deal",
+     "address": "30 Lincoln Center Plaza, New York, NY 10023",
+     "area": "Lincoln Center",
+     "hours": {
+      "sat": "check performance",
+      "sun": "check performance",
+      "mon": "check performance",
+      "tue": "check performance"
+     },
+     "price": "Rush $25 per ticket (max 2)",
+     "deal": "Mon-Thu at least 100 rush seats, Fri-Sat at least 20. Online sale opens noon for weekday evenings; app lottery opens 2 weeks before.",
+     "when": "2026-27 season",
+     "review": "Great value; Family Circle seats are high but cheap.",
+     "note": "Official rules page is undated; 2026-27 rush price not confirmed. Site blocked automated access.",
+     "url": "https://metopera.org/rush",
+     "maps_query": "Metropolitan Opera House New York",
+     "verified": false,
+     "sources": [
+      "https://metopera.org/Season/Tickets/Rush-Page/Rush-Ticket-Rules"
+     ]
+    },
+    {
+     "name": "New York Philharmonic rush",
+     "kind": "Ticket deal",
+     "address": "David Geffen Hall, 10 Lincoln Center Plaza, New York, NY 10023",
+     "area": "Lincoln Center",
+     "hours": {
+      "sat": "check performance",
+      "sun": "check performance",
+      "mon": "check performance",
+      "tue": "check performance"
+     },
+     "price": "Rush about $22 (incl. fees); student rush reported $25",
+     "deal": "In person at the Geffen Hall Welcome Center on the day, select concerts, until 1 hour before start.",
+     "when": "Select concerts",
+     "review": "Easy, cheap way to hear a top orchestra.",
+     "note": "Prices from TDF and a CUNY page; not confirmed on nyphil.org.",
+     "url": "https://www.nyphil.org",
+     "maps_query": "David Geffen Hall New York",
+     "verified": false,
+     "sources": [
+      "https://www.tdf.org/shows/9471/New-York-Philharmonic",
+      "https://www.hunter.cuny.edu/office-of-the-arts/new-york-philharmonic"
+     ]
+    },
+    {
+     "name": "Carnegie Hall rush and partial-view seats",
+     "kind": "Ticket deal",
+     "address": "881 7th Ave, New York, NY 10019",
+     "area": "Midtown",
+     "hours": {
+      "sat": "check performance",
+      "sun": "check performance",
+      "mon": "check performance",
+      "tue": "check performance"
+     },
+     "price": "Rush $10 (if running); Zankel obstructed seats 50% off; no-view $10",
+     "deal": "Zankel Hall Center Stage: obstructed-view seats half price at box office; no-view seats $10 on the day.",
+     "when": "Check per concert",
+     "review": "Status of Stern Auditorium rush is unclear for 2026.",
+     "note": "One official page says box-office rush ended 2025-26; another still lists it. Ask the box office.",
+     "url": "https://carnegiehall.org/Events/Discount-Programs/Rush-Tickets",
+     "maps_query": "Carnegie Hall New York",
+     "verified": false,
+     "sources": [
+      "https://carnegiehall.org/Events/Discount-Programs/Rush-Tickets",
+      "https://www.carnegiehall.org/Events/Discount-Programs",
+      "https://www.broadwayworld.com/article/Where-to-Find-Free-Discounted-Cheap-Tickets-in-2026-20260505"
+     ]
+    },
+    {
+     "name": "NYC Ballet: George Balanchine's The Nutcracker",
+     "kind": "Ticket deal",
+     "address": "David H. Koch Theater, 20 Lincoln Center Plaza, New York, NY 10023",
+     "area": "Lincoln Center",
+     "hours": {
+      "sat": "check performance",
+      "sun": "check performance",
+      "mon": "check performance",
+      "tue": "check performance"
+     },
+     "price": "Full price about $95-$392",
+     "deal": "No rush and no $30 for 30 for Nutcracker. Cheapest: weekday upper-tier seats on nycballet.com, or resale (carefully).",
+     "when": "27 Nov 2026 - 3 Jan 2027",
+     "review": "Beloved holiday staple; December weekends sell out early.",
+     "note": "Price range from an undated TDF listing. NYCB warns that resale tickets may be fake.",
+     "url": "https://www.nycballet.com",
+     "maps_query": "David H. Koch Theater New York",
+     "verified": true,
+     "sources": [
+      "https://www.nycballet.com/season-and-tickets/30-for-30",
+      "https://www.broadwayworld.com/article/New-York-City-Ballet-Reveals-2026-27-Season-Featuring-48-Ballets-20260401",
+      "https://www.tdf.org/shows/10601/New-York-City-Ballet-George-Balanchines-The-Nutcracker"
+     ]
+    },
+    {
+     "name": "Jazz at Lincoln Center Hot Seats",
+     "kind": "Ticket deal",
+     "address": "10 Columbus Circle, New York, NY 10019",
+     "area": "Columbus Circle",
+     "hours": {
+      "sat": "check performance",
+      "sun": "check performance",
+      "mon": "check performance",
+      "tue": "check performance"
+     },
+     "price": "Unknown",
+     "deal": "Could not confirm a current Hot Seats program or price.",
+     "when": "Unknown",
+     "review": "",
+     "note": "No 2026 source found; jazz.org discount pages returned errors. Check jazz.org directly.",
+     "url": "https://jazz.org/concerts-events",
+     "maps_query": "Jazz at Lincoln Center New York",
+     "verified": false,
+     "sources": [
+      "https://jazz.org/concerts-events"
+     ]
+    },
+    {
+     "name": "Lincoln Center Choose-What-You-Pay",
+     "kind": "Ticket deal",
+     "address": "Lincoln Center, Broadway & W 64th St, New York, NY 10023",
+     "area": "Lincoln Center",
+     "hours": {
+      "sat": "check calendar",
+      "sun": "check calendar",
+      "mon": "check calendar",
+      "tue": "check calendar"
+     },
+     "price": "Minimum $5",
+     "deal": "Most Lincoln Center Presents events are free or pay what you choose from $5. Book on the event page or call 212-721-6500.",
+     "when": "Year-round for Lincoln Center Presents events",
+     "review": "Low-risk way to try dance or music; free events fill fast.",
+     "note": "December 12-15 programs not checked; see the Lincoln Center Presents calendar.",
+     "url": "https://www.lincolncenter.org/series/lincoln-center-presents/v/calendar?ser=Free",
+     "maps_query": "Lincoln Center New York",
+     "verified": true,
+     "sources": [
+      "https://wwww.lincolncenter.org/series/lincoln-center-presents/v/ticketing",
+      "https://lincolncenter.org/series/lincoln-center-presents/american-songbook-26"
+     ]
+    },
+    {
+     "name": "TDF Membership",
+     "kind": "Program",
+     "address": "",
+     "area": "",
+     "price": "Annual fee (amount not shown)",
+     "deal": "Deep discounts on Broadway, Off-Broadway, music and dance, but only for eligible groups (e.g. students, retirees 62+) with proof.",
+     "when": "Year-round",
+     "review": "Excellent if eligible; most tourists will not qualify.",
+     "note": "2026 fee not published in sources found.",
+     "url": "https://tdf.org/nyc/10/TDF-Membership",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://tdf.org/nyc/10/TDF-Membership",
+      "https://www.tdf.org/nyc/24/Eligibility-Requirements"
+     ]
+    },
+    {
+     "name": "20at20 Off-Broadway",
+     "kind": "Program",
+     "address": "",
+     "area": "",
+     "price": "$20 tickets, 20 minutes before curtain",
+     "deal": "Not running on 12-15 Dec. Last edition 23 Mar - 12 Apr 2026.",
+     "when": "Next edition not announced",
+     "review": "",
+     "note": "Use TKTS or TodayTix for Off-Broadway instead.",
+     "url": "https://20at20.com",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.timeout.com/newyork/news/you-can-snag-20-tickets-to-28-off-broadway-shows-as-the-20at20-ticket-promotion-returns-031626"
+     ]
+    },
+    {
+     "name": "Radio City Christmas Spectacular",
+     "kind": "Ticket deal",
+     "address": "1260 6th Ave, New York, NY 10020",
+     "area": "Midtown",
+     "hours": {
+      "sat": "multiple shows",
+      "sun": "multiple shows",
+      "mon": "multiple shows",
+      "tue": "multiple shows"
+     },
+     "price": "Resale from about $70-$106; official prices not confirmed",
+     "deal": "Ticketmaster code TMN241: 50% off 2 tickets at participating events (fees excluded); Me+3 four-pack at checkout. Weekday early shows cheapest.",
+     "when": "4 Nov 2026 - 4 Jan 2027",
+     "review": "Big, polished holiday show; families love it.",
+     "note": "Not confirmed that the Ticketmaster code covers this show. Older codes (2025) likely expired.",
+     "url": "https://www.rockettes.com",
+     "maps_query": "Radio City Music Hall New York",
+     "verified": false,
+     "sources": [
+      "https://blog.ticketmaster.com/gift-guide-arts-theater/",
+      "https://www.tripster.com/travelguide/radio-city-music-hall-christmas-spectacular-tickets/"
+     ]
+    },
+    {
+     "name": "Comedy Cellar",
+     "kind": "Ticket deal",
+     "address": "117 MacDougal St, New York, NY 10012",
+     "area": "Greenwich Village",
+     "hours": {
+      "sat": "multiple shows",
+      "sun": "multiple shows",
+      "mon": "multiple shows",
+      "tue": "multiple shows"
+     },
+     "price": "Cover about $15-$25 plus 2-item minimum",
+     "deal": "Book on comedycellar.com, not resale (resale averages $100+). Mon-Wed covers reported cheapest.",
+     "when": "Nightly",
+     "review": "Famous drop-in sets by big names; book days ahead.",
+     "note": "Cover from a 2026 guide, not the club's site.",
+     "url": "https://www.comedycellar.com",
+     "maps_query": "Comedy Cellar New York",
+     "verified": false,
+     "sources": [
+      "https://helpnewyork.com/nyc-comedy-clubs-2026-guide/",
+      "https://vividseats.com/comedy-cellar---new-york-tickets/venue/35499"
+     ]
+    },
+    {
+     "name": "Free and cheap comedy shows",
+     "kind": "Ticket deal",
+     "address": "",
+     "area": "",
+     "price": "Free to $10",
+     "deal": "Time Out keeps a list of free stand-up shows; Groupon often has comedy club tickets under $10.",
+     "when": "Weekly, varies",
+     "review": "Hit or miss, but cheap nights out.",
+     "note": "Specific shows for 12-15 Dec not checked.",
+     "url": "https://www.timeout.com/newyork/comedy/the-best-free-stand-up-comedy-shows-in-nyc",
+     "maps_query": "",
+     "verified": false,
+     "sources": [
+      "https://www.timeout.com/newyork/comedy/the-best-free-stand-up-comedy-shows-in-nyc",
+      "https://www.groupon.com/local/new-york-city/comedy-clubs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deals-programs",
+   "title": "City-wide deal programs",
+   "intro": "Most famous deal weeks start in January 2027, after this trip.",
+   "items": [
+    {
+     "name": "NYC Restaurant Week (Winter 2027)",
+     "kind": "Program",
+     "address": "",
+     "area": "",
+     "price": "Prix fixe $30, $45 or $60",
+     "deal": "NOT on during the trip. Runs 19 Jan - 11 Feb 2027; booking opens 6 Jan 2027, 10am ET. Saturdays excluded.",
+     "when": "19 Jan - 11 Feb 2027",
+     "review": "",
+     "note": "Does not cover 12-15 Dec 2026.",
+     "url": "https://www.nyctourism.com/restaurant-week/",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.nyctourism.com/restaurant-week/"
+     ]
+    },
+    {
+     "name": "NYC Broadway Week (Winter 2027)",
+     "kind": "Program",
+     "address": "",
+     "area": "",
+     "price": "50% off, minimum 2 tickets",
+     "deal": "NOT on during the trip. Runs 19 Jan - 11 Feb 2027; on sale 6 Jan 2027.",
+     "when": "19 Jan - 11 Feb 2027",
+     "review": "",
+     "note": "Does not cover 12-15 Dec 2026.",
+     "url": "https://www.nyctourism.com/broadway-week/",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.nyctourism.com/broadway-week/"
+     ]
+    },
+    {
+     "name": "NYC Must-See Week (Winter 2027)",
+     "kind": "Program",
+     "address": "",
+     "area": "",
+     "price": "2-for-1 admission",
+     "deal": "NOT on during the trip. 2-for-1 at attractions, museums, tours; runs 19 Jan - 11 Feb 2027.",
+     "when": "19 Jan - 11 Feb 2027",
+     "review": "",
+     "note": "Does not cover 12-15 Dec 2026. Participant list published 6 Jan 2027.",
+     "url": "https://www.nyctourism.com/must-see-week/",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.nyctourism.com/must-see-week/"
+     ]
+    },
+    {
+     "name": "NYC Hotel Week (2027)",
+     "kind": "Program",
+     "address": "",
+     "area": "",
+     "price": "25% off hotel's own rate",
+     "deal": "NOT valid for these nights. Stays 2 Jan - 11 Feb 2027 only; booking opened 17 Nov 2026.",
+     "when": "Stays 2 Jan - 11 Feb 2027",
+     "review": "",
+     "note": "Does not cover 12-15 Dec 2026. Taxes and fees extra.",
+     "url": "https://www.nyctourism.com/hotel-week",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.nyctourism.com/hotel-week"
+     ]
+    },
+    {
+     "name": "NYC Off-Broadway Week",
+     "kind": "Program",
+     "address": "",
+     "area": "",
+     "price": "2-for-1 (50% off each ticket plus fee)",
+     "deal": "NOT on during the trip. Fall 2026 ran 5-18 Oct; winter 2027 dates not yet announced.",
+     "when": "Winter 2027, dates TBA",
+     "review": "",
+     "note": "Winter 2026 ran 16 Feb - 12 Mar, so expect a similar window.",
+     "url": "https://www.nyctourism.com/offbroadwayweek",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.nyctourism.com/offbroadwayweek"
+     ]
+    },
+    {
+     "name": "Bank of America Museums on Us",
+     "kind": "Program",
+     "address": "",
+     "area": "",
+     "price": "Free general admission for BofA/Merrill cardholders",
+     "deal": "NOT on during the trip. December 2026 weekend was 5-6 Dec (first full weekend of each month).",
+     "when": "5-6 Dec 2026 (missed)",
+     "review": "",
+     "note": "Next weekend is in January 2027.",
+     "url": "https://about.bankofamerica.com/en/making-an-impact/museums-on-us",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://travel-on-points.com/bank-of-america-free-museum-dates/",
+      "https://www.northwestmuseum.org/visit/plan-your-visit/museums-on-us/"
+     ]
+    },
+    {
+     "name": "Culture Pass",
+     "kind": "Program",
+     "address": "",
+     "area": "",
+     "price": "Free",
+     "deal": "Free museum passes for NYPL, Brooklyn or Queens library cardholders aged 13+. Reserve online.",
+     "when": "Year-round",
+     "review": "Great for locals; not for out-of-state visitors.",
+     "note": "Requires New York residency, work or study, and a physical library card.",
+     "url": "https://culturepass.nyc",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://abc7ny.com/post/money-savings-free-library-cards-unlock-nyc-cultural-perks/19922507/",
+      "https://bklynlibrary.org/event-series/culture-pass"
+     ]
+    },
+    {
+     "name": "IDNYC",
+     "kind": "Program",
+     "address": "",
+     "area": "",
+     "price": "Free card",
+     "deal": "Free 1-year memberships at 35+ institutions (e.g. AMNH, Carnegie Hall, Museum of the City of New York).",
+     "when": "Year-round",
+     "review": "Only for NYC residents; not useful for a visitor.",
+     "note": "Card needs NYC residency proof and an in-person appointment.",
+     "url": "https://www.nyc.gov/site/idnyc/benefits/museums-and-cultural-institutions.page",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.nyc.gov/site/idnyc/benefits/museums-and-cultural-institutions.page",
+      "https://www.amnh.org/join-support/membership-idnyc"
+     ]
+    },
+    {
+     "name": "Museum free hours (summary)",
+     "kind": "Summary",
+     "address": "",
+     "area": "",
+     "price": "Free or pay-what-you-wish",
+     "deal": "See the museums section for free and pay-what-you-wish hours on 12-15 Dec.",
+     "when": "Varies",
+     "review": "",
+     "note": "Pay-what-you-wish at the Met and AMNH is for NY/NJ/CT residents only.",
+     "url": "https://www.nyc.gov/site/dcla/resources/free-and-suggested-admission.page",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.nyc.gov/site/dcla/resources/free-and-suggested-admission.page"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deals-shopping",
+   "title": "Shopping",
+   "intro": "Holiday markets are in full swing; clothing under $110 is tax-free.",
+   "items": [
+    {
+     "name": "No sales tax on clothing and shoes under $110",
+     "kind": "Tax fact",
+     "address": "",
+     "area": "",
+     "price": "0% instead of 8.875%",
+     "deal": "Each clothing item or pair of shoes under $110 is exempt. At $110 or more, full 8.875% applies.",
+     "when": "Ongoing",
+     "review": "Easy saving; price two cheaper items rather than one over $110.",
+     "note": "Per item, not per order. Accessories like jewelry and some sports gear are still taxed.",
+     "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/clothing_and_footwear.htm",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://portal.311.nyc.gov/article/?kanumber=KA-01675",
+      "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/clothing_and_footwear.htm"
+     ]
+    },
+    {
+     "name": "Century 21",
+     "kind": "Sale",
+     "address": "22 Cortlandt St, New York, NY 10007",
+     "area": "Financial District",
+     "hours": {
+      "sat": "9am-9pm",
+      "sun": "11am-8pm",
+      "mon": "9am-9pm",
+      "tue": "9am-9pm"
+     },
+     "price": "Designer off-price",
+     "deal": "Off-price designer clothes and shoes; site advertises drops up to 60% off.",
+     "when": "Ongoing",
+     "review": "Classic bargain hunt; crowded at weekends, best on weekday mornings.",
+     "note": "Holiday hours may differ; call (212) 227-1202.",
+     "url": "https://www.c21stores.com",
+     "maps_query": "Century 21 Cortlandt Street New York",
+     "verified": true,
+     "sources": [
+      "https://www.c21stores.com/contact",
+      "https://c21stores.com"
+     ]
+    },
+    {
+     "name": "Macy's Visitor Savings Pass",
+     "kind": "Sale",
+     "address": "151 W 34th St, New York, NY 10001",
+     "area": "Herald Square",
+     "hours": {
+      "sat": "not confirmed",
+      "sun": "not confirmed",
+      "mon": "not confirmed",
+      "tue": "not confirmed"
+     },
+     "price": "10% off",
+     "deal": "Show a passport (international) at the Visitor Center to get a 10% Visitor Savings Pass.",
+     "when": "Ongoing",
+     "review": "Free extra 10% on top of holiday sales.",
+     "note": "Macy's page confirms 10%; current validity and domestic eligibility not confirmed for 2026.",
+     "url": "https://www.macys.com/stores/ny/newyork/herald-square_3.html",
+     "maps_query": "Macy's Herald Square New York",
+     "verified": false,
+     "sources": [
+      "https://www.macys.com/stores/ny/newyork/herald-square_3.html"
+     ]
+    },
+    {
+     "name": "260 Sample Sale",
+     "kind": "Sale",
+     "address": "",
+     "area": "Several Manhattan locations",
+     "price": "Typically 50-80% off retail",
+     "deal": "'This Week' NYC listings: Theory, Nest Fragrances, Moleskine, Elemis, Echo Design, Gorski, AEFFE, Cozyland. Coming soon: GANNI, Staud, Hugo Boss.",
+     "when": "Exact dates not shown",
+     "review": "Good finds early on day one; picked over by the end.",
+     "note": "Site shows no dates, so overlap with 12-15 Dec is unconfirmed. Check each event page.",
+     "url": "https://260samplesale.com",
+     "maps_query": "",
+     "verified": false,
+     "sources": [
+      "https://260samplesale.com"
+     ]
+    },
+    {
+     "name": "Chicmi sample sale listings",
+     "kind": "Sale",
+     "address": "",
+     "area": "",
+     "price": "Many 60-90% off",
+     "deal": "Calendar of NYC sample sales; filter by date for 12-15 Dec.",
+     "when": "Check calendar",
+     "review": "Most complete free listing of NYC sample sales.",
+     "note": "The fetched page looked cached from 2021; no confirmed 12-15 Dec sales.",
+     "url": "https://www.chicmi.com/new-york/sample-sales/calendar/",
+     "maps_query": "",
+     "verified": false,
+     "sources": [
+      "https://www.chicmi.com/new-york/sample-sales/calendar/"
+     ]
+    },
+    {
+     "name": "Woodbury Common Premium Outlets",
+     "kind": "Sale",
+     "address": "498 Red Apple Ct, Central Valley, NY 10917",
+     "area": "Orange County, ~1 hr north",
+     "hours": {
+      "sat": "not confirmed",
+      "sun": "not confirmed",
+      "mon": "not confirmed",
+      "tue": "not confirmed"
+     },
+     "price": "Outlet prices; bus about $35-$50 round trip",
+     "deal": "Hourly buses from Port Authority Bus Terminal (Coach USA/ShortLine), about 1 hour each way.",
+     "when": "Daily",
+     "review": "Big outlet mall; a full day trip, best on a weekday.",
+     "note": "Bus fare and outlet hours not confirmed from official 2026 sources.",
+     "url": "https://www.premiumoutlets.com/outlet/woodbury-common",
+     "maps_query": "Woodbury Common Premium Outlets",
+     "verified": false,
+     "sources": [
+      "https://www.groupon.com/articles/woodbury-bus-promo-code",
+      "https://www.rome2rio.com/s/Port-Authority-Bus-Terminal/Woodbury-Common-Premium-Outlets"
+     ]
+    },
+    {
+     "name": "Union Square Holiday Market",
+     "kind": "Market",
+     "address": "Union Square, E 14th-17th St, New York, NY 10003",
+     "area": "Union Square",
+     "hours": {
+      "sat": "not confirmed",
+      "sun": "not confirmed",
+      "mon": "not confirmed",
+      "tue": "not confirmed"
+     },
+     "price": "Free entry",
+     "deal": "Free to browse; local makers' gifts.",
+     "when": "12 Nov - 24 Dec 2026",
+     "review": "Lively and compact; prices are gift-shop level.",
+     "note": "Run by Urbanspace; check daily hours.",
+     "url": "https://www.urbanspacenyc.com",
+     "maps_query": "Union Square Holiday Market New York",
+     "verified": true,
+     "sources": [
+      "https://secretnyc.co/nyc-holiday-markets-2026-christmas-markets-schedule/"
+     ]
+    },
+    {
+     "name": "Grand Central Holiday Fair",
+     "kind": "Market",
+     "address": "89 E 42nd St, New York, NY 10017",
+     "area": "Midtown East",
+     "hours": {
+      "sat": "not confirmed",
+      "sun": "not confirmed",
+      "mon": "not confirmed",
+      "tue": "not confirmed"
+     },
+     "price": "Free entry",
+     "deal": "Free indoor market in Vanderbilt Hall; warm option on a cold day.",
+     "when": "9 Nov - 24 Dec 2026",
+     "review": "Small but pretty; pairs well with a SUMMIT visit next door.",
+     "note": "Hours change mid-run; check Grand Central's site.",
+     "url": "https://www.grandcentralterminal.com",
+     "maps_query": "Grand Central Holiday Fair New York",
+     "verified": true,
+     "sources": [
+      "https://secretnyc.co/nyc-holiday-markets-2026-christmas-markets-schedule/"
+     ]
+    },
+    {
+     "name": "Columbus Circle Holiday Market",
+     "kind": "Market",
+     "address": "Columbus Circle at Central Park South, New York, NY 10019",
+     "area": "Columbus Circle",
+     "hours": {
+      "sat": "not confirmed",
+      "sun": "not confirmed",
+      "mon": "not confirmed",
+      "tue": "not confirmed"
+     },
+     "price": "Free entry",
+     "deal": "Free open-air market at the park's corner.",
+     "when": "1 - 31 Dec 2026",
+     "review": "Easy stop before Central Park or Wollman Rink.",
+     "note": "Dates from one listing; confirm before going.",
+     "url": "https://www.urbanspacenyc.com",
+     "maps_query": "Columbus Circle Holiday Market New York",
+     "verified": true,
+     "sources": [
+      "https://secretnyc.co/nyc-holiday-markets-2026-christmas-markets-schedule/"
+     ]
+    },
+    {
+     "name": "Bank of America Winter Village shops at Bryant Park",
+     "kind": "Market",
+     "address": "6th Ave between W 40th & W 42nd St, New York, NY 10018",
+     "area": "Midtown",
+     "hours": {
+      "sat": "not confirmed",
+      "sun": "not confirmed",
+      "mon": "not confirmed",
+      "tue": "not confirmed"
+     },
+     "price": "Free entry",
+     "deal": "Free holiday shops around the free-admission rink.",
+     "when": "28 Oct 2026 - 3 Jan 2027",
+     "review": "Most popular market; very crowded on weekend evenings.",
+     "note": "Shop hours differ from rink hours.",
+     "url": "https://bryantpark.org/amenities/bank-of-america-winter-village-at-bryant-park",
+     "maps_query": "Bryant Park Winter Village New York",
+     "verified": true,
+     "sources": [
+      "https://secretnyc.co/nyc-holiday-markets-2026-christmas-markets-schedule/"
+     ]
+    },
+    {
+     "name": "FAD Market Holiday Pop-Up, Cobble Hill",
+     "kind": "Market",
+     "address": "St. Paul's, 190 Court St, Brooklyn, NY 11201",
+     "area": "Cobble Hill",
+     "hours": {
+      "sat": "11am-6pm",
+      "sun": "11am-6pm"
+     },
+     "price": "Free entry",
+     "deal": "Weekend makers' market; also a daily FAD pop-up at Empire Stores, 55 Water St, DUMBO, 11am-6pm until 20 Dec.",
+     "when": "12-13 and 19-20 Dec 2026",
+     "review": "Independent designers; good for unique gifts.",
+     "note": "Open Sat-Sun only on these dates.",
+     "url": "https://www.fadmarket.com",
+     "maps_query": "St. Paul's Church 190 Court St Brooklyn",
+     "verified": true,
+     "sources": [
+      "https://secretnyc.co/nyc-holiday-markets-2026-christmas-markets-schedule/"
+     ]
+    },
+    {
+     "name": "Grand Bazaar NYC Holiday Market",
+     "kind": "Market",
+     "address": "100 W 77th St, New York, NY 10024",
+     "area": "Upper West Side",
+     "hours": {
+      "sat": "not confirmed",
+      "sun": "not confirmed"
+     },
+     "price": "Free entry",
+     "deal": "Weekend flea and holiday market near AMNH.",
+     "when": "12-13 and 19-20 Dec 2026",
+     "review": "Pairs well with a Natural History Museum visit.",
+     "note": "Hours not listed in source.",
+     "url": "https://grandbazaarnyc.org",
+     "maps_query": "Grand Bazaar NYC 100 W 77th St",
+     "verified": true,
+     "sources": [
+      "https://secretnyc.co/nyc-holiday-markets-2026-christmas-markets-schedule/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deals-food",
+   "title": "Food and drink",
+   "intro": "Cheap slices, dumplings and happy hours keep a day's food bill low.",
+   "items": [
+    {
+     "name": "2 Bros. Pizza",
+     "kind": "Food deal",
+     "address": "32 St Marks Pl, New York, NY 10003",
+     "area": "East Village (several locations)",
+     "hours": {
+      "sat": "not confirmed",
+      "sun": "not confirmed",
+      "mon": "not confirmed",
+      "tue": "not confirmed"
+     },
+     "price": "Plain slice about $1.50-$2",
+     "deal": "Closest thing left to the dollar slice; other shops at 557 8th Ave and 542 9th Ave.",
+     "when": "Daily",
+     "review": "Basic but filling; a fast, cheap late-night bite.",
+     "note": "Dollar slice ended 2023. Price from a June 2026 guide; check at the counter.",
+     "url": "https://www.2brospizza.com",
+     "maps_query": "2 Bros Pizza St Marks Place New York",
+     "verified": true,
+     "sources": [
+      "https://valueaddvc.com/blog/the-best-dollar-pizza-in-nyc-12-spots-ranked-by-slice-quality-and-price",
+      "https://www.timeout.com/newyork/news/grab-some-quarters-because-the-1-slice-at-2-bros-pizza-is-now-1-50-032223"
+     ]
+    },
+    {
+     "name": "Vanessa's Dumpling House",
+     "kind": "Food deal",
+     "address": "118 Eldridge St, New York, NY 10002",
+     "area": "Chinatown / Lower East Side",
+     "hours": {
+      "sat": "not confirmed",
+      "sun": "not confirmed",
+      "mon": "not confirmed",
+      "tue": "not confirmed"
+     },
+     "price": "About $6-$10 for 8 dumplings",
+     "deal": "Cheap fried dumplings and sesame pancake sandwiches.",
+     "when": "Daily",
+     "review": "Fast, cheap and reliable; can be busy at lunch.",
+     "note": "Prices from undated guides; not confirmed for 2026.",
+     "url": "https://www.vanessas.com",
+     "maps_query": "Vanessa's Dumpling House New York",
+     "verified": false,
+     "sources": [
+      "https://www.tastingtable.com/1533516/best-dumpling-restaurants-nyc/?zsource=yahoo"
+     ]
+    },
+    {
+     "name": "Balthazar oyster happy hour",
+     "kind": "Food deal",
+     "address": "80 Spring St, New York, NY 10012",
+     "area": "SoHo",
+     "hours": {
+      "sat": "11am-1pm (deal)",
+      "sun": "11am-1pm (deal)",
+      "mon": "4pm-7pm (deal)",
+      "tue": "4pm-7pm (deal)"
+     },
+     "price": "Oysters reported at $1 during happy hour",
+     "deal": "Reported $1 oysters weekdays 4-7pm, weekends 11am-1pm.",
+     "when": "Unconfirmed",
+     "review": "Classic brasserie; worth calling to confirm before going.",
+     "note": "Source is undated; deal not confirmed for 2026.",
+     "url": "https://balthazarny.com",
+     "maps_query": "Balthazar New York",
+     "verified": false,
+     "sources": [
+      "https://secretnyc.co/?p=80291"
+     ]
+    },
+    {
+     "name": "Cull & Pistol oyster happy hour",
+     "kind": "Food deal",
+     "address": "Chelsea Market, 75 9th Ave, New York, NY 10011",
+     "area": "Chelsea",
+     "hours": {
+      "sat": "until 7pm (deal)",
+      "sun": "until 7pm (deal)",
+      "mon": "until 7pm (deal)",
+      "tue": "until 7pm (deal)"
+     },
+     "price": "Select oysters $1.50 each (min 6)",
+     "deal": "Happy hour oysters until 7pm daily.",
+     "when": "Unconfirmed",
+     "review": "Good-quality oysters in a market setting.",
+     "note": "From The Infatuation guide, undated; confirm before going.",
+     "url": "https://www.cullandpistol.com",
+     "maps_query": "Cull & Pistol New York",
+     "verified": false,
+     "sources": [
+      "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc"
+     ]
+    },
+    {
+     "name": "Too Good To Go",
+     "kind": "App",
+     "address": "",
+     "area": "",
+     "price": "Surprise bags about $4-$7 (value $12-$21)",
+     "deal": "Reserve leftover bags from bakeries, bagel shops and Whole Foods; pick up in set windows.",
+     "when": "Daily",
+     "review": "Great for breakfast pastries; contents are a surprise.",
+     "note": "Popular bags sell out fast; check the app each morning.",
+     "url": "https://www.toogoodtogo.com/en-us",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.toogoodtogo.com/en-us/find/new-york/ny-bakery-and-desserts-1204-broadway-surprise-bag/bakedgoods/133693764944194273",
+      "https://www.yahoo.com/news/articles/food-low-4-restaurants-bakeries-171252394.html"
+     ]
+    },
+    {
+     "name": "La Pecora Bianca Theatre District pre-theatre menu",
+     "kind": "Food deal",
+     "address": "",
+     "area": "Theater District",
+     "hours": {
+      "sat": "not confirmed",
+      "sun": "not confirmed",
+      "mon": "not confirmed",
+      "tue": "not confirmed"
+     },
+     "price": "3 courses $55",
+     "deal": "Pre-theatre prix fixe; opened May 2026.",
+     "when": "Ongoing",
+     "review": "New Italian spot; handy before a show.",
+     "note": "From a July 2026 travel blog; address not confirmed.",
+     "url": "https://www.lapecorabianca.com",
+     "maps_query": "La Pecora Bianca Theatre District New York",
+     "verified": true,
+     "sources": [
+      "https://wareontheglobe.com/2026/07/23/pre-theater-restaurants-nyc-theater-district/"
+     ]
+    },
+    {
+     "name": "Other pre-theater prix fixe options",
+     "kind": "Food deal",
+     "address": "",
+     "area": "Theater District",
+     "price": "About $49-$64",
+     "deal": "Reported: Havana Central $49, Barbetta $63 ($41 lunch), Hudson Local $59, Le Rivage $64.",
+     "when": "Unconfirmed",
+     "review": "Saves money over a la carte if you want 3 courses.",
+     "note": "Prices from 2024-2025 guides; not confirmed for Dec 2026.",
+     "url": "https://www.newyorktheatreguide.com/theatre-news/news/restaurants-with-pre-theatre-prix-fixe-menus",
+     "maps_query": "",
+     "verified": false,
+     "sources": [
+      "https://www.newyorktheatreguide.com/theatre-news/news/restaurants-with-pre-theatre-prix-fixe-menus",
+      "https://www.timeout.com/newyork/news/here-are-the-best-prix-fixe-menus-in-the-theater-district-right-now-041824"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deals-movies-misc",
+   "title": "Movies and ice skating",
+   "intro": "Tuesday is the cheap movie night; skating can be free with your own skates.",
+   "items": [
+    {
+     "name": "AMC 50% Off Tuesdays and Wednesdays",
+     "kind": "Ticket deal",
+     "address": "",
+     "area": "",
+     "price": "50% off adult evening price",
+     "deal": "Free AMC Stubs membership needed. Half-price tickets and half-price small popcorn and drink combo on Tue and Wed.",
+     "when": "Every Tue and Wed (Tue 15 Dec qualifies)",
+     "review": "Best movie deal in town; premium formats still add surcharges.",
+     "note": "Some films and holiday periods may be excluded; online fees apply.",
+     "url": "https://www.amctheatres.com/50pct-off-tuesdays-and-wednesdays",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.amctheatres.com/50pct-off-tuesdays-and-wednesdays",
+      "https://www.businesswire.com/news/home/20250707886031/en"
+     ]
+    },
+    {
+     "name": "Regal Value Days",
+     "kind": "Ticket deal",
+     "address": "",
+     "area": "",
+     "price": "Discounted Tuesday tickets",
+     "deal": "Tuesday discounts for Regal Crown Club members; 50% off popcorn on Tuesdays reported.",
+     "when": "Tuesdays",
+     "review": "Worth checking if a Regal is closer than an AMC.",
+     "note": "From a secondary 2026 guide; not confirmed on regmovies.com.",
+     "url": "https://www.regmovies.com",
+     "maps_query": "",
+     "verified": false,
+     "sources": [
+      "https://www.yahoo.com/news/amc-50-discounts-help-revive-110025329.html"
+     ]
+    },
+    {
+     "name": "Film Forum",
+     "kind": "Ticket deal",
+     "address": "209 W Houston St, New York, NY 10014",
+     "area": "West Village",
+     "hours": {
+      "sat": "screenings daily",
+      "sun": "screenings daily",
+      "mon": "screenings daily",
+      "tue": "screenings daily"
+     },
+     "price": "General $18; members $12",
+     "deal": "Members pay $12 any screening, any day.",
+     "when": "Ongoing",
+     "review": "Beloved repertory cinema; membership only pays off for regulars.",
+     "note": "One listing shows $17/$11; check the ticket page.",
+     "url": "https://filmforum.org/about/ticket-information",
+     "maps_query": "Film Forum New York",
+     "verified": true,
+     "sources": [
+      "https://filmforum.org/about/ticket-information"
+     ]
+    },
+    {
+     "name": "IFC Center",
+     "kind": "Ticket deal",
+     "address": "323 6th Ave, New York, NY 10014",
+     "area": "Greenwich Village",
+     "hours": {
+      "sat": "screenings daily",
+      "sun": "screenings daily",
+      "mon": "screenings daily",
+      "tue": "screenings daily"
+     },
+     "price": "About $16.95-$19.95",
+     "deal": "Members get reduced prices and no online fee.",
+     "when": "Ongoing",
+     "review": "Indie and cult films; midnight screenings are fun.",
+     "note": "Price from undated Time Out listing; 2026 price not confirmed.",
+     "url": "https://www.ifccenter.com/membership/",
+     "maps_query": "IFC Center New York",
+     "verified": false,
+     "sources": [
+      "https://timeout.com/newyork/film/ifc-center",
+      "https://www.ifccenter.com/membership/"
+     ]
+    },
+    {
+     "name": "The Rink at Bryant Park",
+     "kind": "Ticket deal",
+     "address": "6th Ave between W 40th & W 42nd St, New York, NY 10018",
+     "area": "Midtown",
+     "hours": {
+      "sat": "8am-midnight",
+      "sun": "8am-midnight",
+      "mon": "8am-midnight",
+      "tue": "8am-midnight"
+     },
+     "price": "Free admission; rentals $18.72-$64.48",
+     "deal": "Free skating with your own skates (book free BYO ticket, released 1 week ahead). Off-peak rentals cheapest. 10% off rentals with BofA card online.",
+     "when": "28 Oct 2026 - 28 Feb 2027",
+     "review": "Only free-admission rink in Midtown; book slots early in December.",
+     "note": "Holiday hours to midnight run 19 Nov - 3 Jan.",
+     "url": "https://bryantpark.org/activities/the-rink",
+     "maps_query": "The Rink at Bryant Park New York",
+     "verified": true,
+     "sources": [
+      "https://bryantpark.org/activities/the-rink"
+     ]
+    },
+    {
+     "name": "Wollman Rink, Central Park",
+     "kind": "Ticket deal",
+     "address": "Central Park, enter near E 62nd St & 5th Ave, New York, NY 10065",
+     "area": "Central Park",
+     "hours": {
+      "sat": "not confirmed",
+      "sun": "not confirmed",
+      "mon": "not confirmed",
+      "tue": "not confirmed"
+     },
+     "price": "Admission roughly $10-$40 by date; rental about $10-$12",
+     "deal": "WRAP walk-up ticket $16 covers admission, skate rental and hot cocoa (in person only).",
+     "when": "28 Oct 2026 - 16 Mar 2027",
+     "review": "Skyline views over the park; weekdays are cheaper and calmer.",
+     "note": "Prices conflict across sources; confirm on wollmanrinknyc.com.",
+     "url": "https://wollmanrinknyc.com/plan/",
+     "maps_query": "Wollman Rink New York",
+     "verified": false,
+     "sources": [
+      "https://wollmanrinknyc.com/wrap/",
+      "https://www.timeout.com/newyork/things-to-do/central-park-wollman-rink"
+     ]
+    },
+    {
+     "name": "The Rink at Rockefeller Center",
+     "kind": "Ticket deal",
+     "address": "30 Rockefeller Plaza, New York, NY 10112",
+     "area": "Midtown",
+     "hours": {
+      "sat": "timed sessions",
+      "sun": "timed sessions",
+      "mon": "timed sessions",
+      "tue": "timed sessions"
+     },
+     "price": "From $22 for a 60-min session; rental about $12",
+     "deal": "Cheapest at off-peak timed slots booked online; holiday weeks cost far more.",
+     "when": "10 Oct 2026 - 27 Mar 2027",
+     "review": "Iconic under the tree, but pricey and short in December.",
+     "note": "Same-day 'Skate Now' tickets cost $25-$40 above standard.",
+     "url": "https://www.rockefellercenter.com/magazine/arts-culture/guide-to-ice-skating-at-the-rink-in-nyc/",
+     "maps_query": "The Rink at Rockefeller Center New York",
+     "verified": true,
+     "sources": [
+      "https://www.rockefellercenter.com/magazine/arts-culture/guide-to-ice-skating-at-the-rink-in-nyc/",
+      "https://www.yahoo.com/news/articles/rockefeller-center-ice-rink-opens-003824501.html"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deals-transport",
+   "title": "Getting around",
+   "intro": "Tap a contactless card or phone; transit is cheap and fares cap weekly.",
+   "items": [
+    {
+     "name": "Subway and local bus (OMNY tap)",
+     "kind": "Transport",
+     "address": "",
+     "area": "",
+     "price": "$3 per ride; express bus $7.25",
+     "deal": "Tap any contactless card or phone. Free bus-subway transfer.",
+     "when": "Since 4 Jan 2026",
+     "review": "Fastest cheap way around; no card to buy.",
+     "note": "MetroCards no longer sold. New OMNY card costs $2 if needed.",
+     "url": "https://www.mta.info/fares",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.mta.info/fares",
+      "https://abc7ny.com/post/mta-fare-increases-3-commuters-buses-subway-trains-nyc/18350815/"
+     ]
+    },
+    {
+     "name": "OMNY 7-day fare cap",
+     "kind": "Transport",
+     "address": "",
+     "area": "",
+     "price": "$35 per 7 days",
+     "deal": "After 12 paid rides in any 7 days on the same card or phone, the rest are free. Reduced fare cap $17.50.",
+     "when": "Ongoing",
+     "review": "Automatic; use one card or phone for every tap.",
+     "note": "A 4-day trip needs 12+ rides to benefit. Express bus cap is $67.",
+     "url": "https://www.mta.info/press-release/mta-board-adopts-fare-and-toll-increases-take-effect-january-2026",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.mta.info/press-release/mta-board-adopts-fare-and-toll-increases-take-effect-january-2026"
+     ]
+    },
+    {
+     "name": "AirTrain JFK + subway",
+     "kind": "Transport",
+     "address": "",
+     "area": "JFK Airport",
+     "price": "AirTrain $8.75 + subway $3 = $11.75",
+     "deal": "AirTrain to Jamaica or Howard Beach, then E, J/Z or A train. Pay AirTrain by tap.",
+     "when": "24/7",
+     "review": "Cheapest JFK option; about 60-75 minutes to Midtown.",
+     "note": "AirTrain fare from the official JFK site.",
+     "url": "https://www.jfkairport.com/transportation/airtrain",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.jfkairport.com/transportation/airtrain"
+     ]
+    },
+    {
+     "name": "LIRR CityTicket (JFK via Jamaica)",
+     "kind": "Transport",
+     "address": "",
+     "area": "",
+     "price": "$5.25 off-peak and weekends; $7.25 peak",
+     "deal": "Jamaica to Penn Station or Grand Central Madison; add AirTrain $8.75. Weekend day pass $10.50.",
+     "when": "Ongoing",
+     "review": "Faster than the subway from JFK for a few dollars more.",
+     "note": "Buy in the TrainTime app before boarding.",
+     "url": "https://www.mta.info/fares-tolls/lirr-metro-north/cityticket",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.mta.info/fares-tolls/lirr-metro-north/cityticket"
+     ]
+    },
+    {
+     "name": "Q70 LaGuardia Link bus",
+     "kind": "Transport",
+     "address": "",
+     "area": "LaGuardia Airport",
+     "price": "Free",
+     "deal": "Free bus from LGA to Jackson Heights (E, F, M, R, 7) and Woodside (LIRR). Pay only for the subway.",
+     "when": "Ongoing",
+     "review": "Best-value LGA transfer; about 45-60 minutes to Midtown.",
+     "note": "Free since 2022; still described as free in 2026 coverage.",
+     "url": "https://mta.info/guides/airports/laguardia/lga-to-nyc",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://mta.info/guides/airports/laguardia/lga-to-nyc",
+      "https://nyc.streetsblog.org/2026/05/13/mamdani-laguardia-queens-bus-lane"
+     ]
+    },
+    {
+     "name": "Newark (EWR) AirTrain + NJ Transit",
+     "kind": "Transport",
+     "address": "",
+     "area": "Newark Airport",
+     "price": "About $16.80 to Penn Station",
+     "deal": "One NJ Transit ticket includes the AirTrain fee.",
+     "when": "Daily",
+     "review": "Reliable 30-minute ride; much cheaper than a taxi.",
+     "note": "Sources give $15.25-$17; NJ Transit changed fares 1 Jul 2026. Check the NJ Transit app.",
+     "url": "https://www.njtransit.com/airport",
+     "maps_query": "",
+     "verified": false,
+     "sources": [
+      "https://www.mta.info/guides/airports/newark-ewr",
+      "https://www.njtransit.com/airport"
+     ]
+    },
+    {
+     "name": "NYC Ferry",
+     "kind": "Transport",
+     "address": "",
+     "area": "",
+     "price": "$5 one way",
+     "deal": "10-trip pass $30 ($3 a ride). 2-day unlimited pass $15. Reduced fare $1.50 for 65+.",
+     "when": "Since 19 Oct 2026",
+     "review": "Scenic, cheap harbor views; cold on deck in December.",
+     "note": "Buy in the NYC Ferry app or at landing machines.",
+     "url": "https://www.ferry.nyc",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://edc.nyc/press-release/nyc-ferry-announces-fare-increases-expands-discount-tickets-middle-school-students",
+      "https://www.6sqft.com/nyc-ferry-fare-will-increase-to-5-this-month/"
+     ]
+    },
+    {
+     "name": "Citi Bike Day Pass",
+     "kind": "Transport",
+     "address": "",
+     "area": "",
+     "price": "$25 for 24 hours",
+     "deal": "Unlimited 30-minute classic-bike rides; e-bikes and longer rides $0.41 per minute.",
+     "when": "Since Jan 2026",
+     "review": "Fun on a dry day; dock every 30 minutes to avoid fees.",
+     "note": "Single rides may be cheaper if you only ride once or twice.",
+     "url": "https://citibikenyc.com/pricing/day",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://citibikenyc.com/pricing/day",
+      "https://citibikenyc.com/pricechange2026"
+     ]
+    },
+    {
+     "name": "Roosevelt Island Tram",
+     "kind": "Transport",
+     "address": "E 59th St & 2nd Ave, New York, NY 10022",
+     "area": "Upper East Side",
+     "hours": {
+      "sat": "not confirmed",
+      "sun": "not confirmed",
+      "mon": "not confirmed",
+      "tue": "not confirmed"
+     },
+     "price": "Same as a subway fare (likely $3)",
+     "deal": "Aerial tram views of the East River for one transit fare; tap with OMNY.",
+     "when": "Daily",
+     "review": "Cheapest skyline ride in Manhattan; short and fun.",
+     "note": "2026 fare not confirmed from RIOC or MTA.",
+     "url": "https://www.rioc.ny.gov/community/transportation/tram",
+     "maps_query": "Roosevelt Island Tramway Manhattan Station",
+     "verified": false,
+     "sources": [
+      "https://www.mta.info/press-release/mta-announces-omny-launched-roosevelt-island-tramway"
+     ]
+    },
+    {
+     "name": "Staten Island Ferry",
+     "kind": "Transport",
+     "address": "Whitehall Terminal, 4 South St, New York, NY 10004",
+     "area": "Financial District",
+     "hours": {
+      "sat": "24 hours",
+      "sun": "24 hours",
+      "mon": "24 hours",
+      "tue": "24 hours"
+     },
+     "price": "Free",
+     "deal": "Free 25-minute ride past the Statue of Liberty.",
+     "when": "Every day, year-round",
+     "review": "Best free view of the statue; sit on the right side going out.",
+     "note": "24-hour service per schedule sites; weekend boats every 30 minutes.",
+     "url": "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml",
+     "maps_query": "Staten Island Ferry Whitehall Terminal New York",
+     "verified": true,
+     "sources": [
+      "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml",
+      "https://www.nyc.gov/sifschedule"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deals-groups",
+   "title": "Student, youth, senior and military discounts",
+   "intro": "Always ask; bring ID to every box office.",
+   "items": [
+    {
+     "name": "Military discounts",
+     "kind": "Discount",
+     "address": "",
+     "area": "",
+     "price": "Free or reduced",
+     "deal": "Intrepid: free for US military and veterans. MoMA: free for active military plus up to 5 family. SUMMIT: free or reduced for active and retired military.",
+     "when": "Ongoing",
+     "review": "Big savings; bring military ID.",
+     "note": "The Met's Blue Star military admission runs mid-May to Labor Day only.",
+     "url": "https://www.moma.org/visit/discounts",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://intrepidmuseum.org/ticket-information",
+      "https://www.moma.org/visit/discounts",
+      "https://summitov.com/tickets/",
+      "https://www.metmuseum.org/policies/complimentary-admission"
+     ]
+    },
+    {
+     "name": "Senior discounts",
+     "kind": "Discount",
+     "address": "",
+     "area": "",
+     "price": "Varies",
+     "deal": "Statue ferry $23 (62+). NYC Ferry $1.50 (65+). Subway/bus half fare with MTA reduced-fare eligibility. MoMA PS1 free 65+.",
+     "when": "Ongoing",
+     "review": "Ask at every ticket desk; many decks also have senior prices.",
+     "note": "MTA reduced fare needs proof of age; check mta.info.",
+     "url": "https://www.mta.info/fares",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.nps.gov/stli/planyourvisit/fees.htm",
+      "https://www.6sqft.com/nyc-ferry-fare-will-increase-to-5-this-month/",
+      "https://www.moma.org/visit/discounts"
+     ]
+    },
+    {
+     "name": "Student discounts",
+     "kind": "Discount",
+     "address": "",
+     "area": "",
+     "price": "Varies",
+     "deal": "Museums usually have student rates with ID. MoMA PS1 free for full-time students. Carnegie Hall Student Insider: $10 Parquet seats.",
+     "when": "Ongoing",
+     "review": "Bring a student ID; international IDs usually accepted at museums.",
+     "note": "Free MoMA entry applies only to listed NYC colleges.",
+     "url": "https://www.carnegiehall.org/Events/Discount-Programs/Student-Insider",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.moma.org/visit/discounts",
+      "https://carnegiehall.org/Events/Discount-Programs/Student-Insider/Chairman-Student-Seats"
+     ]
+    },
+    {
+     "name": "NYC Ballet $30 for 30",
+     "kind": "Discount",
+     "address": "",
+     "area": "",
+     "price": "$30",
+     "deal": "Ages 13-30, up to 2 tickets, select repertory performances.",
+     "when": "2026-27 season, from 22 Sep 2026",
+     "review": "Great deal, but it excludes the Nutcracker.",
+     "note": "Not valid for Nutcracker dates during this trip.",
+     "url": "https://www.nycballet.com/season-and-tickets/30-for-30",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.nycballet.com/season-and-tickets/30-for-30"
+     ]
+    },
+    {
+     "name": "Kids go free",
+     "kind": "Discount",
+     "address": "",
+     "area": "",
+     "price": "Free",
+     "deal": "Under 4 free on the Statue ferry; under 5 free at Top of the Rock; CityPASS child prices start at age 6.",
+     "when": "Ongoing",
+     "review": "Saves a lot for families with toddlers.",
+     "note": "Age cut-offs differ by attraction; check each site.",
+     "url": "https://www.nps.gov/stli/planyourvisit/fees.htm",
+     "maps_query": "",
+     "verified": true,
+     "sources": [
+      "https://www.nps.gov/stli/planyourvisit/fees.htm",
+      "https://www.citypass.com/new-york"
+     ]
+    },
+    {
+     "name": "Student Beans / UNiDAYS offers",
+     "kind": "Discount",
+     "address": "",
+     "area": "",
+     "price": "Varies",
+     "deal": "Verified-student apps list NYC offers, e.g. $18 NY Philharmonic student rush (reported).",
+     "when": "Ongoing",
+     "review": "Worth a quick check before buying any ticket.",
+     "note": "Third-party offer; price not confirmed by the Philharmonic.",
+     "url": "https://www.studentbeans.com/student-discount/us/new-york-philharmonic",
+     "maps_query": "",
+     "verified": false,
+     "sources": [
+      "https://www.studentbeans.com/student-discount/us/new-york-philharmonic"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "title": "New York",
+ "dates": "Sat 12 to Tue 15 Dec 2026",
+ "days": [
+  "Sat 12",
+  "Sun 13",
+  "Mon 14",
+  "Tue 15"
+ ],
+ "dayKeys": [
+  "sat",
+  "sun",
+  "mon",
+  "tue"
+ ],
+ "updated": "11 Dec 2026",
+ "order": [
+  "picks",
+  "food-cheap",
+  "food-chinese",
+  "food-asian",
+  "jazz",
+  "tv",
+  "free",
+  "museums",
+  "broadway",
+  "broadway-deals"
+ ],
+ "flags": [
+  "Bus: due at Port Authority about 1:50 PM Saturday (delayed), leaves Port Authority 3:10 PM Tuesday.",
+  "John Oliver is off air until February 2027 and Jimmy Kimmel tapes in Los Angeles. In New York this week: Today plaza (free, no ticket), Fallon standby cards from 8 AM, Hoda & Jenna special Monday 11:30 AM.",
+  "Monday: Lectures on Tap 6:30 to 8:30 PM in Tribeca (booked, 21+, bring ID). The Village Vanguard 10 PM set fits after it.",
+  "Free inside the trip: Whitney all day Sunday; Jewish Museum and Museum of the City of New York night on Saturday; Studio Museum Sunday; 9/11 Museum Monday 5:30 to 7 PM. Guggenheim is pay-what-you-wish Sunday and Tuesday 4 to 5:30 PM.",
+  "Broadway: only 7 shows play Monday and there are no Tuesday matinees. SantaCon fills Midtown and East Village bars on Saturday, 9 AM to 9 PM."
+ ],
+ "board": {
+  "sat": [
+   {
+    "t": "1:50 PM arrive Port Authority (bus, delayed)",
+    "id": ""
+   }
+  ],
+  "mon": [
+   {
+    "t": "6:30 PM Lectures on Tap, Tribeca (booked, bring ID)",
+    "id": ""
+   }
+  ],
+  "tue": [
+   {
+    "t": "3:10 PM bus home from Port Authority",
+    "id": ""
+   }
+  ]
+ },
+ "overrides": {
+  "Lectures on Tap": {
+   "venue": "Bar in Tribeca (address is in the ticket email)",
+   "address": "",
+   "area": "Tribeca, Manhattan",
+   "hours": {
+    "sat": "No event",
+    "sun": "No event",
+    "mon": "6:30 PM-8:30 PM",
+    "tue": "No event"
+   },
+   "when": "Mon 14 Dec, 6:30-8:30 PM. Holiday Wine: Religion, Tradition and Ceremony, with Professor Torrey Grant.",
+   "note": "21+. Bring ID. Food and drinks on site."
+  },
+  "Sky Cafe": {
+   "name": "Sky Cafe (Google Maps now shows Sumatera Restaurant NYC here)",
+   "verified": false,
+   "note": "The stars above are for Sumatera Restaurant NYC, which Google Maps lists at this address. Call before going."
+  }
+ },
+ "skipMaps": [
+  "Big Apple Greeter New York",
+  "Chelsea art galleries New York",
+  "Department store holiday windows New York",
+  "El Capitan Entertainment Centre Los Angeles",
+  "Fifth Avenue Holiday Open Streets New York",
+  "Good Morning America 7 Hudson Square New York",
+  "Holiday Nostalgia Train New York",
+  "Holiday Under the Stars light show New York",
+  "Juilliard MAP Chorus: Home for the Holidays New York",
+  "Juilliard Rush Hour concerts New York",
+  "Juilliard: Chanhee Jin violin recital New York",
+  "LIVE with Kelly and Mark New York",
+  "Last Week Tonight with John Oliver New York",
+  "Late Night with Seth Meyers 30 Rockefeller Plaza New York",
+  "Lectures on Tap New York",
+  "SantaCon (heads-up) New York",
+  "Saturday Night Live 30 Rockefeller Plaza New York",
+  "Secret Book Club x Nude Project book swap New York",
+  "Tamron Hall Show New York",
+  "The Daily Show studio 733 11th Ave New York",
+  "The Drew Barrymore Show New York",
+  "The Tonight Show Starring Jimmy Fallon 30 Rockefeller Plaza New York",
+  "The View ABC New York",
+  "Transit Museum Holiday Train Show New York",
+  "Unsilent Night New York",
+  "Watch What Happens Live New York",
+  "30 Rockefeller Plaza New York",
+  "Statue of Liberty & Ellis Island New York",
+  "Today Show Plaza Rockefeller Center New York"
+ ],
+ "titles": {
+  "picks": "My shortlist",
+  "food-cheap": "Cheap food",
+  "food-chinese": "Chinese food",
+  "food-asian": "Asian food",
+  "jazz": "Jazz bars",
+  "tv": "TV tapings",
+  "free": "Free entertainment",
+  "museums": "Museums",
+  "broadway": "Broadway shows",
+  "broadway-deals": "Cheap Broadway tickets",
+  "deals-passes": "Discounts: attraction passes",
+  "deals-attractions": "Discounts: observation decks and big sights",
+  "deals-performing-arts": "Discounts: opera, concerts, comedy",
+  "deals-programs": "Discounts: city-wide programs",
+  "deals-shopping": "Discounts: shopping",
+  "deals-food": "Discounts: food and drink",
+  "deals-movies-misc": "Discounts: movies and ice skating",
+  "deals-transport": "Discounts: getting around",
+  "deals-groups": "Discounts: student, youth, senior, military"
+ },
+ "showTimes": [
+  "broadway",
+  "broadway-deals",
+  "tv",
+  "jazz"
+ ]
+}

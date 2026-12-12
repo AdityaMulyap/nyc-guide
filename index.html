@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Holiday guide</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  :root { color-scheme: light dark; --line: #8886; --soft: #8882; }
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 1100px; margin: 0 auto; padding: 1rem; }
+  h1 { margin: 0; font-size: 2rem; }
+  h2 { margin: 2.5rem 0 .25rem; padding-top: .5rem; border-top: 2px solid var(--line); }
+  h3 { margin: 0; font-size: 1.05rem; }
+  p { margin: .3rem 0; }
+  a { color: inherit; }
+  .muted { opacity: .7; font-size: .9rem; }
+  #flags { background: var(--soft); border-left: 4px solid #d97706; padding: .5rem 1rem; margin: 1rem 0; }
+  #flags ul { margin: .3rem 0; padding-left: 1.2rem; }
+  nav { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1rem 0; }
+  nav a { border: 1px solid var(--line); border-radius: 99px; padding: .15rem .7rem; text-decoration: none; font-size: .9rem; }
+  .dot { display: inline-block; width: .7em; height: .7em; border-radius: 50%; margin-right: .35em; }
+  #q { width: 100%; box-sizing: border-box; font: inherit; padding: .6rem; position: sticky; top: .5rem; z-index: 1000; border: 2px solid var(--line); border-radius: 8px; }
+  #map { height: 380px; margin: 1rem 0; border: 1px solid var(--line); border-radius: 8px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: .75rem; margin-top: .75rem; }
+  .card { border: 1px solid var(--line); border-radius: 8px; padding: .75rem; scroll-margin-top: 4rem; }
+  .card table { width: 100%; border-collapse: collapse; margin: .4rem 0; font-size: .85rem; table-layout: fixed; }
+  .card th, .card td { border: 1px solid var(--line); padding: .2rem .3rem; text-align: center; vertical-align: top; overflow-wrap: anywhere; }
+  .card th { background: var(--soft); }
+  .card dl { margin: .4rem 0 0; font-size: .92rem; }
+  .card dt { font-weight: 600; float: left; clear: left; margin-right: .4rem; }
+  .card dd { margin: 0 0 .2rem; }
+  .badge { font-size: .75rem; font-weight: 600; border-radius: 4px; padding: .05rem .4rem; margin-left: .4rem; background: var(--soft); white-space: nowrap; }
+  .badge.yes { background: #16a34a33; }
+  .badge.no { background: #dc262633; }
+  .warn { font-size: .85rem; color: #d97706; }
+  .board { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: .6rem; }
+  .col { background: var(--soft); border-radius: 8px; padding: .6rem; }
+  .col ul { list-style: none; margin: .4rem 0; padding: 0; min-height: 1.5rem; }
+  .col li { background: Canvas; border: 1px solid var(--line); border-radius: 6px; padding: .35rem .5rem; margin-bottom: .35rem; font-size: .92rem; cursor: grab; display: flex; gap: .4rem; justify-content: space-between; align-items: flex-start; }
+  .col form { display: flex; gap: .3rem; }
+  .col input { flex: 1; min-width: 0; font: inherit; padding: .25rem .4rem; }
+  .btns { flex: none; white-space: nowrap; }
+  button { font: inherit; font-size: .85rem; cursor: pointer; padding: .1rem .45rem; margin-left: .15rem; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1 id="title"></h1>
+  <p id="dates" class="muted"></p>
+</header>
+<section id="flags" aria-label="Know before you go"></section>
+<section id="plan">
+  <h2>My daily board</h2>
+  <p class="muted">Press a day on any entry below to add it here, or type your own. Move with the arrows (or drag on a computer). Saved in this browser only: use the button to open the same board on another device.</p>
+  <div id="boardCols" class="board"></div>
+  <p><button id="share">Copy link to this board</button></p>
+</section>
+<nav id="nav" aria-label="Sections"></nav>
+<input id="q" type="search" placeholder="Filter: free, jazz, Monday, museum, rush…" aria-label="Filter the guide">
+<p id="count" class="muted" aria-live="polite"></p>
+<div id="map" aria-label="Map of every place in the guide"></div>
+<main id="main"></main>
+<footer class="muted">
+  <p id="updated"></p>
+  <p>Stars and review counts are from Google Maps. Hours and prices change: open the link before you go.</p>
+</footer>
+
+<!-- Template: this file never changes. To make a guide for another place, replace data.js. See README.md. -->
+<script src="data.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const G = window.GUIDE;
+const COLORS = ['#dc2626', '#2563eb', '#16a34a', '#d97706', '#7c3aed', '#0891b2', '#db2777', '#65a30d', '#475569'];
+
+// Data comes from web research, so it only ever reaches the page as text, never as HTML.
+const $ = (tag, props = {}, ...kids) => {
+  const e = Object.assign(document.createElement(tag), props);
+  e.append(...kids.filter(k => k || k === 0));
+  return e;
+};
+const safe = u => /^https?:\/\//.test(u || '') ? u : null;
+const link = (text, href) => safe(href) ? $('a', { href: safe(href), target: '_blank', rel: 'noopener', textContent: text }) : text;
+const mapsUrl = it => it.maps_query && 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(it.maps_query);
+
+function card(it, id) {
+  const badge = it.status && $('span', {
+    className: 'badge ' + (/^(booked|possible)/i.test(it.status) ? 'yes' : /^not/i.test(it.status) ? 'no' : ''),
+    textContent: it.status,
+  });
+  const a = $('article', { className: 'card', id }, $('h3', {}, link(it.name, it.url), badge));
+  const sub = [it.kind, it.venue, it.area].filter(Boolean).join(' · ');
+  if (sub) a.append($('p', { className: 'muted', textContent: sub }));
+  if (it.stars) a.append($('p', { textContent: `★ ${it.stars} on Google Maps` + (it.reviews ? ` (${it.reviews} reviews)` : '') }));
+  if (it.address || it.maps_query) a.append($('p', { className: 'muted' }, it.address ? it.address + ' · ' : '', link('Open in Google Maps', mapsUrl(it))));
+
+  const hours = it.hours || {};
+  if (G.dayKeys.some(k => hours[k])) {
+    a.append($('table', {},
+      $('tr', {}, ...G.days.map(d => $('th', { textContent: d }))),
+      $('tr', {}, ...G.dayKeys.map(k => $('td', { textContent: hours[k] || '?' })))));
+  }
+  const dl = $('dl');
+  for (const [label, value] of [['Price', it.price], ['Deal', it.deal], ['When', it.when], ['Reviews say', it.review], ['Tip', it.note]]) {
+    if (value) dl.append($('dt', { textContent: label }), $('dd', { textContent: value }));
+  }
+  a.append(dl);
+  a.append($('p', { className: 'muted' }, 'Add to: ', ...G.days.map((d, i) => $('button', {
+    textContent: d,
+    onclick: e => { board[G.dayKeys[i]].push({ t: it.name, id }); saveBoard(); e.target.textContent = '✓ ' + d; },
+  }))));
+  if (it.verified === false) a.append($('p', { className: 'warn', textContent: 'Not confirmed. Check the link before you go.' }));
+  return a;
+}
+
+document.title = `${G.title}: ${G.dates}`;
+title.textContent = G.title;
+dates.textContent = G.dates;
+updated.textContent = 'Last checked ' + G.updated + '.';
+flags.append($('strong', { textContent: 'Know before you go' }), $('ul', {}, ...G.flags.map(f => $('li', { textContent: f }))));
+flags.hidden = !G.flags.length;
+
+// ---- Daily board. Lives in this browser's storage; "Copy link" carries it to another device. ----
+const KEY = 'board:' + G.title + ':' + G.dates;
+const clean = b => Object.fromEntries(G.dayKeys.map(k => [k, (Array.isArray(b?.[k]) ? b[k] : [])
+  .filter(x => typeof x?.t === 'string').map(x => ({ t: x.t.slice(0, 200), id: typeof x.id === 'string' ? x.id : '' }))]));
+function loadBoard() {
+  try {
+    const saved = localStorage.getItem(KEY);
+    if (location.hash.startsWith('#board=')) {
+      const linked = clean(JSON.parse(decodeURIComponent(atob(decodeURIComponent(location.hash.slice(7))))));
+      history.replaceState(null, '', location.pathname);
+      if (!saved || confirm('Replace the board saved in this browser with the one from this link?')) return linked;
+    }
+    if (saved) return clean(JSON.parse(saved));
+  } catch {}
+  return clean(G.board);
+}
+let board = loadBoard();
+function saveBoard() { localStorage.setItem(KEY, JSON.stringify(board)); drawBoard(); }
+function drawBoard() {
+  boardCols.replaceChildren(...G.dayKeys.map((k, di) => {
+    const btn = (label, title, move) => $('button', { textContent: label, title, onclick: () => { move(); saveBoard(); } });
+    const take = i => board[k].splice(i, 1)[0];
+    const list = $('ul', {}, ...board[k].map((x, i) => {
+      const li = $('li', { draggable: true },
+        x.id && document.getElementById(x.id) ? $('a', { href: '#' + x.id, textContent: x.t }) : x.t,
+        $('span', { className: 'btns' },
+          i > 0 && btn('↑', 'Move up', () => board[k].splice(i - 1, 0, take(i))),
+          di > 0 && btn('←', 'Move to ' + G.days[di - 1], () => board[G.dayKeys[di - 1]].push(take(i))),
+          di < G.days.length - 1 && btn('→', 'Move to ' + G.days[di + 1], () => board[G.dayKeys[di + 1]].push(take(i))),
+          btn('✕', 'Remove', () => take(i))));
+      li.ondragstart = e => e.dataTransfer.setData('text/plain', k + ':' + i);
+      return li;
+    }));
+    const input = $('input', { placeholder: 'Add your own…', ariaLabel: 'Add to ' + G.days[di] });
+    const form = $('form', { onsubmit: e => {
+      e.preventDefault();
+      if (input.value.trim()) { board[k].push({ t: input.value.trim(), id: '' }); saveBoard(); }
+    } }, input, $('button', { textContent: 'Add' }));
+    const col = $('div', { className: 'col' }, $('h3', { textContent: G.days[di] }), list, form);
+    col.ondragover = e => e.preventDefault();
+    col.ondrop = e => {
+      e.preventDefault();
+      const [from, i] = e.dataTransfer.getData('text/plain').split(':');
+      if (board[from]?.[i]) { board[k].push(board[from].splice(i, 1)[0]); saveBoard(); }
+    };
+    return col;
+  }));
+}
+share.onclick = async () => {
+  const url = location.origin + location.pathname + '#board=' + encodeURIComponent(btoa(encodeURIComponent(JSON.stringify(board))));
+  try { await navigator.clipboard.writeText(url); share.textContent = 'Link copied'; } catch { prompt('Copy this link', url); }
+};
+
+const cards = [];   // { el, sec, marker }
+const lmap = window.L && L.map('map', { scrollWheelZoom: false });
+if (lmap) L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap' }).addTo(lmap);
+else map.hidden = true;   // the guide still works if the map library does not load
+
+G.sections.forEach((s, si) => {
+  const color = COLORS[si % COLORS.length];
+  const dot = () => $('span', { className: 'dot', style: 'background:' + color });
+  const grid = $('div', { className: 'cards' });
+  const sec = $('section', { id: s.id }, $('h2', {}, dot(), s.title), s.intro && $('p', { className: 'muted', textContent: s.intro }),
+    s.notes?.length && $('ul', {}, ...s.notes.map(n => $('li', { textContent: n }))), grid);
+  s.items.forEach((it, i) => {
+    const id = `${s.id}-${i}`, el = card(it, id);
+    let marker = null;
+    if (lmap && it.lat && it.lng) {
+      marker = L.circleMarker([it.lat, it.lng], { radius: 7, color, fillOpacity: .7 })
+        .bindPopup($('span', {}, $('a', { href: '#' + id, textContent: it.name }), $('br'), `${s.title}${it.stars ? ' · ★ ' + it.stars : ''}`));
+    }
+    grid.append(el);
+    cards.push({ el, sec, marker });
+  });
+  main.append(sec);
+  nav.append($('a', { href: '#' + s.id }, dot(), `${s.title} (${s.items.length})`));
+});
+
+function filter() {
+  const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+  let shown = 0;
+  for (const c of cards) {
+    const text = c.el.textContent.toLowerCase();
+    c.el.hidden = !words.every(w => text.includes(w));
+    if (!c.el.hidden) shown++;
+    if (c.marker) c.el.hidden ? c.marker.remove() : c.marker.addTo(lmap);
+  }
+  for (const sec of main.children) sec.hidden = !sec.querySelector('.card:not([hidden])');
+  count.textContent = `${shown} of ${cards.length} entries`;
+}
+q.addEventListener('input', filter);
+filter();
+drawBoard();   // after the cards exist, so board entries can link to them
+
+if (lmap) {
+  const pts = cards.filter(c => c.marker).map(c => c.marker.getLatLng());
+  pts.length ? lmap.fitBounds(pts, { padding: [20, 20] }) : (map.hidden = true);
+}
+</script>
+</body>
+</html>

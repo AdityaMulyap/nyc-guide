@@ -1,0 +1,1244 @@
+{
+ "flags": [
+  "Bring cash: many Chinatown spots (Wah Fung, Deluxe Green Bo, Spicy Village, Great NY Noodletown), Joe's Pizza and Punjabi Grocery are cash only.",
+  "Hours online are often stale; call or check Instagram before trekking to Queens or Brooklyn.",
+  "No Indonesian food bazaar on 12-13 Dec: the monthly Elmhurst bazaar held December's edition on 5 Dec."
+ ],
+ "sections": [
+  {
+   "id": "food-cheap",
+   "title": "Cheap food",
+   "intro": "Slices, tacos, hot dogs, bagels and falafel for about $15 or less, mostly near your plans.",
+   "items": [
+    {
+     "name": "Joe's Pizza",
+     "kind": "Pizza · slice shop",
+     "address": "7 Carmine St, New York, NY 10014",
+     "area": "Greenwich Village, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 4:00 AM",
+      "sun": "10:00 AM - 3:00 AM",
+      "mon": "10:00 AM - 3:00 AM",
+      "tue": "10:00 AM - 3:00 AM"
+     },
+     "price": "About $4 cheese slice; $10 for two slices and a drink",
+     "deal": "Plain cheese slice, about $4 (2024 figure, check the board). Its site says cash only.",
+     "review": "The classic thin, foldable New York slice; critics treat it as the benchmark.",
+     "note": "Short walk from the Village jazz clubs and Mamoun's. Line moves fast. Second branch at 1435 Broadway near Times Square.",
+     "url": "https://www.joespizzanyc.com/locations",
+     "maps_query": "Joe's Pizza 7 Carmine St New York",
+     "verified": true,
+     "sources": [
+      "https://www.joespizzanyc.com/locations",
+      "https://www.timeout.com/newyork/restaurants/joes-pizza-1",
+      "https://www.theinfatuation.com/new-york/reviews/joes-pizza"
+     ]
+    },
+    {
+     "name": "Scarr's Pizza",
+     "kind": "Pizza · slice shop",
+     "address": "35 Orchard St, New York, NY 10002",
+     "area": "Lower East Side, Manhattan",
+     "hours": {
+      "sat": "11:30 AM - 2:00 AM",
+      "sun": "11:30 AM - 11:00 PM",
+      "mon": "11:30 AM - 11:00 PM",
+      "tue": "11:30 AM - 11:00 PM"
+     },
+     "price": "$4.50 cheese slice; $6-7 specialty slices",
+     "deal": "Original slice $4.50, Sicilian $6, pepperoni $7. Cards add 3%; cash and debit do not.",
+     "review": "Crisp, flavorful old-school slices; often ranked among NYC's best.",
+     "note": "About 5 minutes from Katz's. Seats in the back. Weekend nights get busy.",
+     "url": "https://www.scarrspizza.com/",
+     "maps_query": "Scarr's Pizza 35 Orchard St New York",
+     "verified": true,
+     "sources": [
+      "https://www.scarrspizza.com/location/scarrs-pizza/",
+      "https://www.scarrspizza.com/menus/",
+      "https://www.theinfatuation.com/new-york/reviews/scarrs-pizza"
+     ]
+    },
+    {
+     "name": "Prince Street Pizza",
+     "kind": "Pizza · square slices",
+     "address": "27 Prince St, New York, NY 10012",
+     "area": "Nolita, Manhattan",
+     "hours": {
+      "sat": "Unconfirmed (listing says closes 11:59 PM)",
+      "sun": "Unconfirmed",
+      "mon": "Unconfirmed",
+      "tue": "Unconfirmed"
+     },
+     "price": "About $5-6 per square slice (2026 estimate)",
+     "deal": "Spicy Spring square with pepperoni cups, about $5-6 per slice. Payment rules not confirmed.",
+     "review": "Thick, crispy squares with curled pepperoni cups; hyped, and the line shows it.",
+     "note": "Between Katz's and the Village. Line can wrap the block; go mid-afternoon. Hours not posted online, so check before going.",
+     "url": "https://locations.princestreetpizza.com/",
+     "maps_query": "Prince Street Pizza 27 Prince St New York",
+     "verified": true,
+     "sources": [
+      "https://locations.princestreetpizza.com/",
+      "https://www.theinfatuation.com/new-york/reviews/prince-street-pizza",
+      "https://www.slicelife.com/restaurants/ny/new-york/10012/prince-street-pizza/menu/"
+     ]
+    },
+    {
+     "name": "L'Industrie Pizzeria",
+     "kind": "Pizza · slice shop",
+     "address": "104 Christopher St, New York, NY 10014",
+     "area": "West Village, Manhattan",
+     "hours": {
+      "sat": "12:00 PM - 10:00 PM",
+      "sun": "12:00 PM - 10:00 PM",
+      "mon": "12:00 PM - 10:00 PM",
+      "tue": "12:00 PM - 10:00 PM"
+     },
+     "price": "$5.25-7.50 per slice (2025 prices)",
+     "deal": "Burrata slice $5.75 or pepperoni $5.25; two slices stay near $12.",
+     "review": "Many critics call it the city's best slice; the burrata slice is the star.",
+     "note": "Near the Village jazz clubs. Weekend lines run down the block; weekday afternoons are easier. New branch at 197 Grand St, Little Italy.",
+     "url": "https://www.theinfatuation.com/new-york/reviews/lindustrie-pizzeria-west-village",
+     "maps_query": "L'Industrie Pizzeria 104 Christopher St New York",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/reviews/lindustrie-pizzeria-west-village",
+      "https://www.timeout.com/newyork/restaurants/lindustrie-pizzeria",
+      "https://www.timeout.com/newyork/news/what-you-need-to-know-about-the-newest-lindustrie-location-in-little-italy-040926"
+     ]
+    },
+    {
+     "name": "The Halal Guys (original cart)",
+     "kind": "Middle Eastern · halal food cart",
+     "address": "W 53rd St & 6th Ave, New York, NY 10019",
+     "area": "Midtown West, Manhattan",
+     "hours": {
+      "sat": "Unconfirmed (one listing: 7:00 PM - 5:00 AM)",
+      "sun": "Unconfirmed (about 7:00 PM - 4:00 AM)",
+      "mon": "Unconfirmed (about 7:00 PM - 4:00 AM)",
+      "tue": "Unconfirmed (about 7:00 PM - 4:00 AM)"
+     },
+     "price": "About $10-12 per platter",
+     "deal": "Chicken or combo over rice, about $10-12 (2026 estimate). Take the white sauce; go easy on the red.",
+     "review": "Huge, cheap platter that defined NYC halal carts; white sauce is the draw.",
+     "note": "Near Broadway theaters and TV tapings. Copycat carts nearby; look for the yellow bags. Late-night line is part of it.",
+     "url": "https://thehalalguys.com/locations/locations-list/countries/us/ny/new-york/",
+     "maps_query": "The Halal Guys 53rd St and 6th Ave New York",
+     "verified": true,
+     "sources": [
+      "https://thehalalguys.com/locations/locations-list/countries/us/ny/new-york/",
+      "https://menupedia.us/halal-guys-menu/",
+      "https://zabihah.com/restaurants/c9e5b4fe-7767-11ef-95ae-6045bdeb9f57/the-halal-guys-new-york-ny"
+     ]
+    },
+    {
+     "name": "Los Tacos No. 1 (Times Square)",
+     "kind": "Mexican · taqueria",
+     "address": "229 W 43rd St, New York, NY 10036",
+     "area": "Times Square, Manhattan",
+     "hours": {
+      "sat": "11:00 AM - 12:00 AM",
+      "sun": "11:00 AM - 10:00 PM",
+      "mon": "11:00 AM - 12:00 AM",
+      "tue": "11:00 AM - 12:00 AM"
+     },
+     "price": "$5.25-5.95 per taco; $12-15 for a meal",
+     "deal": "Two adobada tacos ($5.65 each) or a carne asada quesadilla ($7.25). Card ok.",
+     "review": "Some of the city's best tortillas; fast, standing-room Tijuana-style tacos.",
+     "note": "Steps from Broadway theaters. Standing room only. Original is inside Chelsea Market. One listing says closing an hour earlier.",
+     "url": "https://www.lostacos1.com/",
+     "maps_query": "Los Tacos No. 1 229 W 43rd St New York",
+     "verified": true,
+     "sources": [
+      "https://www.lostacos1.com/menus/",
+      "https://www.theinfatuation.com/new-york/reviews/los-tacos-no-1-midtown",
+      "https://www.trvlogue.com/en/new-york-los-tacos-review"
+     ]
+    },
+    {
+     "name": "Mamoun's Falafel",
+     "kind": "Middle Eastern · falafel counter",
+     "address": "119 MacDougal St, New York, NY 10012",
+     "area": "Greenwich Village, Manhattan",
+     "hours": {
+      "sat": "11:00 AM - 4:00 AM",
+      "sun": "11:00 AM - 1:00 AM",
+      "mon": "11:00 AM - 2:00 AM",
+      "tue": "11:00 AM - 2:00 AM"
+     },
+     "price": "Under $15 (current prices not posted online)",
+     "deal": "Falafel sandwich, the cheapest full meal here; shawarma for more. Check prices at the counter.",
+     "review": "Tiny, long-running Village counter; crisp falafel, late hours, student favorite.",
+     "note": "On MacDougal among the jazz and comedy clubs, so good after a set. Few seats; take it to Washington Square Park.",
+     "url": "https://www.mamouns.com/location/mamouns-greenwich-village-nyc",
+     "maps_query": "Mamoun's Falafel 119 MacDougal St New York",
+     "verified": true,
+     "sources": [
+      "https://www.mamouns.com/location/mamouns-greenwich-village-nyc",
+      "https://www.mamouns.com/menu"
+     ]
+    },
+    {
+     "name": "Gray's Papaya",
+     "kind": "Hot dogs · stand-up counter",
+     "address": "2090 Broadway, New York, NY 10023",
+     "area": "Upper West Side, Manhattan",
+     "hours": {
+      "sat": "8:00 AM - 11:00 PM",
+      "sun": "8:00 AM - 10:00 PM",
+      "mon": "8:00 AM - 10:00 PM",
+      "tue": "8:00 AM - 10:00 PM"
+     },
+     "price": "$3.25 hot dog; $7.50 Recession Special",
+     "deal": "Recession Special: 2 franks and a medium tropical drink, $7.50 with tax (one 2026 report says $8).",
+     "review": "Snappy franks and papaya drink; a cheap, no-frills New York classic.",
+     "note": "Off the plan map: 72nd St on the 1/2/3 train, about 10 minutes from Times Square. Near Lincoln Center and Central Park.",
+     "url": "https://grayspapaya.nyc/uptown-menu/",
+     "maps_query": "Gray's Papaya 2090 Broadway New York",
+     "verified": true,
+     "sources": [
+      "https://grayspapaya.nyc/uptown-menu/",
+      "https://us.drakes.com/blogs/news/at-the-table-gray-s-papaya"
+     ]
+    },
+    {
+     "name": "Crif Dogs",
+     "kind": "Hot dogs · late-night counter",
+     "address": "113 St Marks Pl, New York, NY 10009",
+     "area": "East Village, Manhattan",
+     "hours": {
+      "sat": "Until about 4:00 AM (opening time unconfirmed)",
+      "sun": "Until about 2:00 AM (opening time unconfirmed)",
+      "mon": "Until about 2:00 AM (opening time unconfirmed)",
+      "tue": "Until about 2:00 AM (opening time unconfirmed)"
+     },
+     "price": "$4.75-8.95 per dog; $10-15 with tots",
+     "deal": "Plain dog $4.75 or Tsunami $7.75, plus tots $4.95.",
+     "review": "Deep-fried, bacon-wrapped dogs with wild toppings; a beloved late-night stop.",
+     "note": "Reopened about Oct 28, 2026 after storm damage. Hidden bar PDT is through the phone booth, so nights get crowded.",
+     "url": "https://www.crifdogs.com/",
+     "maps_query": "Crif Dogs 113 St Marks Pl New York",
+     "verified": true,
+     "sources": [
+      "https://evgrieve.com/search/label/Crif%20Dogs",
+      "https://www.crifdogs.com/menu",
+      "https://www.theinfatuation.com/new-york/reviews/crif-dogs"
+     ]
+    },
+    {
+     "name": "B&H Dairy",
+     "kind": "Jewish dairy · lunch counter",
+     "address": "127 Second Ave, New York, NY 10003",
+     "area": "East Village, Manhattan",
+     "hours": {
+      "sat": "7:00 AM - 10:30 PM (2023 listing)",
+      "sun": "7:00 AM - 11:00 PM (2023 listing)",
+      "mon": "7:00 AM - 11:00 PM (2023 listing)",
+      "tue": "7:00 AM - 11:00 PM (2023 listing)"
+     },
+     "price": "Under $15 (current prices not posted online)",
+     "deal": "Soup of the day with buttered challah, blintzes or a tuna melt. Payment rules not confirmed.",
+     "review": "Tiny old-school dairy counter; borscht, blintzes and challah, cheap and homey.",
+     "note": "Not fully verified: last 2026 news is a summer break ending Aug 4; hours are from 2023. Call 212-505-8065. Few stools.",
+     "url": "https://www.timeout.com/newyork/restaurants/b-h-dairy",
+     "maps_query": "B&H Dairy 127 Second Ave New York",
+     "verified": false,
+     "sources": [
+      "https://evgrieve.com/search/label/B%26H%20Dairy",
+      "https://www.timeout.com/newyork/restaurants/b-h-dairy"
+     ]
+    },
+    {
+     "name": "Liberty Bagels Midtown",
+     "kind": "Bagels · deli counter",
+     "address": "260 W 35th St, New York, NY 10001",
+     "area": "Midtown (Garment District), Manhattan",
+     "hours": {
+      "sat": "7:00 AM - 5:00 PM",
+      "sun": "7:00 AM - 5:00 PM",
+      "mon": "6:00 AM - 5:00 PM",
+      "tue": "6:00 AM - 5:00 PM"
+     },
+     "price": "Under $15 (prices not posted online)",
+     "deal": "Bagel with cream cheese or an egg sandwich.",
+     "review": "Big, fresh, hand-rolled bagels with dozens of cream cheeses; busy Midtown favorite.",
+     "note": "Near Penn Station, a short walk to Times Square. Another branch at 462 7th Ave opens 7 AM - 7 PM daily.",
+     "url": "https://www.libertybagels.com/locations/",
+     "maps_query": "Liberty Bagels 260 W 35th St New York",
+     "verified": true,
+     "sources": [
+      "https://www.libertybagels.com/locations/"
+     ]
+    },
+    {
+     "name": "Murray's Bagels",
+     "kind": "Bagels · deli counter",
+     "address": "500 Avenue of the Americas, New York, NY 10011",
+     "area": "Greenwich Village, Manhattan",
+     "hours": {
+      "sat": "Unconfirmed (morning to afternoon)",
+      "sun": "Unconfirmed",
+      "mon": "Unconfirmed",
+      "tue": "Unconfirmed"
+     },
+     "price": "$1.45 per bagel; sandwiches under $15",
+     "deal": "Plain or everything bagel ($1.45) with a schmear, or a lox sandwich. Payment rules not confirmed.",
+     "review": "Chewy, old-school bagels done right; a reliable Village breakfast.",
+     "note": "Hours not posted online; call 212-462-2830. On 6th Ave near 13th St, close to the Village jazz clubs.",
+     "url": "https://www.murraysbagels.com/",
+     "maps_query": "Murray's Bagels 500 6th Ave New York",
+     "verified": true,
+     "sources": [
+      "https://www.murraysbagels.com/",
+      "https://www.theinfatuation.com/new-york/reviews/murrays-bagels"
+     ]
+    },
+    {
+     "name": "Tompkins Square Bagels (East 17th)",
+     "kind": "Bagels · deli counter",
+     "address": "23 E 17th St, New York, NY 10003",
+     "area": "Union Square, Manhattan",
+     "hours": {
+      "sat": "Opens 7:00 AM (close unconfirmed)",
+      "sun": "Opens 7:00 AM (close unconfirmed)",
+      "mon": "Opens 7:00 AM (close unconfirmed)",
+      "tue": "Opens 7:00 AM (close unconfirmed)"
+     },
+     "price": "Under $15 (prices not posted online)",
+     "deal": "Bagel with one of about 40 cream cheeses, or the Weezer egg sandwich with bacon and chorizo.",
+     "review": "Oversized bagels with huge cream cheese choice; fun flavors and generous sandwiches.",
+     "note": "Two blocks from the Strand and Union Square. Flagship is 165 Avenue A in the East Village.",
+     "url": "https://www.tompkinssquarebagels.com/",
+     "maps_query": "Tompkins Square Bagels 23 E 17th St New York",
+     "verified": true,
+     "sources": [
+      "https://www.tompkinssquarebagels.com/",
+      "https://www.theinfatuation.com/new-york/reviews/tompkins-square-bagels"
+     ]
+    },
+    {
+     "name": "Essex Market",
+     "kind": "Food hall · mixed counters",
+     "address": "88 Essex St, New York, NY 10002",
+     "area": "Lower East Side, Manhattan",
+     "hours": {
+      "sat": "8:00 AM - 9:00 PM",
+      "sun": "10:00 AM - 6:00 PM",
+      "mon": "8:00 AM - 8:00 PM",
+      "tue": "8:00 AM - 8:00 PM"
+     },
+     "price": "$8-15 per person",
+     "deal": "Davidovich bagels, Don Ceviche rotisserie chicken (Peruvian) or Zerza (Moroccan). Vendor hours vary.",
+     "review": "Historic public market with cheap counters and seating upstairs; locals use it daily.",
+     "note": "About 5 minutes from Katz's. Mezzanine seating. Free tango class Sun Dec 13, 2:30-5 PM.",
+     "url": "https://www.essexmarket.nyc/",
+     "maps_query": "Essex Market 88 Essex St New York",
+     "verified": true,
+     "sources": [
+      "https://www.essexmarket.nyc/",
+      "https://www.essexmarket.nyc/vendors"
+     ]
+    },
+    {
+     "name": "Chelsea Market",
+     "kind": "Food hall · mixed counters",
+     "address": "75 9th Ave, New York, NY 10011",
+     "area": "Chelsea, Manhattan",
+     "hours": {
+      "sat": "7:00 AM - 10:00 PM",
+      "sun": "7:00 AM - 10:00 PM",
+      "mon": "7:00 AM - 10:00 PM",
+      "tue": "7:00 AM - 10:00 PM"
+     },
+     "price": "$10-15 per person if you choose carefully",
+     "deal": "Original Los Tacos No. 1 counter (tacos about $5.25-5.95) or Amy's Bread. Many stalls cost more.",
+     "review": "Big, busy indoor market; great browsing, mixed value, tacos are the cheap win.",
+     "note": "Hours are for the concourse; vendors vary. Near the High Line. Very crowded on December weekends.",
+     "url": "https://www.chelseamarket.com/",
+     "maps_query": "Chelsea Market 75 9th Ave New York",
+     "verified": true,
+     "sources": [
+      "https://www.chelseamarket.com/",
+      "https://www.lostacos1.com/menus/"
+     ]
+    },
+    {
+     "name": "Birria-Landia (LES truck)",
+     "kind": "Mexican · birria taco truck",
+     "address": "E Houston St & Bowery, New York, NY 10002",
+     "area": "Lower East Side, Manhattan",
+     "hours": {
+      "sat": "12:00 PM - 1:00 AM",
+      "sun": "12:00 PM - 12:00 AM",
+      "mon": "4:00 PM - 12:00 AM",
+      "tue": "4:00 PM - 12:00 AM"
+     },
+     "price": "Tacos about $3.50 each (customer report); about $20 buys one of everything",
+     "deal": "Two or three birria tacos plus consomé for dipping keeps it near $15. Prices not posted.",
+     "review": "Rich beef birria tacos with deep consomé; critics rank them among NYC's best.",
+     "note": "Ten-minute walk from Katz's. Original truck is in Jackson Heights; there is also one at Amsterdam Ave & 70th St.",
+     "url": "https://www.birrialandia.com/",
+     "maps_query": "Birria-Landia Houston St and Bowery New York",
+     "verified": true,
+     "sources": [
+      "https://www.birrialandia.com/",
+      "https://www.theinfatuation.com/new-york/reviews/birria-landia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "food-chinese",
+   "title": "Chinese food",
+   "intro": "Chinatown first, then Midtown and the East Village, then Flushing and Sunset Park, with cheap eats marked.",
+   "items": [
+    {
+     "name": "Nom Wah Tea Parlor",
+     "kind": "Chinese · dim sum (since 1920)",
+     "address": "13 Doyers St, New York, NY 10013",
+     "area": "Chinatown, Manhattan",
+     "hours": {
+      "sat": "11:00 AM - 9:00 PM",
+      "sun": "11:00 AM - 9:00 PM",
+      "mon": "11:00 AM - 9:00 PM",
+      "tue": "11:00 AM - 9:00 PM"
+     },
+     "price": "Mid-range; 2026 prices not found",
+     "deal": "Soup dumplings, egg rolls, rice rolls; order off the menu, no carts",
+     "review": "Historic, photogenic room; critics call the food fine rather than great.",
+     "note": "Go at 11 AM opening to skip the weekend line. Short walk from Mott St bakeries.",
+     "url": "https://nomwah.com/chinatown",
+     "maps_query": "Nom Wah Tea Parlor Doyers St New York",
+     "verified": true,
+     "sources": [
+      "https://nomwah.com/chinatown",
+      "https://www.theinfatuation.com/new-york/guides/best-dim-sum-nyc"
+     ]
+    },
+    {
+     "name": "Golden Unicorn",
+     "kind": "Chinese · Cantonese dim sum hall",
+     "address": "18 E Broadway, New York, NY 10002",
+     "area": "Chinatown, Manhattan",
+     "hours": {
+      "sat": "9:00 AM - 11:00 PM",
+      "sun": "9:00 AM - 10:00 PM",
+      "mon": "10:00 AM - 10:00 PM",
+      "tue": "10:00 AM - 10:00 PM"
+     },
+     "price": "Mid-range; a Jan 2026 review calls it a bit pricey",
+     "deal": "Carts: pig-shaped custard buns, turnip cakes, black bean spare ribs; card ok (unconfirmed)",
+     "review": "Big multi-floor banquet hall; reliable carts, plenty of seats.",
+     "note": "Hours from an older Michelin listing. Sit near the kitchen for hotter carts; weekend late morning is busiest.",
+     "url": "https://www.theinfatuation.com/new-york/guides/best-dim-sum-nyc",
+     "maps_query": "Golden Unicorn 18 East Broadway New York",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/guides/best-dim-sum-nyc",
+      "https://guide.michelin.com/tr/en/new-york-state/new-york/restaurant/golden-unicorn"
+     ]
+    },
+    {
+     "name": "Deluxe Green Bo",
+     "kind": "Chinese · Shanghainese soup dumplings",
+     "address": "66 Bayard St, New York, NY 10013",
+     "area": "Chinatown, Manhattan",
+     "hours": {
+      "sat": "11:00 AM - 10:30 PM (listings vary)",
+      "sun": "11:00 AM - 10:00 PM (listings vary)",
+      "mon": "11:00 AM - 10:00 PM (listings vary)",
+      "tue": "11:00 AM - 10:00 PM (listings vary)"
+     },
+     "price": "2026 prices not found",
+     "deal": "Crab-and-pork soup dumplings, spicy wontons, rice cakes; cash only (Venmo per some listings), BYOB",
+     "review": "A local favorite for soup dumplings over the more famous Joe's Shanghai.",
+     "note": "Small room, best for groups of four or fewer. Hours vary by listing; call 212-625-2359.",
+     "url": "https://www.theinfatuation.com/new-york/reviews/deluxe-green-bo",
+     "maps_query": "Deluxe Green Bo 66 Bayard St New York",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/guides/the-best-places-to-eat-in-chinatown",
+      "https://www.theinfatuation.com/new-york/reviews/deluxe-green-bo",
+      "https://www.timeout.com/newyork/restaurants/new-green-bo"
+     ]
+    },
+    {
+     "name": "Great NY Noodletown",
+     "kind": "Chinese · Cantonese noodles and roast meats",
+     "address": "28 Bowery, New York, NY 10013",
+     "area": "Chinatown, Manhattan",
+     "hours": {
+      "sat": "Opens ~9:00 AM; late close (11 PM-4 AM per sources)",
+      "sun": "Opens ~9:00 AM; late close (11 PM-4 AM per sources)",
+      "mon": "Opens ~9:00 AM; late close (11 PM-4 AM per sources)",
+      "tue": "Opens ~9:00 AM; late close (11 PM-4 AM per sources)"
+     },
+     "price": "2026 prices not found",
+     "deal": "Roast pork wonton noodle soup, roast pork and duck over rice; cash only",
+     "review": "Fast, no-frills canteen open since 1981; wontons and roast pork praised.",
+     "note": "Good late-night stop after Lower East Side drinks. Quick turnover, little waiting.",
+     "url": "https://www.theinfatuation.com/new-york/reviews/great-ny-noodletown",
+     "maps_query": "Great NY Noodletown 28 Bowery New York",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/guides/the-best-places-to-eat-in-chinatown",
+      "https://blog.resy.com/?p=14090"
+     ]
+    },
+    {
+     "name": "Wah Fung No. 1 Fast Food",
+     "kind": "Chinese · Cantonese roast meats over rice",
+     "address": "79 Chrystie St, New York, NY 10002",
+     "area": "Chinatown / Lower East Side, Manhattan",
+     "hours": {
+      "sat": "~9:00 AM - 7:00 PM (unconfirmed)",
+      "sun": "~9:00 AM - 7:00 PM (unconfirmed)",
+      "mon": "May be closed (unconfirmed)",
+      "tue": "~9:00 AM - 7:00 PM (unconfirmed)"
+     },
+     "price": "Cheap: about $6 for a small combo",
+     "deal": "Roast pork (char siu) over rice; cash only, takeout only",
+     "review": "Cult takeout window; sticky roast pork over gravy rice for under $10.",
+     "note": "Line moves in about 15 min. Close to Katz's; go early, meats sell out.",
+     "url": "https://www.theinfatuation.com/new-york/reviews/wah-fung-no-1-fast-food",
+     "maps_query": "Wah Fung No 1 Fast Food 79 Chrystie St New York",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/guides/the-best-places-to-eat-in-chinatown",
+      "https://www.theinfatuation.com/new-york/reviews/wah-fung-no-1-fast-food"
+     ]
+    },
+    {
+     "name": "Mei Lai Wah",
+     "kind": "Chinese · Cantonese bakery and coffee shop",
+     "address": "41 Mott St, New York, NY 10013 (old shop: 62-64 Bayard St)",
+     "area": "Chinatown, Manhattan",
+     "hours": {
+      "sat": "Uncertain - check before going",
+      "sun": "Uncertain - check before going",
+      "mon": "Uncertain - check before going",
+      "tue": "Uncertain - check before going"
+     },
+     "price": "Cheap: bakery buns (2026 prices not found)",
+     "deal": "Baked BBQ pork bun and pineapple pork bun; rice rolls",
+     "review": "Many call its baked char siu bao the best pork bun in Chinatown.",
+     "note": "Moving from Bayard St to 41 Mott St; check which is open. Morning lines are common.",
+     "url": "https://www.nyctourism.com/places/mei-lai-wah",
+     "maps_query": "Mei Lai Wah Mott St Chinatown New York",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/guides/the-best-places-to-eat-in-chinatown",
+      "https://www.nyctourism.com/places/mei-lai-wah"
+     ]
+    },
+    {
+     "name": "Spicy Village",
+     "kind": "Chinese · Henan hand-pulled noodles",
+     "address": "68 Forsyth St, New York, NY 10002",
+     "area": "Chinatown / Lower East Side, Manhattan",
+     "hours": {
+      "sat": "~10:00 AM - 11:00 PM (older listing, check)",
+      "sun": "~10:00 AM - 11:00 PM (older listing, check)",
+      "mon": "~10:00 AM - 11:00 PM (older listing, check)",
+      "tue": "~10:00 AM - 11:00 PM (older listing, check)"
+     },
+     "price": "Under $20 per person",
+     "deal": "Big tray chicken with hand-pulled noodles, feeds 2-3; cash only, BYOB",
+     "review": "Chinatown classic; the spicy big tray chicken is the must-order.",
+     "note": "Small room, no parties over six. 10-min walk from Katz's.",
+     "url": "https://www.theinfatuation.com/new-york/reviews/spicy-village",
+     "maps_query": "Spicy Village 68 Forsyth St New York",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/guides/the-best-places-to-eat-in-chinatown",
+      "https://www.timeout.com/newyork/restaurants/spicy-village"
+     ]
+    },
+    {
+     "name": "Wu's Wonton King",
+     "kind": "Chinese · Cantonese seafood and roast meats",
+     "address": "165 E Broadway, New York, NY 10002",
+     "area": "Chinatown / Lower East Side, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 10:00 PM (listings)",
+      "sun": "10:00 AM - 10:00 PM (listings)",
+      "mon": "10:00 AM - 10:00 PM (listings)",
+      "tue": "10:00 AM - 10:00 PM (listings)"
+     },
+     "price": "2026 prices not found; best shared in a group",
+     "deal": "Wonton soup, suckling pig, roast duck, fried Dungeness crab; BYOB",
+     "review": "Lively group spot; wontons, roast meats and crab get the praise.",
+     "note": "BYOB, so bring your own wine or beer. Good for a big group dinner.",
+     "url": "https://www.theinfatuation.com/new-york/guides/the-best-places-to-eat-in-chinatown",
+     "maps_query": "Wu's Wonton King 165 East Broadway New York",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/guides/the-best-places-to-eat-in-chinatown",
+      "https://www.thelodownny.com/leslog/2026/06/derek-wu-moves-uptown-but-ownership-has-not-changed-at-wus-wonton-king.html",
+      "https://whereyoueat.com/Wus-Wonton-King-28056.html"
+     ]
+    },
+    {
+     "name": "Shu Jiao Fu Zhou Cuisine",
+     "kind": "Chinese · Fujianese dumplings",
+     "address": "295 Grand St, New York, NY 10002",
+     "area": "Chinatown / Lower East Side, Manhattan",
+     "hours": {
+      "sat": "Uncertain - check before going",
+      "sun": "Uncertain - check before going",
+      "mon": "Uncertain - check before going",
+      "tue": "Uncertain - check before going"
+     },
+     "price": "Cheap: dumplings ~$3.50, peanut noodles ~$3 (2022 prices)",
+     "deal": "Pork and chive dumplings plus wheat noodles in peanut sauce; cash only",
+     "review": "One of the cheapest good meals in the city; tiny Fujianese spot.",
+     "note": "Near Katz's and Spicy Village. Moved from 118 Eldridge St; use the Grand St address.",
+     "url": "https://www.theinfatuation.com/new-york/reviews/shu-jiao-fu-zhou-cuisine",
+     "maps_query": "Shu Jiao Fu Zhou 295 Grand St New York",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/guides/the-best-places-to-eat-in-chinatown",
+      "https://www.theinfatuation.com/new-york/reviews/shu-jiao-fu-zhou-cuisine"
+     ]
+    },
+    {
+     "name": "Taiwan Pork Chop House",
+     "kind": "Chinese · Taiwanese",
+     "address": "3 Doyers St, New York, NY 10013",
+     "area": "Chinatown, Manhattan",
+     "hours": {
+      "sat": "~10:00 AM - 9:00 PM (older listing)",
+      "sun": "~10:00 AM - 9:00 PM (older listing)",
+      "mon": "~10:00 AM - 9:00 PM (older listing)",
+      "tue": "Possibly closed Tuesdays (older listing)"
+     },
+     "price": "Cheap: dishes under $10; pork chop $4.50",
+     "deal": "Fried pork chop over rice, spicy wontons, fried rice cakes; cash only",
+     "review": "Cheap, homestyle Taiwanese plates; crispy pork chop is the draw.",
+     "note": "Same lane as Nom Wah. Older listing says closed Tuesday, so go Sat-Mon.",
+     "url": "https://www.timeout.com/newyork/restaurants/taiwan-pork-chop-house",
+     "maps_query": "Taiwan Pork Chop House 3 Doyers St New York",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/guides/the-best-places-to-eat-in-chinatown",
+      "https://www.timeout.com/newyork/restaurants/taiwan-pork-chop-house"
+     ]
+    },
+    {
+     "name": "Xi'an Famous Foods (Midtown)",
+     "kind": "Chinese · Xi'an hand-ripped noodles",
+     "address": "60 W 45th St, New York, NY 10036",
+     "area": "Midtown, Manhattan",
+     "hours": {
+      "sat": "11:00 AM - 9:00 PM",
+      "sun": "11:00 AM - 9:00 PM",
+      "mon": "11:00 AM - 9:00 PM",
+      "tue": "11:00 AM - 9:00 PM"
+     },
+     "price": "Budget; 2026 menu prices not found",
+     "deal": "Spicy cumin lamb hand-ripped noodles, liang pi cold noodles, lamb burger",
+     "review": "Fast, fiery chain; cumin lamb noodles are the signature.",
+     "note": "Quick bite before Broadway or a TV taping. Union Sq branch (139 4th Ave) is steps from the Strand.",
+     "url": "https://www.xianfoods.com/locations",
+     "maps_query": "Xi'an Famous Foods 45th St 6th Ave New York",
+     "verified": true,
+     "sources": [
+      "https://www.xianfoods.com/locations",
+      "https://www.theinfatuation.com/new-york/reviews/xian-famous-foods"
+     ]
+    },
+    {
+     "name": "Szechuan Mountain House",
+     "kind": "Chinese · Sichuan",
+     "address": "23 St Marks Pl, New York, NY 10003",
+     "area": "East Village, Manhattan",
+     "hours": {
+      "sat": "11:30 AM - 11:00 PM",
+      "sun": "11:30 AM - 10:00 PM",
+      "mon": "11:30 AM - 10:00 PM",
+      "tue": "11:30 AM - 10:00 PM"
+     },
+     "price": "Mid-range, shared plates; 2026 prices not found",
+     "deal": "Swing pork belly, mapo tofu, la-zi chicken",
+     "review": "Numbing, garlicky Sichuan in a stylish room; the hanging pork belly is famous.",
+     "note": "10-min walk from the Strand. Times Square branch (353 W 46th St) suits a Broadway night.",
+     "url": "https://www.szechuanmountainhouse.com/reservation",
+     "maps_query": "Szechuan Mountain House St Marks Pl New York",
+     "verified": true,
+     "sources": [
+      "https://www.szechuanmountainhouse.com/reservation",
+      "https://www.theinfatuation.com/new-york/reviews/szechuan-mountain-house"
+     ]
+    },
+    {
+     "name": "New World Mall Food Court",
+     "kind": "Chinese · food court, ~30 regional stalls",
+     "address": "136-20 Roosevelt Ave, Flushing, NY 11354",
+     "area": "Flushing, Queens",
+     "hours": {
+      "sat": "10:00 AM - 10:00 PM (mall hours)",
+      "sun": "10:00 AM - 10:00 PM (mall hours)",
+      "mon": "10:00 AM - 10:00 PM (mall hours)",
+      "tue": "10:00 AM - 10:00 PM (mall hours)"
+     },
+     "price": "Cheap: e.g. sheng jian bao $9.99 for 6",
+     "deal": "Lanzhou lamb knife-cut noodles, Liu Liu Sheng Jian pan-fried buns (card ok), jianbing",
+     "review": "Best one-stop sampler of regional Chinese food in Flushing.",
+     "note": "Basement level, by the 7 train's Main St stop. Graze with a group.",
+     "url": "https://www.newworldmallnyc.com/",
+     "maps_query": "New World Mall food court Roosevelt Ave Flushing",
+     "verified": true,
+     "sources": [
+      "https://www.newworldmallnyc.com/",
+      "https://www.theinfatuation.com/new-york/guides/the-best-restaurants-in-flushing",
+      "https://www.theinfatuation.com/new-york/guides/flushing-dumpling-crawl"
+     ]
+    },
+    {
+     "name": "White Bear",
+     "kind": "Chinese · wontons in chili oil",
+     "address": "135-02 Roosevelt Ave, Flushing, NY 11354",
+     "area": "Flushing, Queens",
+     "hours": {
+      "sat": "9:00 AM - 8:00 PM",
+      "sun": "9:00 AM - 8:00 PM",
+      "mon": "9:00 AM - 8:00 PM",
+      "tue": "9:00 AM - 8:00 PM"
+     },
+     "price": "Cheap: 12 wontons $10",
+     "deal": "No. 6: 12 pork wontons in chili oil, $10; frozen 50 for $25; cash only",
+     "review": "Tiny counter with some of the city's best-loved wontons.",
+     "note": "Takeout, few seats. Hours from a 2023 listing (closed Wed). Near New World Mall.",
+     "url": "https://www.theinfatuation.com/new-york/reviews/white-bear",
+     "maps_query": "White Bear 135-02 Roosevelt Ave Flushing",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/guides/flushing-dumpling-crawl",
+      "https://www.theinfatuation.com/new-york/guides/the-best-restaurants-in-flushing",
+      "https://www.timeout.com/newyork/restaurants/white-bear"
+     ]
+    },
+    {
+     "name": "Shanghai You Garden",
+     "kind": "Chinese · Shanghainese soup dumplings",
+     "address": "135-33 40th Rd, Flushing, NY 11354",
+     "area": "Flushing, Queens",
+     "hours": {
+      "sat": "Uncertain - check before going",
+      "sun": "Uncertain - check before going",
+      "mon": "Uncertain - check before going",
+      "tue": "Uncertain - check before going"
+     },
+     "price": "Mid-range; half Peking duck $20 (2022 price)",
+     "deal": "Xiao long bao in 10 colors (crab and pork), giant straw dumpling, pan-fried pork buns",
+     "review": "Fun, colorful soup dumplings that also taste good.",
+     "note": "Swap-in for Nan Xiang (no 2026 source found). 5-min walk from Main St.",
+     "url": "https://www.theinfatuation.com/new-york/reviews/shanghai-you-garden",
+     "maps_query": "Shanghai You Garden 40th Rd Flushing",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/guides/the-best-restaurants-in-flushing",
+      "https://www.theinfatuation.com/new-york/guides/best-dim-sum-nyc",
+      "https://www.theinfatuation.com/new-york/reviews/shanghai-you-garden"
+     ]
+    },
+    {
+     "name": "Asian Jewels Seafood Restaurant",
+     "kind": "Chinese · Cantonese dim sum hall",
+     "address": "133-30 39th Ave, Flushing, NY 11354",
+     "area": "Flushing, Queens",
+     "hours": {
+      "sat": "Dim sum carts until ~3:00 PM; full hours unconfirmed",
+      "sun": "Dim sum carts until ~3:00 PM; full hours unconfirmed",
+      "mon": "Uncertain - check before going",
+      "tue": "Uncertain - check before going"
+     },
+     "price": "Mid-range; 2026 prices not found",
+     "deal": "Black pepper beef ribs, fried shrimp dumplings, salt-and-pepper squid, rice rolls",
+     "review": "Many rank it among NYC's best cart dim sum.",
+     "note": "Take a number in the lobby; weekend waits 20-30 min. Arrive before noon.",
+     "url": "https://www.theinfatuation.com/new-york/reviews/asian-jewels-seafood-restaurant",
+     "maps_query": "Asian Jewels Seafood Restaurant 39th Ave Flushing",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/guides/the-best-restaurants-in-flushing",
+      "https://www.theinfatuation.com/new-york/guides/best-dim-sum-nyc",
+      "https://www.theinfatuation.com/new-york/reviews/asian-jewels-seafood-restaurant"
+     ]
+    },
+    {
+     "name": "East Harbor Seafood Palace",
+     "kind": "Chinese · Cantonese dim sum",
+     "address": "714 65th St, Brooklyn, NY 11220",
+     "area": "Sunset Park, Brooklyn",
+     "hours": {
+      "sat": "Dim sum lunch; hours unconfirmed",
+      "sun": "Dim sum lunch; hours unconfirmed",
+      "mon": "Uncertain - check before going",
+      "tue": "Uncertain - check before going"
+     },
+     "price": "Mid-range; 2026 prices not found",
+     "deal": "Shrimp and watercress dumplings, peppery beef ribs, taro pork dumplings",
+     "review": "Sunset Park's go-to dim sum hall; big, busy, consistent.",
+     "note": "Weekend noon waits; ~20 min. Picked over Pacificana (no 2026 source found).",
+     "url": "https://www.theinfatuation.com/new-york/reviews/east-harbor-seafood-palace",
+     "maps_query": "East Harbor Seafood Palace 65th St Brooklyn",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/guides/best-dim-sum-nyc",
+      "https://www.theinfatuation.com/new-york/reviews/east-harbor-seafood-palace"
+     ]
+    },
+    {
+     "name": "Joe's Steam Rice Roll (Sunset Park)",
+     "kind": "Chinese · Cantonese steamed rice rolls",
+     "address": "774 58th St, Brooklyn, NY 11220",
+     "area": "Sunset Park, Brooklyn",
+     "hours": {
+      "sat": "Uncertain - check before going",
+      "sun": "Uncertain - check before going",
+      "mon": "Uncertain - check before going",
+      "tue": "Uncertain - check before going"
+     },
+     "price": "Budget; 2026 prices not found",
+     "deal": "Made-to-order rice rolls with shrimp or BBQ pork",
+     "review": "Silky, made-to-order rice rolls; a cheap counter-service favorite.",
+     "note": "Unverified: newest source is a Sept 2025 opening notice. Check before the trip out.",
+     "url": "https://www.theinfatuation.com/new-york/reviews/joes-steam-rice-roll",
+     "maps_query": "Joe's Steam Rice Roll 58th St Brooklyn",
+     "verified": false,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/reviews/joes-steam-rice-roll"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "food-asian",
+   "title": "Asian food",
+   "intro": "Asian food beyond Chinese, from Elmhurst's Indonesian strip to quick bites near Broadway, the Village and the Strand.",
+   "items": [
+    {
+     "name": "Awang Kitchen",
+     "kind": "Indonesian · home-style",
+     "address": "84-05 Queens Blvd, Ste 1C, Elmhurst, NY 11373",
+     "area": "Elmhurst, Queens",
+     "hours": {
+      "sat": "About 12:00 PM - 10:00 PM (listings vary)",
+      "sun": "About 12:00 PM - 10:00 PM (listings vary)",
+      "mon": "About 11:00 AM - 10:00 PM (listings vary)",
+      "tue": "About 11:00 AM - 10:00 PM (listings vary)"
+     },
+     "price": "Prices not confirmed; sit-down, moderate",
+     "deal": "Ketoprak, batagor, gado-gado, bakso, nasi goreng tek-tek; ask about daily specials. Payment not confirmed.",
+     "review": "Homey Indonesian cooking; peanut-sauce dishes and street snacks are the draw.",
+     "note": "No dated 2026 source found; call (347) 492-9264. Short walk to the Whitney Ave Indonesian spots; M/R to Grand Av-Newtown.",
+     "url": "https://www.nyctourism.com/articles/where-to-explore-indonesian-food-culture-in-nyc",
+     "maps_query": "Awang Kitchen 84-05 Queens Blvd Elmhurst New York",
+     "verified": false,
+     "sources": [
+      "https://www.nyctourism.com/articles/where-to-explore-indonesian-food-culture-in-nyc",
+      "https://www.opentable.com.au/r/awang-kitchen-elmhurst"
+     ]
+    },
+    {
+     "name": "Sky Cafe",
+     "kind": "Indonesian · Medan (North Sumatra)",
+     "address": "86-20 Whitney Ave, Elmhurst, NY 11373",
+     "area": "Elmhurst, Queens",
+     "hours": {
+      "sat": "Unconfirmed - call (718) 651-9759",
+      "sun": "Unconfirmed",
+      "mon": "Unconfirmed",
+      "tue": "Unconfirmed"
+     },
+     "price": "Cheap: lontong sayur $7.50, rice table $18 (2022 prices)",
+     "deal": "Lontong sayur (rice cake soup) is the must-order; also nasi lemak ayam goreng, mie komplit, pempek. Payment not confirmed.",
+     "review": "Critics' favorite in Little Indonesia; lontong sayur and house-made noodles stand out.",
+     "note": "Open per The Infatuation (no closure flag, Dec 2026). Pair with Asian Taste 86 next door on Whitney Ave.",
+     "url": "https://www.theinfatuation.com/new-york/reviews/sky-cafe",
+     "maps_query": "Sky Cafe 86-20 Whitney Ave Elmhurst New York",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/reviews/sky-cafe",
+      "https://www.nyctourism.com/articles/where-to-explore-indonesian-food-culture-in-nyc"
+     ]
+    },
+    {
+     "name": "Asian Taste 86",
+     "kind": "Indonesian · Surabaya-style, halal",
+     "address": "86-10 Whitney Ave, Elmhurst, NY 11373",
+     "area": "Elmhurst, Queens",
+     "hours": {
+      "sat": "About 11:00 AM - 9:00/10:00 PM (unconfirmed)",
+      "sun": "About 11:00 AM - 9:00/10:00 PM (unconfirmed)",
+      "mon": "About 11:00 AM - 9:00 PM (unconfirmed)",
+      "tue": "Possibly closed (listings say Tue off)"
+     },
+     "price": "Prices not confirmed; casual",
+     "deal": "Bakwan campur (meatball soup), lamb satay, ayam penyet, soto, es teler. Payment not confirmed.",
+     "review": "Hearty East Java soups and satay; a neighborhood go-to for Indonesians.",
+     "note": "Several listings say closed Tuesdays, so go Sat-Mon. Next door to Sky Cafe.",
+     "url": "https://www.theinfatuation.com/new-york/reviews/asian-taste-86",
+     "maps_query": "Asian Taste 86 Whitney Ave Elmhurst New York",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/reviews/asian-taste-86",
+      "https://www.nyctourism.com/articles/where-to-explore-indonesian-food-culture-in-nyc",
+      "https://www.zabihah.com/restaurants/08dd250d-04e0-4dc9-8529-90b37cd40bcb/asian-taste-86-elmhurst-ny"
+     ]
+    },
+    {
+     "name": "Wayan",
+     "kind": "Indonesian · upscale",
+     "address": "20 Spring St, New York, NY 10012",
+     "area": "Nolita, Manhattan",
+     "hours": {
+      "sat": "11:30 AM - 4:00 PM, 5:00 PM - 12:00 AM",
+      "sun": "11:30 AM - 4:00 PM, 5:00 PM - 11:00 PM",
+      "mon": "12:00 PM - 3:30 PM, 5:30 PM - 11:00 PM",
+      "tue": "12:00 PM - 3:30 PM, 5:30 PM - 11:00 PM"
+     },
+     "price": "$$$ (Michelin); expect a pricey dinner",
+     "deal": "Satay sampler, corn fritters, lobster noodles, nasi goreng; small plates beat mains (chicken satay $14 in 2020).",
+     "review": "Polished Indonesian from a Vongerichten; small plates and cocktails praised over entrees.",
+     "note": "In the Michelin Guide. About 10 min walk from Katz's; book ahead for dinner.",
+     "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/wayan",
+     "maps_query": "Wayan 20 Spring St New York",
+     "verified": true,
+     "sources": [
+      "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/wayan",
+      "https://www.theinfatuation.com/new-york/reviews/wayan"
+     ]
+    },
+    {
+     "name": "Jakarta Munch (Urban Hawker)",
+     "kind": "Indonesian · rice-bowl stall",
+     "address": "135 W 50th St, New York, NY 10020",
+     "area": "Midtown, Manhattan",
+     "hours": {
+      "sat": "11:30 AM - 9:30 PM (one listing)",
+      "sun": "11:30 AM - 9:30 PM (one listing)",
+      "mon": "11:30 AM - 9:30 PM (one listing)",
+      "tue": "11:30 AM - 9:30 PM (one listing)"
+     },
+     "price": "$$; prices not confirmed",
+     "deal": "Build-your-own rice bowl with rendang, opor or semur, plus kerupuk and extra sambal. Food-hall counter.",
+     "review": "Generous Jakarta home-style bowls; vegan and gluten-free options noted.",
+     "note": "No dated 2026 source; call (347) 898-0628. Near Rockefeller Center TV tapings and Broadway theaters.",
+     "url": "https://www.nyctourism.com/articles/where-to-explore-indonesian-food-culture-in-nyc",
+     "maps_query": "Jakarta Munch Urban Hawker 135 W 50th St New York",
+     "verified": false,
+     "sources": [
+      "https://www.nyctourism.com/articles/where-to-explore-indonesian-food-culture-in-nyc",
+      "https://www.timessquarenyc.org/food-beverage/jakarta-munch-in-urban-hawker-market"
+     ]
+    },
+    {
+     "name": "Kopitiam",
+     "kind": "Malaysian · Nyonya cafe",
+     "address": "151 E Broadway, New York, NY 10002",
+     "area": "Lower East Side, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 10:00 PM (site also says 11 AM - 7 PM)",
+      "sun": "10:00 AM - 10:00 PM (site also says 11 AM - 7 PM)",
+      "mon": "10:00 AM - 10:00 PM (site also says 11 AM - 7 PM)",
+      "tue": "10:00 AM - 10:00 PM (site also says 11 AM - 7 PM)"
+     },
+     "price": "$$; prices not confirmed",
+     "deal": "Pan mee, nasi lemak, kaya butter toast, oyster omelette, kuih. Walk-in only.",
+     "review": "Bright all-day Malaysian cafe; pan mee and kaya toast win fans.",
+     "note": "Own site lists two different hours; go before 7 PM. About 12 min walk from Katz's.",
+     "url": "https://kopitiamnyc.com",
+     "maps_query": "Kopitiam 151 E Broadway New York",
+     "verified": true,
+     "sources": [
+      "https://kopitiamnyc.com",
+      "https://www.nyctourism.com/places/kopitiam",
+      "https://www.theinfatuation.com/new-york/reviews/kopitiam-les"
+     ]
+    },
+    {
+     "name": "Rasa",
+     "kind": "Malaysian · sit-down",
+     "address": "25 W 8th St, New York, NY 10011",
+     "area": "Greenwich Village, Manhattan",
+     "hours": {
+      "sat": "12:30 PM - 10:00 PM (undated listing)",
+      "sun": "12:30 PM - 10:00 PM (undated listing)",
+      "mon": "11:30 AM - 10:00 PM (undated listing)",
+      "tue": "11:30 AM - 10:00 PM (undated listing)"
+     },
+     "price": "Prices not confirmed",
+     "deal": "Menu not confirmed; takeout by phone (212) 254-1888.",
+     "review": "Long-running Village Malaysian spot, handy for a sit-down meal.",
+     "note": "No dated 2026 source; call first. Steps from the Village jazz clubs, good pre-show dinner.",
+     "url": "https://www.opentable.com/rasa",
+     "maps_query": "Rasa 25 W 8th St New York",
+     "verified": false,
+     "sources": [
+      "https://www.opentable.com/rasa"
+     ]
+    },
+    {
+     "name": "Thai Diner",
+     "kind": "Thai · diner mash-up",
+     "address": "186 Mott St, New York, NY 10012",
+     "area": "Nolita, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 11:30 PM",
+      "sun": "10:00 AM - 10:30 PM",
+      "mon": "8:30 AM - 10:30 PM",
+      "tue": "8:30 AM - 10:30 PM"
+     },
+     "price": "Prices not confirmed; mid-range",
+     "deal": "Khao soi, egg sandwich on roti, Thai tea babka French toast, disco fries, coconut sundae.",
+     "review": "Fun Thai-American diner from the Uncle Boons team; brunch is a hit.",
+     "note": "Reservations on Resy; expect waits at weekend brunch. 10 min walk from Katz's, near Wayan.",
+     "url": "https://www.thaidiner.com",
+     "maps_query": "Thai Diner 186 Mott St New York",
+     "verified": true,
+     "sources": [
+      "https://www.thaidiner.com",
+      "https://www.theinfatuation.com/new-york/reviews/thai-diner",
+      "https://www.nyctourism.com/places/thai-diner",
+      "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/Thai-Diner"
+     ]
+    },
+    {
+     "name": "Pure Thai Cookhouse",
+     "kind": "Thai · noodle shop",
+     "address": "766 9th Ave, New York, NY 10019",
+     "area": "Hell's Kitchen, Manhattan",
+     "hours": {
+      "sat": "12:00 PM - 11:00 PM",
+      "sun": "12:00 PM - 10:00 PM",
+      "mon": "12:00 PM - 10:00 PM",
+      "tue": "12:00 PM - 10:00 PM"
+     },
+     "price": "$20-30 per person (Ratchaburi noodles $25)",
+     "deal": "Ratchaburi crab & pork dry noodles ($25, handmade egg noodles); vegetable dumplings to start.",
+     "review": "Most noodles are handmade, and they are the reason to come.",
+     "note": "Near Broadway theaters; small, so go early pre-show or book on OpenTable.",
+     "url": "https://www.purethaicookhouse.com",
+     "maps_query": "Pure Thai Cookhouse 766 9th Ave New York",
+     "verified": true,
+     "sources": [
+      "https://www.purethaicookhouse.com/menu",
+      "https://www.purethaicookhouse.com/contact",
+      "https://www.theinfatuation.com/new-york/reviews/pure-thai-cookhouse",
+      "https://opentable.com/r/pure-thai-cookhouse-new-york"
+     ]
+    },
+    {
+     "name": "Banh Mi Saigon Bakery",
+     "kind": "Vietnamese · banh mi counter",
+     "address": "198 Grand St, New York, NY 10013",
+     "area": "Little Italy / Chinatown, Manhattan",
+     "hours": {
+      "sat": "10:00 AM - 5:30 PM (listings)",
+      "sun": "10:00 AM - 5:30 PM (listings)",
+      "mon": "Closed (listings)",
+      "tue": "10:00 AM - 5:30 PM (listings)"
+     },
+     "price": "Prices not confirmed; sandwich counter",
+     "deal": "Get the Vietnamese ham and pate banh mi; ask for it 'hot' for jalapenos. Cash only (per review).",
+     "review": "Long-time pick for crusty, generous banh mi.",
+     "note": "Its old website now redirects to another bakery; confirm it's open. Near Thai Diner and Wayan.",
+     "url": "https://www.theinfatuation.com/new-york/reviews/banh-mi-saigon-bakery",
+     "maps_query": "Banh Mi Saigon Bakery 198 Grand St New York",
+     "verified": false,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/reviews/banh-mi-saigon-bakery",
+      "https://www.nyctourism.com/places/banh-mi-saigon-bakery"
+     ]
+    },
+    {
+     "name": "Food Gallery 32",
+     "kind": "Korean · food hall",
+     "address": "11 W 32nd St, New York, NY 10001",
+     "area": "Koreatown, Manhattan",
+     "hours": {
+      "sat": "11:00 AM - 11:00 PM",
+      "sun": "11:00 AM - 11:00 PM",
+      "mon": "11:00 AM - 11:00 PM",
+      "tue": "11:00 AM - 11:00 PM"
+     },
+     "price": "Cheap: most meals under $10 (NYC Tourism)",
+     "deal": "Bibimbap, seafood pancake, dumplings; taiyaki for dessert. Counter service, communal seats.",
+     "review": "Fast, cheap K-town food court; seats turn over quickly.",
+     "note": "Near Herald Square and the Empire State Building; easy stop on the way to Midtown.",
+     "url": "https://foodgallery32nyc.com",
+     "maps_query": "Food Gallery 32 11 W 32nd St New York",
+     "verified": true,
+     "sources": [
+      "https://foodgallery32nyc.com",
+      "https://www.nyctourism.com/places/food-gallery-32"
+     ]
+    },
+    {
+     "name": "Jongro BBQ",
+     "kind": "Korean · BBQ",
+     "address": "22 W 32nd St, Fl 2, New York, NY 10001",
+     "area": "Koreatown, Manhattan",
+     "hours": {
+      "sat": "11:30 AM - 1:00 AM",
+      "sun": "11:30 AM - 12:00 AM",
+      "mon": "11:30 AM - 12:00 AM",
+      "tue": "11:30 AM - 12:00 AM"
+     },
+     "price": "Prices not confirmed; BBQ for groups",
+     "deal": "Pork belly platter; add beef if you're a group.",
+     "review": "Busy K-BBQ hall; the pork belly platter is the standard order.",
+     "note": "Open per The Infatuation (no closure flag, Dec 2026). Expect waits on weekend nights; same block as Food Gallery 32.",
+     "url": "https://www.theinfatuation.com/new-york/reviews/jongro-bbq",
+     "maps_query": "Jongro BBQ 22 W 32nd St New York",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/reviews/jongro-bbq",
+      "https://www.timeout.com/newyork/restaurants/jongro-bbq"
+     ]
+    },
+    {
+     "name": "Ippudo NY (East Village)",
+     "kind": "Japanese · ramen",
+     "address": "65 4th Ave, New York, NY 10003",
+     "area": "East Village, Manhattan",
+     "hours": {
+      "sat": "About 11:00 AM - 11:30 PM (listings vary)",
+      "sun": "About 11:30 AM - 10:30 PM (listings vary)",
+      "mon": "About 11:30 AM - 10:30 PM (listings vary)",
+      "tue": "About 11:30 AM - 10:30 PM (listings vary)"
+     },
+     "price": "Prices not confirmed; mid-range ramen",
+     "deal": "Shiromaru classic or Akamaru modern tonkotsu, plus pork buns. Reservations on Resy.",
+     "review": "Original NYC branch of the Hakata chain; rich, porky broth and pork buns.",
+     "note": "Westside branch is closed until 2027. This one is 5 min from the Strand.",
+     "url": "https://ippudous.com/east-village",
+     "maps_query": "Ippudo NY 65 4th Ave New York",
+     "verified": true,
+     "sources": [
+      "https://ippudous.com/new-york-city",
+      "https://www.theinfatuation.com/new-york/guides/best-ramen-nyc",
+      "https://foodle.pro/restaurants/new-york/ippudo-ny"
+     ]
+    },
+    {
+     "name": "Sugarfish Flatiron",
+     "kind": "Japanese · value sushi set",
+     "address": "33 E 20th St, New York, NY 10003",
+     "area": "Flatiron, Manhattan",
+     "hours": {
+      "sat": "11:30 AM - 11:30 PM",
+      "sun": "11:30 AM - 11:00 PM",
+      "mon": "11:30 AM - 11:00 PM",
+      "tue": "11:30 AM - 11:00 PM"
+     },
+     "price": "$30-60 per person (set menus)",
+     "deal": "Trust Me Lite $30 lunch / $34 dinner; Trust Me $41 lunch / $46 dinner. Lunch prices end 3:30 PM.",
+     "review": "Reliable omakase-style sets at fair prices; warm rice, simple sauces.",
+     "note": "No reservations, first come first served. About 10 min walk from the Strand.",
+     "url": "https://sugarfishsushi.com/locations/flatiron/",
+     "maps_query": "Sugarfish Flatiron 33 E 20th St New York",
+     "verified": true,
+     "sources": [
+      "https://sugarfishsushi.com/locations/flatiron/",
+      "https://sugarfishsushi.com/food-menus/new-york-menus-nyb/"
+     ]
+    },
+    {
+     "name": "Jollibee Times Square",
+     "kind": "Filipino · fast food",
+     "address": "1500 Broadway, New York, NY 10036",
+     "area": "Times Square, Manhattan",
+     "hours": {
+      "sat": "9:00 AM - 1:00 AM",
+      "sun": "9:00 AM - 1:00 AM",
+      "mon": "9:00 AM - 1:00 AM",
+      "tue": "9:00 AM - 1:00 AM"
+     },
+     "price": "Fast-food prices (not confirmed)",
+     "deal": "Chickenjoy fried chicken, Jolly spaghetti, peach mango pie.",
+     "review": "Filipino comfort fast food; Chickenjoy is the crowd favorite.",
+     "note": "In Times Square, handy before or after Broadway; open late.",
+     "url": "https://locations.jollibeefoods.com/usa/ny/new-york/1500-broadway-street",
+     "maps_query": "Jollibee 1500 Broadway Times Square New York",
+     "verified": true,
+     "sources": [
+      "https://locations.jollibeefoods.com/usa/ny/new-york/1500-broadway-street",
+      "https://locations.jollibeefoods.com/usa/ny/new-york"
+     ]
+    },
+    {
+     "name": "Punjabi Grocery & Deli",
+     "kind": "Indian · vegetarian deli",
+     "address": "114 E 1st St, New York, NY 10009",
+     "area": "East Village, Manhattan",
+     "hours": {
+      "sat": "8:00 AM - 10:00 PM",
+      "sun": "8:00 AM - 10:00 PM",
+      "mon": "8:00 AM - 10:00 PM",
+      "tue": "8:00 AM - 10:00 PM"
+     },
+     "price": "Cheap: about $10 for a filling meal",
+     "deal": "Samosa chaat 'with the works'; chana masala, pakora, gulab jamun. Cash only.",
+     "review": "Tiny counter with cheap, filling vegetarian plates; samosa chaat is famous.",
+     "note": "About 5 min walk from Katz's; good cheap second stop.",
+     "url": "https://www.theinfatuation.com/new-york/reviews/punjabi-grocery-deli",
+     "maps_query": "Punjabi Grocery & Deli 114 E 1st St New York",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/reviews/punjabi-grocery-deli",
+      "https://evgrieve.com/2026/01/punjabi-grocery-and-deli-is-back.html"
+     ]
+    },
+    {
+     "name": "The Kati Roll Company (Greenwich Village)",
+     "kind": "Indian · Kolkata street rolls",
+     "address": "99 MacDougal St, New York, NY 10012",
+     "area": "Greenwich Village, Manhattan",
+     "hours": {
+      "sat": "12:00 PM - 3:00 AM",
+      "sun": "12:00 PM - 12:00 AM",
+      "mon": "11:30 AM - 12:00 AM",
+      "tue": "11:30 AM - 12:00 AM"
+     },
+     "price": "Prices not confirmed; quick rolls",
+     "deal": "Chicken tikka or unda (egg) chicken tikka roll; aloo masala for vegetarian.",
+     "review": "Quick, spicy paratha wraps; a late-night Village staple.",
+     "note": "Steps from the Village jazz clubs, open until 3 AM Sat. Midtown branch: 49 W 39th St.",
+     "url": "https://www.thekatirollcompany.com/location/greenwich-village/",
+     "maps_query": "Kati Roll Company 99 MacDougal St New York",
+     "verified": true,
+     "sources": [
+      "https://www.thekatirollcompany.com/location/greenwich-village/",
+      "https://www.thekatirollcompany.com/location/midtown-west/"
+     ]
+    },
+    {
+     "name": "Phayul",
+     "kind": "Tibetan · momos and noodles",
+     "address": "37-65 74th St, Fl 2, Jackson Heights, NY 11372",
+     "area": "Jackson Heights, Queens",
+     "hours": {
+      "sat": "About 11:00 AM - 10:30 PM (listings vary)",
+      "sun": "About 11:00 AM - 10:30 PM (listings vary)",
+      "mon": "About 11:00 AM - 10:30 PM (listings vary)",
+      "tue": "About 11:00 AM - 10:30 PM (listings vary)"
+     },
+     "price": "Cheap: most dishes under $10 (per review)",
+     "deal": "Tsak sha momo (beef), fried momo, thenthuk noodle soup, tingmo bread. Payment not confirmed.",
+     "review": "Upstairs Tibetan room with juicy beef momos and peppery soups.",
+     "note": "Lhasa Fast Food is closed; this replaces it. One stop from Elmhurst; 74 St-Broadway station.",
+     "url": "https://www.theinfatuation.com/new-york/reviews/phayul",
+     "maps_query": "Phayul 37-65 74th St Jackson Heights New York",
+     "verified": true,
+     "sources": [
+      "https://www.theinfatuation.com/new-york/reviews/phayul",
+      "https://www.theinfatuation.com/new-york/reviews/lhasa-fast-food",
+      "https://www.atly.com/location/Phayul.md"
+     ]
+    }
+   ]
+  }
+ ]
+}
